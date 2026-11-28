@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Gebruikersgegevens verwijderd: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Gebruikersgegevens behouden: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Beheerderstoegang is vereist om de installatie te voltooien.",
-    "installer.uacTryAgain":  "Beheerderstoegang is vereist om MonkeySounds te installeren. Opnieuw proberen?"
+    "installer.uacTryAgain":  "Beheerderstoegang is vereist om MonkeySounds te installeren. Opnieuw proberen?",
+    "tray.favorites":  "Favorieten",
+    "tray.keyboardProfiles":  "Toetsenbordprofielen",
+    "tray.mouseProfiles":  "Muisprofielen",
+    "tray.noFavorites":  "(Geen favorieten)",
+    "tray.noProfiles":  "(Geen profielen)"
 }

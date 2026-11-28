@@ -13,6 +13,7 @@
 #define IDM_TRAY_MUTE_KB            202
 #define IDM_TRAY_MUTE_MOUSE         203
 #define IDM_TRAY_EXIT               204
+#define IDM_TRAY_PROFILE_BASE       3000
 
 // Control IDs
 #define IDC_TAB_CONTROL             1001

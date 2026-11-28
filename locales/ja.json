@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "ユーザーデータを削除しました: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "ユーザーデータを保持しました: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "インストールを完了するには管理者権限が必要です。",
-    "installer.uacTryAgain":  "MonkeySounds をインストールするには管理者権限が必要です。再試行しますか？"
+    "installer.uacTryAgain":  "MonkeySounds をインストールするには管理者権限が必要です。再試行しますか？",
+    "tray.favorites":  "お気に入り",
+    "tray.keyboardProfiles":  "キーボードプロファイル",
+    "tray.mouseProfiles":  "マウスプロファイル",
+    "tray.noFavorites":  "(お気に入りなし)",
+    "tray.noProfiles":  "(プロファイルなし)"
 }

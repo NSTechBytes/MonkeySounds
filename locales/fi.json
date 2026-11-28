@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Käyttäjätiedot poistettu: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Käyttäjätiedot säilytetty: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Asennuksen suorittamiseen tarvitaan järjestelmänvalvojan oikeudet.",
-    "installer.uacTryAgain":  "MonkeySoundsin asentamiseen tarvitaan järjestelmänvalvojan oikeudet. Yritetäänkö uudelleen?"
+    "installer.uacTryAgain":  "MonkeySoundsin asentamiseen tarvitaan järjestelmänvalvojan oikeudet. Yritetäänkö uudelleen?",
+    "tray.favorites":  "Suosikit",
+    "tray.keyboardProfiles":  "Näppäimistöprofiilit",
+    "tray.mouseProfiles":  "Hiiriprofiilit",
+    "tray.noFavorites":  "(Ei suosikkeja)",
+    "tray.noProfiles":  "(Ei profiileja)"
 }

@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Brukerdata fjernet: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Brukerdata bevart: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Administratortilgang kreves for å fullføre installasjonen.",
-    "installer.uacTryAgain":  "Administratortilgang kreves for å installere MonkeySounds. Prøve på nytt?"
+    "installer.uacTryAgain":  "Administratortilgang kreves for å installere MonkeySounds. Prøve på nytt?",
+    "tray.favorites":  "Favoritter",
+    "tray.keyboardProfiles":  "Tastaturprofiler",
+    "tray.mouseProfiles":  "Museprofiler",
+    "tray.noFavorites":  "(Ingen favoritter)",
+    "tray.noProfiles":  "(Ingen profiler)"
 }

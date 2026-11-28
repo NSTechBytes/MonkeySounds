@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Felhasználói adatok eltávolítva: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Felhasználói adatok megőrizve: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "A telepítés befejezéséhez rendszergazdai hozzáférés szükséges.",
-    "installer.uacTryAgain":  "A MonkeySounds telepítéséhez rendszergazdai hozzáférés szükséges. Újra próbálja?"
+    "installer.uacTryAgain":  "A MonkeySounds telepítéséhez rendszergazdai hozzáférés szükséges. Újra próbálja?",
+    "tray.favorites":  "Kedvencek",
+    "tray.keyboardProfiles":  "Billentyűzet profilok",
+    "tray.mouseProfiles":  "Egér profilok",
+    "tray.noFavorites":  "(Nincsenek kedvencek)",
+    "tray.noProfiles":  "(Nincsenek profilok)"
 }

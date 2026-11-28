@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "נתוני המשתמש הוסרו: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "נתוני המשתמש נשמרו: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "נדרשת גישת מנהל מערכת כדי להשלים את ההתקנה.",
-    "installer.uacTryAgain":  "נדרשת גישת מנהל מערכת כדי להתקין את MonkeySounds. לנסות שוב?"
+    "installer.uacTryAgain":  "נדרשת גישת מנהל מערכת כדי להתקין את MonkeySounds. לנסות שוב?",
+    "tray.favorites":  "מועדפים",
+    "tray.keyboardProfiles":  "פרופילי מקלדת",
+    "tray.mouseProfiles":  "פרופילי עכבר",
+    "tray.noFavorites":  "(אין מועדפים)",
+    "tray.noProfiles":  "(אין פרופילים)"
 }

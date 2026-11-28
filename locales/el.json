@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Τα δεδομένα χρήστη αφαιρέθηκαν: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Τα δεδομένα χρήστη διατηρήθηκαν: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Απαιτείται πρόσβαση διαχειριστή για την ολοκλήρωση της εγκατάστασης.",
-    "installer.uacTryAgain":  "Απαιτείται πρόσβαση διαχειριστή για την εγκατάσταση του MonkeySounds. Προσπάθεια ξανά;"
+    "installer.uacTryAgain":  "Απαιτείται πρόσβαση διαχειριστή για την εγκατάσταση του MonkeySounds. Προσπάθεια ξανά;",
+    "tray.favorites":  "Αγαπημένα",
+    "tray.keyboardProfiles":  "Προφίλ πληκτρολογίου",
+    "tray.mouseProfiles":  "Προφίλ ποντικιού",
+    "tray.noFavorites":  "(Χωρίς αγαπημένα)",
+    "tray.noProfiles":  "(Χωρίς προφίλ)"
 }

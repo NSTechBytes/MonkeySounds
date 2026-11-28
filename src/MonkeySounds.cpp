@@ -1660,6 +1660,58 @@ void UpdateCpuUsage() {
     }
 }
 
+namespace {
+struct TrayProfileItem {
+    bool isKeyboard;
+    size_t profileIndex;
+};
+
+bool IsProfileInFavorites(const std::vector<std::wstring>& favList, const std::wstring& path) {
+    for (const auto& f : favList) {
+        if (_wcsicmp(f.c_str(), path.c_str()) == 0) return true;
+    }
+    return false;
+}
+
+void AppendProfileMenuEntries(
+    HMENU hMenu,
+    const std::vector<SoundProfileInfo>& profiles,
+    const std::vector<std::wstring>& favList,
+    const std::wstring& currentPath,
+    bool isKeyboard,
+    bool favoritesOnly,
+    std::vector<TrayProfileItem>& outItems)
+{
+    auto appendPass = [&](bool wantFavorites) {
+        for (size_t i = 0; i < profiles.size(); ++i) {
+            const auto& p = profiles[i];
+            const bool isFav = IsProfileInFavorites(favList, p.profileJsonPath);
+            if (isFav != wantFavorites) continue;
+
+            std::wstring label;
+            if (favoritesOnly) {
+                label = (isKeyboard ? L"[KB] " : L"[Mouse] ") + Utils::Utf8ToWide(p.name);
+            } else {
+                label = (isFav ? L"\u2605 " : L"") + Utils::Utf8ToWide(p.name);
+            }
+
+            UINT flags = MF_STRING;
+            if (!currentPath.empty() && _wcsicmp(currentPath.c_str(), p.profileJsonPath.c_str()) == 0) {
+                flags |= MF_CHECKED;
+            }
+            UINT id = IDM_TRAY_PROFILE_BASE + static_cast<UINT>(outItems.size());
+            outItems.push_back({ isKeyboard, i });
+            AppendMenuW(hMenu, flags, id, label.c_str());
+        }
+    };
+
+    appendPass(true);
+    if (!favoritesOnly) {
+        appendPass(false);
+    }
+}
+} // namespace
+
 void ShowTrayMenu(HWND hWnd) {
     POINT pt;
     GetCursorPos(&pt);
@@ -1673,6 +1725,44 @@ void ShowTrayMenu(HWND hWnd) {
         ModifyMenuW(hSubMenu, IDM_TRAY_MUTE_KB,    MF_BYCOMMAND | MF_STRING, IDM_TRAY_MUTE_KB,    TR("tray.muteKb"));
         ModifyMenuW(hSubMenu, IDM_TRAY_MUTE_MOUSE, MF_BYCOMMAND | MF_STRING, IDM_TRAY_MUTE_MOUSE, TR("tray.muteMouse"));
         ModifyMenuW(hSubMenu, IDM_TRAY_EXIT,       MF_BYCOMMAND | MF_STRING, IDM_TRAY_EXIT,       TR("tray.exit"));
+
+        // Build quick-switch submenus (Favorites, Keyboard Profiles, Mouse Profiles)
+        const auto& cfg = AppSettings::GetInstance().GetConfig();
+        std::wstring currentKbPath = AudioEngine::GetInstance().GetCurrentKeyboardProfilePath();
+        std::wstring currentMousePath = AudioEngine::GetInstance().GetCurrentMouseProfilePath();
+        std::vector<TrayProfileItem> trayItems;
+
+        HMENU hFavMenu = CreatePopupMenu();
+        AppendProfileMenuEntries(hFavMenu, g_kbProfiles, cfg.kbFavorites, currentKbPath, true, true, trayItems);
+        size_t kbFavCount = trayItems.size();
+        size_t mouseFavCount = 0;
+        for (const auto& p : g_mouseProfiles) {
+            if (IsProfileInFavorites(cfg.mouseFavorites, p.profileJsonPath)) { ++mouseFavCount; }
+        }
+        if (kbFavCount > 0 && mouseFavCount > 0) {
+            AppendMenuW(hFavMenu, MF_SEPARATOR, 0, nullptr);
+        }
+        AppendProfileMenuEntries(hFavMenu, g_mouseProfiles, cfg.mouseFavorites, currentMousePath, false, true, trayItems);
+        if (trayItems.empty()) {
+            AppendMenuW(hFavMenu, MF_STRING | MF_GRAYED, 0, TR("tray.noFavorites"));
+        }
+
+        HMENU hKbMenu = CreatePopupMenu();
+        AppendProfileMenuEntries(hKbMenu, g_kbProfiles, cfg.kbFavorites, currentKbPath, true, false, trayItems);
+        if (g_kbProfiles.empty()) {
+            AppendMenuW(hKbMenu, MF_STRING | MF_GRAYED, 0, TR("tray.noProfiles"));
+        }
+
+        HMENU hMouseMenu = CreatePopupMenu();
+        AppendProfileMenuEntries(hMouseMenu, g_mouseProfiles, cfg.mouseFavorites, currentMousePath, false, false, trayItems);
+        if (g_mouseProfiles.empty()) {
+            AppendMenuW(hMouseMenu, MF_STRING | MF_GRAYED, 0, TR("tray.noProfiles"));
+        }
+
+        InsertMenuW(hSubMenu, IDM_TRAY_MUTE_KB, MF_BYCOMMAND | MF_POPUP | MF_STRING, (UINT_PTR)hFavMenu, TR("tray.favorites"));
+        InsertMenuW(hSubMenu, IDM_TRAY_MUTE_KB, MF_BYCOMMAND | MF_POPUP | MF_STRING, (UINT_PTR)hKbMenu, TR("tray.keyboardProfiles"));
+        InsertMenuW(hSubMenu, IDM_TRAY_MUTE_KB, MF_BYCOMMAND | MF_POPUP | MF_STRING, (UINT_PTR)hMouseMenu, TR("tray.mouseProfiles"));
+        InsertMenuW(hSubMenu, IDM_TRAY_MUTE_KB, MF_BYCOMMAND | MF_SEPARATOR, 0, nullptr);
 
         // Update mute checkmarks
         CheckMenuItem(hSubMenu, IDM_TRAY_MUTE_KB, AudioEngine::GetInstance().IsKeyboardEnabled() ? MF_UNCHECKED : MF_CHECKED);
@@ -1697,6 +1787,19 @@ void ShowTrayMenu(HWND hWnd) {
             SaveCurrentSettings();
         } else if (cmd == IDM_TRAY_EXIT) {
             DestroyWindow(hWnd);
+        } else if (cmd >= IDM_TRAY_PROFILE_BASE && (cmd - IDM_TRAY_PROFILE_BASE) < trayItems.size()) {
+            const TrayProfileItem& selected = trayItems[cmd - IDM_TRAY_PROFILE_BASE];
+            if (selected.isKeyboard && selected.profileIndex < g_kbProfiles.size()) {
+                AudioEngine::GetInstance().LoadKeyboardProfile(g_kbProfiles[selected.profileIndex].profileJsonPath);
+                PopulatePresets();
+                AudioEngine::GetInstance().PlayKey(VK_SPACE, true);
+                SaveCurrentSettings();
+            } else if (!selected.isKeyboard && selected.profileIndex < g_mouseProfiles.size()) {
+                AudioEngine::GetInstance().LoadMouseProfile(g_mouseProfiles[selected.profileIndex].profileJsonPath);
+                PopulatePresets();
+                AudioEngine::GetInstance().PlayMouse("left", true);
+                SaveCurrentSettings();
+            }
         }
     }
 }

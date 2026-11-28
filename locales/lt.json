@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Naudotojo duomenys pašalinti: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Naudotojo duomenys išsaugoti: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Norint užbaigti diegimą, reikalinga administratoriaus prieiga.",
-    "installer.uacTryAgain":  "Norint įdiegti MonkeySounds, reikalinga administratoriaus prieiga. Bandyti dar kartą?"
+    "installer.uacTryAgain":  "Norint įdiegti MonkeySounds, reikalinga administratoriaus prieiga. Bandyti dar kartą?",
+    "tray.favorites":  "Mėgstamiausi",
+    "tray.keyboardProfiles":  "Klaviatūros profiliai",
+    "tray.mouseProfiles":  "Pelės profiliai",
+    "tray.noFavorites":  "(Nėra mėgstamiausių)",
+    "tray.noProfiles":  "(Nėra profilių)"
 }

@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "تم حذف بيانات المستخدم: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "تم الاحتفاظ ببيانات المستخدم: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "مطلوب صلاحيات المسؤول لإكمال التثبيت.",
-    "installer.uacTryAgain":  "مطلوب صلاحيات المسؤول لتثبيت MonkeySounds. هل تريد المحاولة مرة أخرى؟"
+    "installer.uacTryAgain":  "مطلوب صلاحيات المسؤول لتثبيت MonkeySounds. هل تريد المحاولة مرة أخرى؟",
+    "tray.favorites":  "المفضلة",
+    "tray.keyboardProfiles":  "ملفات تعريف لوحة المفاتيح",
+    "tray.mouseProfiles":  "ملفات تعريف الفأرة",
+    "tray.noFavorites":  "(لا توجد مفضلات)",
+    "tray.noProfiles":  "(لا توجد ملفات تعريف)"
 }

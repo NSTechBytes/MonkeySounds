@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Používateľské údaje odstránené: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Používateľské údaje zachované: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Na dokončenie inštalácie sa vyžaduje prístup správcu.",
-    "installer.uacTryAgain":  "Na inštaláciu MonkeySounds sa vyžaduje prístup správcu. Skúsiť znova?"
+    "installer.uacTryAgain":  "Na inštaláciu MonkeySounds sa vyžaduje prístup správcu. Skúsiť znova?",
+    "tray.favorites":  "Obľúbené",
+    "tray.keyboardProfiles":  "Profily klávesnice",
+    "tray.mouseProfiles":  "Profily myši",
+    "tray.noFavorites":  "(Žiadne obľúbené)",
+    "tray.noProfiles":  "(Žiadne profily)"
 }

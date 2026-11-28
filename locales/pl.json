@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Usunięto dane użytkownika: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Dane użytkownika zachowane: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Aby ukończyć instalację, wymagane są uprawnienia administratora.",
-    "installer.uacTryAgain":  "Aby zainstalować MonkeySounds, wymagane są uprawnienia administratora. Spróbować ponownie?"
+    "installer.uacTryAgain":  "Aby zainstalować MonkeySounds, wymagane są uprawnienia administratora. Spróbować ponownie?",
+    "tray.favorites":  "Ulubione",
+    "tray.keyboardProfiles":  "Profile klawiatury",
+    "tray.mouseProfiles":  "Profile myszy",
+    "tray.noFavorites":  "(Brak ulubionych)",
+    "tray.noProfiles":  "(Brak profili)"
 }

@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Data pengguna dihapus: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Data pengguna dipertahankan: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Akses administrator diperlukan untuk menyelesaikan penginstalan.",
-    "installer.uacTryAgain":  "Akses administrator diperlukan untuk menginstal MonkeySounds. Coba lagi?"
+    "installer.uacTryAgain":  "Akses administrator diperlukan untuk menginstal MonkeySounds. Coba lagi?",
+    "tray.favorites":  "Favorit",
+    "tray.keyboardProfiles":  "Profil Keyboard",
+    "tray.mouseProfiles":  "Profil Mouse",
+    "tray.noFavorites":  "(Belum ada favorit)",
+    "tray.noProfiles":  "(Tidak ada profil)"
 }

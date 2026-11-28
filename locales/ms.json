@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Data pengguna dialih keluar: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Data pengguna dikekalkan: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Akses pentadbir diperlukan untuk melengkapkan pemasangan.",
-    "installer.uacTryAgain":  "Akses pentadbir diperlukan untuk memasang MonkeySounds. Cuba lagi?"
+    "installer.uacTryAgain":  "Akses pentadbir diperlukan untuk memasang MonkeySounds. Cuba lagi?",
+    "tray.favorites":  "Kegemaran",
+    "tray.keyboardProfiles":  "Profil Papan Kekunci",
+    "tray.mouseProfiles":  "Profil Tetikus",
+    "tray.noFavorites":  "(Tiada kegemaran)",
+    "tray.noProfiles":  "(Tiada profil)"
 }

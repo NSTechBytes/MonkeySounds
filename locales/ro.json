@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Datele utilizatorului au fost eliminate: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Datele utilizatorului au fost păstrate: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Este necesar accesul de administrator pentru a finaliza instalarea.",
-    "installer.uacTryAgain":  "Este necesar accesul de administrator pentru a instala MonkeySounds. Încercați din nou?"
+    "installer.uacTryAgain":  "Este necesar accesul de administrator pentru a instala MonkeySounds. Încercați din nou?",
+    "tray.favorites":  "Favorite",
+    "tray.keyboardProfiles":  "Profiluri tastatură",
+    "tray.mouseProfiles":  "Profiluri mouse",
+    "tray.noFavorites":  "(Fără favorite)",
+    "tray.noProfiles":  "(Fără profiluri)"
 }

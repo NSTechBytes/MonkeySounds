@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Kullanıcı verileri kaldırıldı: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Kullanıcı verileri korundu: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Kurulumu tamamlamak için yönetici erişimi gereklidir.",
-    "installer.uacTryAgain":  "MonkeySounds kurulumu için yönetici erişimi gereklidir. Tekrar denensin mi?"
+    "installer.uacTryAgain":  "MonkeySounds kurulumu için yönetici erişimi gereklidir. Tekrar denensin mi?",
+    "tray.favorites":  "Favoriler",
+    "tray.keyboardProfiles":  "Klavye Profilleri",
+    "tray.mouseProfiles":  "Fare Profilleri",
+    "tray.noFavorites":  "(Favori yok)",
+    "tray.noProfiles":  "(Profil yok)"
 }

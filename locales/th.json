@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "ลบข้อมูลผู้ใช้แล้ว: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "เก็บรักษาข้อมูลผู้ใช้ไว้แล้ว: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "จำเป็นต้องใช้สิทธิ์ผู้ดูแลระบบเพื่อดำเนินการติดตั้งให้เสร็จสมบูรณ์",
-    "installer.uacTryAgain":  "จำเป็นต้องใช้สิทธิ์ผู้ดูแลระบบเพื่อติดตั้ง MonkeySounds ลองอีกครั้งหรือไม่?"
+    "installer.uacTryAgain":  "จำเป็นต้องใช้สิทธิ์ผู้ดูแลระบบเพื่อติดตั้ง MonkeySounds ลองอีกครั้งหรือไม่?",
+    "tray.favorites":  "รายการโปรด",
+    "tray.keyboardProfiles":  "โปรไฟล์คีย์บอร์ด",
+    "tray.mouseProfiles":  "โปรไฟล์เมาส์",
+    "tray.noFavorites":  "(ไม่มีรายการโปรด)",
+    "tray.noProfiles":  "(ไม่มีโปรไฟล์)"
 }

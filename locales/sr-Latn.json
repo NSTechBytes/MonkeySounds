@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Korisnički podaci uklonjeni: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Korisnički podaci sačuvani: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Za završetak instalacije potreban je administratorski pristup.",
-    "installer.uacTryAgain":  "Za instalaciju programa MonkeySounds potreban je administratorski pristup. Pokušati ponovo?"
+    "installer.uacTryAgain":  "Za instalaciju programa MonkeySounds potreban je administratorski pristup. Pokušati ponovo?",
+    "tray.favorites":  "Omiljeni",
+    "tray.keyboardProfiles":  "Profili tastature",
+    "tray.mouseProfiles":  "Profili miša",
+    "tray.noFavorites":  "(Nema omiljenih)",
+    "tray.noProfiles":  "(Nema profila)"
 }

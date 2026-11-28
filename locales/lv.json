@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Lietotāja dati noņemti: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Lietotāja dati saglabāti: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Lai pabeigtu instalēšanu, ir nepieciešama administratora piekļuve.",
-    "installer.uacTryAgain":  "Lai instalētu MonkeySounds, nepieciešama administratora piekļuve. Mēģināt vēlreiz?"
+    "installer.uacTryAgain":  "Lai instalētu MonkeySounds, nepieciešama administratora piekļuve. Mēģināt vēlreiz?",
+    "tray.favorites":  "Izlase",
+    "tray.keyboardProfiles":  "Tastatūras profili",
+    "tray.mouseProfiles":  "Peles profili",
+    "tray.noFavorites":  "(Nav izlases)",
+    "tray.noProfiles":  "(Nav profilu)"
 }

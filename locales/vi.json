@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Đã xóa dữ liệu người dùng: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Đã giữ lại dữ liệu người dùng: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Cần có quyền quản trị viên để hoàn tất cài đặt.",
-    "installer.uacTryAgain":  "Cần có quyền quản trị viên để cài đặt MonkeySounds. Thử lại?"
+    "installer.uacTryAgain":  "Cần có quyền quản trị viên để cài đặt MonkeySounds. Thử lại?",
+    "tray.favorites":  "Yêu thích",
+    "tray.keyboardProfiles":  "Hồ sơ bàn phím",
+    "tray.mouseProfiles":  "Hồ sơ chuột",
+    "tray.noFavorites":  "(Chưa có mục yêu thích)",
+    "tray.noProfiles":  "(Không có hồ sơ)"
 }

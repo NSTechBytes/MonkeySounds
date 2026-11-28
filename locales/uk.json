@@ -168,5 +168,10 @@
     "installer.dataRemoved":  "Дані користувача видалено: %APPDATA%\\MonkeySounds",
     "installer.dataPreserved":  "Дані користувача збережено: %APPDATA%\\MonkeySounds",
     "installer.uacRequired":  "Для завершення встановлення потрібен доступ адміністратора.",
-    "installer.uacTryAgain":  "Для встановлення MonkeySounds потрібен доступ адміністратора. Спробувати ще раз?"
+    "installer.uacTryAgain":  "Для встановлення MonkeySounds потрібен доступ адміністратора. Спробувати ще раз?",
+    "tray.favorites":  "Обране",
+    "tray.keyboardProfiles":  "Профілі клавіатури",
+    "tray.mouseProfiles":  "Профілі миші",
+    "tray.noFavorites":  "(Немає обраного)",
+    "tray.noProfiles":  "(Немає профілів)"
 }
