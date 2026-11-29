@@ -183,5 +183,15 @@
     "excluded.title":  "แอปพลิเคชันที่ยกเว้น",
     "excluded.desc":  "MonkeySounds จะหยุดเสียงชั่วคราวโดยอัตโนมัติเมื่อแอปเหล่านี้อยู่ในโฟกัส:",
     "excluded.addLabel":  "ชื่อโปรเซส (เช่น discord.exe) หรือเลือกแอปที่กำลังทำงาน:",
-    "excluded.pickRunning":  "-- เลือกแอปที่กำลังทำงาน --"
+    "excluded.pickRunning":  "-- เลือกแอปที่กำลังทำงาน --",
+    "settings.hotkeys":  "ปุ่มลัดส่วนกลาง...",
+    "hotkeys.title":  "ปุ่มลัดส่วนกลาง",
+    "hotkeys.desc":  "คลิกปุ่มแล้วกดปุ่มผสม (เช่น Ctrl+Alt+K) กด Backspace เพื่อล้าง",
+    "hotkeys.toggleKb":  "สลับเสียงคีย์บอร์ด:",
+    "hotkeys.toggleMouse":  "สลับเสียงเมาส์:",
+    "hotkeys.muteAll":  "ปิด / เปิดเสียงทั้งหมด:",
+    "hotkeys.cycleKbFav":  "รายการโปรดคีย์บอร์ดถัดไป:",
+    "hotkeys.cycleMouseFav":  "รายการโปรดเมาส์ถัดไป:",
+    "hotkeys.pressKeys":  "กดปุ่ม...",
+    "hotkeys.none":  "(ไม่มี)"
 }

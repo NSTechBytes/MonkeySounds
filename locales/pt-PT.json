@@ -183,5 +183,15 @@
     "excluded.title":  "Aplicações excluídas",
     "excluded.desc":  "O MonkeySounds irá pausar os sons automaticamente quando uma destas aplicações estiver em foco:",
     "excluded.addLabel":  "Nome do processo (ex. discord.exe) ou escolha uma app em execução:",
-    "excluded.pickRunning":  "-- Escolher aplicação em execução --"
+    "excluded.pickRunning":  "-- Escolher aplicação em execução --",
+    "settings.hotkeys":  "Atalhos globais...",
+    "hotkeys.title":  "Atalhos globais",
+    "hotkeys.desc":  "Clique num botão e prima uma combinação de teclas (ex. Ctrl+Alt+K). Backspace limpa.",
+    "hotkeys.toggleKb":  "Alternar sons do teclado:",
+    "hotkeys.toggleMouse":  "Alternar sons do rato:",
+    "hotkeys.muteAll":  "Silenciar / Ativar tudo:",
+    "hotkeys.cycleKbFav":  "Próximo favorito de teclado:",
+    "hotkeys.cycleMouseFav":  "Próximo favorito de rato:",
+    "hotkeys.pressKeys":  "Prima as teclas...",
+    "hotkeys.none":  "(Nenhum)"
 }

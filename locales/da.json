@@ -183,5 +183,15 @@
     "excluded.title":  "Udelukkede programmer",
     "excluded.desc":  "MonkeySounds sætter automatisk lyde på pause, når en af disse apps er i fokus:",
     "excluded.addLabel":  "Procesnavn (f.eks. discord.exe) eller vælg en kørende app:",
-    "excluded.pickRunning":  "-- Vælg et kørende program --"
+    "excluded.pickRunning":  "-- Vælg et kørende program --",
+    "settings.hotkeys":  "Globale genveje...",
+    "hotkeys.title":  "Globale genveje",
+    "hotkeys.desc":  "Klik på en genvejsknap og tryk en tastekombination (f.eks. Ctrl+Alt+K). Backspace rydder.",
+    "hotkeys.toggleKb":  "Slå tastaturlyde til/fra:",
+    "hotkeys.toggleMouse":  "Slå muselyde til/fra:",
+    "hotkeys.muteAll":  "Slå al lyd fra/til:",
+    "hotkeys.cycleKbFav":  "Næste tastaturfavorit:",
+    "hotkeys.cycleMouseFav":  "Næste musefavorit:",
+    "hotkeys.pressKeys":  "Tryk på taster...",
+    "hotkeys.none":  "(Ingen)"
 }

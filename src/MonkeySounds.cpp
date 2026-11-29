@@ -8,6 +8,7 @@
 #include "ZipUtils.h"
 #include "ProfileWizard.h"
 #include "ExcludedAppsDialog.h"
+#include "Hotkeys.h"
 #include "WindowsTheme.h"
 #include "DpiUtil.h"
 #include "Lang.h"
@@ -122,6 +123,7 @@ HWND g_hIgnoreAutorepeatChk = NULL;
 HWND g_hMuteFullscreenChk = NULL;
 HWND g_hMuteExcludedChk = NULL;
 HWND g_hManageExcludedBtn = NULL;
+HWND g_hHotkeysBtn = NULL;
 HWND g_hUpdateStartupChk = NULL;
 HWND g_hUpdateBgChk = NULL;
 HWND g_hThemeLbl = NULL;
@@ -251,6 +253,7 @@ static void ApplyFontsToControls() {
     sf(g_hMuteFullscreenChk,    g_hFontNormal);
     sf(g_hMuteExcludedChk,      g_hFontNormal);
     sf(g_hManageExcludedBtn,    g_hFontNormal);
+    sf(g_hHotkeysBtn,           g_hFontNormal);
     sf(g_hUpdateStartupChk,     g_hFontNormal);
     sf(g_hUpdateBgChk,          g_hFontNormal);
     sf(g_hThemeLbl,             g_hFontNormal);
@@ -390,6 +393,7 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
 
     SetWindowPos(g_hGroupBehavior,       NULL, S(16), S(190), W-S(50),  S(142), SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hAutoStartChk,        NULL, S(28), S(210), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hHotkeysBtn,          NULL, W-S(190), S(208), S(142), S(24), SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hStartupNotifChk,     NULL, S(28), S(232), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hIgnoreAutorepeatChk, NULL, S(28), S(254), S(320),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hMuteFullscreenChk,   NULL, S(28), S(276), S(340),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
@@ -994,6 +998,14 @@ void CreateControls(HWND hWnd) {
     );
     SetControlFont(g_hManageExcludedBtn, g_hFontNormal);
 
+    g_hHotkeysBtn = CreateWindowExW(
+        0, L"BUTTON", TR("settings.hotkeys"),
+        WS_CHILD | BS_PUSHBUTTON,
+        WINDOW_WIDTH - 190, 208, 142, 24,
+        hWnd, (HMENU)IDC_BTN_GLOBAL_HOTKEYS, g_hInstance, NULL
+    );
+    SetControlFont(g_hHotkeysBtn, g_hFontNormal);
+
     g_hGroupUpdates = CreateWindowExW(
         WS_EX_TRANSPARENT, L"BUTTON", TR("settings.group.updates"),
         WS_CHILD | BS_GROUPBOX,
@@ -1178,6 +1190,7 @@ void UpdateTabVisibility(int tabIndex) {
     ShowWindow(g_hMuteFullscreenChk, showSettings);
     ShowWindow(g_hMuteExcludedChk, showSettings);
     ShowWindow(g_hManageExcludedBtn, showSettings);
+    ShowWindow(g_hHotkeysBtn, showSettings);
     ShowWindow(g_hGroupAppearance, showSettings);
     ShowWindow(g_hThemeLbl, showSettings);
     ShowWindow(g_hThemeCombo, showSettings);
@@ -2168,6 +2181,7 @@ void ApplyLanguageToMainWindow(HWND hWnd) {
     SetWindowTextW(g_hMuteFullscreenChk,   TR("settings.muteFullscreen"));
     SetWindowTextW(g_hMuteExcludedChk,     TR("settings.muteExcluded"));
     SetWindowTextW(g_hManageExcludedBtn,   TR("settings.manageExcluded"));
+    SetWindowTextW(g_hHotkeysBtn,          TR("settings.hotkeys"));
     SetWindowTextW(g_hGroupAppearance,     TR("settings.group.appearance"));
     SetWindowTextW(g_hThemeLbl,            TR("settings.theme"));
     SetWindowTextW(g_hLangLbl,             TR("settings.language"));
@@ -2222,6 +2236,7 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             NULL, FgWinEventProc, 0, 0, WINEVENT_OUTOFCONTEXT | WINEVENT_SKIPOWNPROCESS
         );
         RefreshAutoMuteState();
+        RegisterConfiguredHotkeys(hWnd, AppSettings::GetInstance().GetConfig());
         UpdateCpuUsage();
         ConfigureBackgroundUpdateTimer(hWnd);
         if (AppSettings::GetInstance().GetConfig().checkUpdatesOnStartup) {
@@ -2572,6 +2587,13 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             break;
         }
 
+        case IDC_BTN_GLOBAL_HOTKEYS: {
+            if (ShowHotkeysDialog(hWnd, AppSettings::GetInstance().GetConfig())) {
+                SaveCurrentSettings();
+            }
+            break;
+        }
+
         case IDC_CHK_UPDATE_STARTUP:
             SaveCurrentSettings();
             break;
@@ -2667,6 +2689,72 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
         break;
     }
 
+    case WM_HOTKEY: {
+        int hkId = static_cast<int>(wParam);
+        auto cycleFavorite = [](bool isKeyboard) {
+            const auto& cfg = AppSettings::GetInstance().GetConfig();
+            const auto& profiles = isKeyboard ? g_kbProfiles : g_mouseProfiles;
+            const auto& favs = isKeyboard ? cfg.kbFavorites : cfg.mouseFavorites;
+            std::vector<size_t> favIndices;
+            for (size_t i = 0; i < profiles.size(); ++i) {
+                for (const auto& f : favs) {
+                    if (_wcsicmp(f.c_str(), profiles[i].profileJsonPath.c_str()) == 0) {
+                        favIndices.push_back(i);
+                        break;
+                    }
+                }
+            }
+            if (favIndices.empty()) return;
+
+            std::wstring curPath = isKeyboard
+                ? AudioEngine::GetInstance().GetCurrentKeyboardProfilePath()
+                : AudioEngine::GetInstance().GetCurrentMouseProfilePath();
+            size_t nextPos = 0;
+            for (size_t k = 0; k < favIndices.size(); ++k) {
+                if (_wcsicmp(curPath.c_str(), profiles[favIndices[k]].profileJsonPath.c_str()) == 0) {
+                    nextPos = (k + 1) % favIndices.size();
+                    break;
+                }
+            }
+
+            const std::wstring& targetPath = profiles[favIndices[nextPos]].profileJsonPath;
+            if (isKeyboard) {
+                AudioEngine::GetInstance().LoadKeyboardProfile(targetPath);
+                AudioEngine::GetInstance().PlayKey(VK_SPACE, true);
+            } else {
+                AudioEngine::GetInstance().LoadMouseProfile(targetPath);
+                AudioEngine::GetInstance().PlayMouse("left", true);
+            }
+            PopulatePresets();
+            SaveCurrentSettings();
+        };
+
+        if (hkId == HK_TOGGLE_KEYBOARD) {
+            bool nextState = !AudioEngine::GetInstance().IsKeyboardEnabled();
+            AudioEngine::GetInstance().SetKeyboardEnabled(nextState);
+            Button_SetCheck(g_hKbEnable, nextState ? BST_CHECKED : BST_UNCHECKED);
+            SaveCurrentSettings();
+        } else if (hkId == HK_TOGGLE_MOUSE) {
+            bool nextState = !AudioEngine::GetInstance().IsMouseEnabled();
+            AudioEngine::GetInstance().SetMouseEnabled(nextState);
+            Button_SetCheck(g_hMouseEnable, nextState ? BST_CHECKED : BST_UNCHECKED);
+            SaveCurrentSettings();
+        } else if (hkId == HK_MUTE_ALL) {
+            bool anyEnabled = AudioEngine::GetInstance().IsKeyboardEnabled() || AudioEngine::GetInstance().IsMouseEnabled();
+            bool nextState = !anyEnabled;
+            AudioEngine::GetInstance().SetKeyboardEnabled(nextState);
+            AudioEngine::GetInstance().SetMouseEnabled(nextState);
+            Button_SetCheck(g_hKbEnable, nextState ? BST_CHECKED : BST_UNCHECKED);
+            Button_SetCheck(g_hMouseEnable, nextState ? BST_CHECKED : BST_UNCHECKED);
+            SaveCurrentSettings();
+        } else if (hkId == HK_CYCLE_KB_FAV) {
+            cycleFavorite(true);
+        } else if (hkId == HK_CYCLE_MOUSE_FAV) {
+            cycleFavorite(false);
+        }
+        break;
+    }
+
     case WM_DESTROY: {
         NOTIFYICONDATA nid = {};
         nid.cbSize = sizeof(NOTIFYICONDATA);
@@ -2676,6 +2764,7 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
         InputHook::GetInstance().UninstallHooks();
         AudioEngine::GetInstance().Shutdown();
         if (g_hFgWinEventHook) { UnhookWinEvent(g_hFgWinEventHook); g_hFgWinEventHook = NULL; }
+        UnregisterAllHotkeys(hWnd);
         KillTimer(hWnd, TIMER_CPU_ID);
         KillTimer(hWnd, TIMER_VU_ID);
         KillTimer(hWnd, TIMER_AUTOMUTE_ID);

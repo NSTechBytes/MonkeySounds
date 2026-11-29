@@ -183,5 +183,15 @@
     "excluded.title":  "排除的應用程式",
     "excluded.desc":  "當以下任一應用程式處於焦點時，MonkeySounds 將自動暫停音效:",
     "excluded.addLabel":  "處理程序名稱 (例如 discord.exe) 或選擇執行中的應用程式:",
-    "excluded.pickRunning":  "-- 選擇執行中的應用程式 --"
+    "excluded.pickRunning":  "-- 選擇執行中的應用程式 --",
+    "settings.hotkeys":  "全域快速鍵...",
+    "hotkeys.title":  "全域快速鍵",
+    "hotkeys.desc":  "點擊快速鍵按鈕並按下組合鍵 (例如 Ctrl+Alt+K)。按 Backspace 清除。",
+    "hotkeys.toggleKb":  "切換鍵盤音效:",
+    "hotkeys.toggleMouse":  "切換滑鼠音效:",
+    "hotkeys.muteAll":  "全部靜音 / 取消靜音:",
+    "hotkeys.cycleKbFav":  "下一個最愛鍵盤:",
+    "hotkeys.cycleMouseFav":  "下一個最愛滑鼠:",
+    "hotkeys.pressKeys":  "請按鍵...",
+    "hotkeys.none":  "(無)"
 }

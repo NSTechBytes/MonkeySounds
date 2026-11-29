@@ -183,5 +183,15 @@
     "excluded.title":  "Applicazioni escluse",
     "excluded.desc":  "MonkeySounds metterà in pausa i suoni automaticamente quando una di queste app è in primo piano:",
     "excluded.addLabel":  "Nome processo (es. discord.exe) o scegli un\u0027app in esecuzione:",
-    "excluded.pickRunning":  "-- Scegli un\u0027applicazione in esecuzione --"
+    "excluded.pickRunning":  "-- Scegli un\u0027applicazione in esecuzione --",
+    "settings.hotkeys":  "Scorciatoie globali...",
+    "hotkeys.title":  "Scorciatoie globali",
+    "hotkeys.desc":  "Fai clic su un pulsante e premi una combinazione (es. Ctrl+Alt+K). Backspace per cancellare.",
+    "hotkeys.toggleKb":  "Attiva/disattiva suoni tastiera:",
+    "hotkeys.toggleMouse":  "Attiva/disattiva suoni mouse:",
+    "hotkeys.muteAll":  "Disattiva / Riattiva tutto:",
+    "hotkeys.cycleKbFav":  "Preferito tastiera successivo:",
+    "hotkeys.cycleMouseFav":  "Preferito mouse successivo:",
+    "hotkeys.pressKeys":  "Premi i tasti...",
+    "hotkeys.none":  "(Nessuno)"
 }

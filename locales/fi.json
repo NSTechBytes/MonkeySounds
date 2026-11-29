@@ -183,5 +183,15 @@
     "excluded.title":  "Poissuljetut sovellukset",
     "excluded.desc":  "MonkeySounds keskeyttää äänet automaattisesti, kun jokin näistä sovelluksista on aktiivisena:",
     "excluded.addLabel":  "Prosessin nimi (esim. discord.exe) tai valitse käynnissä oleva sovellus:",
-    "excluded.pickRunning":  "-- Valitse käynnissä oleva sovellus --"
+    "excluded.pickRunning":  "-- Valitse käynnissä oleva sovellus --",
+    "settings.hotkeys":  "Yleiset pikanäppäimet...",
+    "hotkeys.title":  "Yleiset pikanäppäimet",
+    "hotkeys.desc":  "Napsauta painiketta ja paina näppäinyhdistelmää (esim. Ctrl+Alt+K). Backspace tyhjentää.",
+    "hotkeys.toggleKb":  "Näppäimistöäänet päälle/pois:",
+    "hotkeys.toggleMouse":  "Hiiriäänet päälle/pois:",
+    "hotkeys.muteAll":  "Mykistä / Palauta kaikki:",
+    "hotkeys.cycleKbFav":  "Seuraava näppäimistösuosikki:",
+    "hotkeys.cycleMouseFav":  "Seuraava hiirisuosikki:",
+    "hotkeys.pressKeys":  "Paina näppäimiä...",
+    "hotkeys.none":  "(Ei mitään)"
 }

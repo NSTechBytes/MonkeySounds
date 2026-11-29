@@ -183,5 +183,15 @@
     "excluded.title":  "Applications exclues",
     "excluded.desc":  "MonkeySounds mettra automatiquement les sons en pause lorsque l\u0027une de ces applications est active :",
     "excluded.addLabel":  "Nom du processus (ex. discord.exe) ou choisir une application :",
-    "excluded.pickRunning":  "-- Choisir une application en cours --"
+    "excluded.pickRunning":  "-- Choisir une application en cours --",
+    "settings.hotkeys":  "Raccourcis globaux...",
+    "hotkeys.title":  "Raccourcis globaux",
+    "hotkeys.desc":  "Cliquez sur un bouton et appuyez sur une combinaison (ex. Ctrl+Alt+K). Retour arrière pour effacer.",
+    "hotkeys.toggleKb":  "Activer/désactiver sons clavier :",
+    "hotkeys.toggleMouse":  "Activer/désactiver sons souris :",
+    "hotkeys.muteAll":  "Tout couper / réactiver :",
+    "hotkeys.cycleKbFav":  "Favori clavier suivant :",
+    "hotkeys.cycleMouseFav":  "Favori souris suivant :",
+    "hotkeys.pressKeys":  "Appuyez sur les touches...",
+    "hotkeys.none":  "(Aucun)"
 }

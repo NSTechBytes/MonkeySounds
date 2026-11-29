@@ -183,5 +183,15 @@
     "excluded.title":  "Hariç Tutulan Uygulamalar",
     "excluded.desc":  "Bu uygulamalardan biri odaktayken MonkeySounds sesleri otomatik olarak duraklatır:",
     "excluded.addLabel":  "İşlem adı (örn. discord.exe) veya çalışan bir uygulama seçin:",
-    "excluded.pickRunning":  "-- Çalışan uygulama seçin --"
+    "excluded.pickRunning":  "-- Çalışan uygulama seçin --",
+    "settings.hotkeys":  "Genel Kısayollar...",
+    "hotkeys.title":  "Genel Kısayollar",
+    "hotkeys.desc":  "Bir düğmeye tıklayın ve tuş bileşimine basın (örn. Ctrl+Alt+K). Temizlemek için Backspace.",
+    "hotkeys.toggleKb":  "Klavye Seslerini Aç/Kapat:",
+    "hotkeys.toggleMouse":  "Fare Seslerini Aç/Kapat:",
+    "hotkeys.muteAll":  "Tümünü Sessize Al / Aç:",
+    "hotkeys.cycleKbFav":  "Sonraki Favori Klavye:",
+    "hotkeys.cycleMouseFav":  "Sonraki Favori Fare:",
+    "hotkeys.pressKeys":  "Tuşlara basın...",
+    "hotkeys.none":  "(Yok)"
 }

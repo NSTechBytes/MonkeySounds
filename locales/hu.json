@@ -183,5 +183,15 @@
     "excluded.title":  "Kizárt alkalmazások",
     "excluded.desc":  "A MonkeySounds automatikusan szünetelteti a hangokat, ha ezen alkalmazások valamelyike aktív:",
     "excluded.addLabel":  "Folyamat neve (pl. discord.exe) vagy válasszon futó alkalmazást:",
-    "excluded.pickRunning":  "-- Válasszon futó alkalmazást --"
+    "excluded.pickRunning":  "-- Válasszon futó alkalmazást --",
+    "settings.hotkeys":  "Globális gyorsbillentyűk...",
+    "hotkeys.title":  "Globális gyorsbillentyűk",
+    "hotkeys.desc":  "Kattintson a gombra és nyomjon billentyűkombinációt (pl. Ctrl+Alt+K). Backspace törli.",
+    "hotkeys.toggleKb":  "Billentyűzet hangok ki/be:",
+    "hotkeys.toggleMouse":  "Egér hangok ki/be:",
+    "hotkeys.muteAll":  "Összes némítása / feloldása:",
+    "hotkeys.cycleKbFav":  "Következő billentyűzet kedvenc:",
+    "hotkeys.cycleMouseFav":  "Következő egér kedvenc:",
+    "hotkeys.pressKeys":  "Nyomjon billentyűket...",
+    "hotkeys.none":  "(Nincs)"
 }

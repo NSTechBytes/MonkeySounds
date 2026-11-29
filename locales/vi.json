@@ -183,5 +183,15 @@
     "excluded.title":  "Ứng dụng loại trừ",
     "excluded.desc":  "MonkeySounds sẽ tự động tạm dừng âm thanh khi một trong các ứng dụng này đang hoạt động:",
     "excluded.addLabel":  "Tên tiến trình (vd: discord.exe) hoặc chọn ứng dụng đang chạy:",
-    "excluded.pickRunning":  "-- Chọn ứng dụng đang chạy --"
+    "excluded.pickRunning":  "-- Chọn ứng dụng đang chạy --",
+    "settings.hotkeys":  "Phím tắt toàn cục...",
+    "hotkeys.title":  "Phím tắt toàn cục",
+    "hotkeys.desc":  "Nhấn nút và bấm tổ hợp phím (vd Ctrl+Alt+K). Bấm Backspace để xóa.",
+    "hotkeys.toggleKb":  "Bật/tắt âm bàn phím:",
+    "hotkeys.toggleMouse":  "Bật/tắt âm chuột:",
+    "hotkeys.muteAll":  "Tắt / Bật tất cả:",
+    "hotkeys.cycleKbFav":  "Yêu thích bàn phím tiếp:",
+    "hotkeys.cycleMouseFav":  "Yêu thích chuột tiếp:",
+    "hotkeys.pressKeys":  "Nhấn phím...",
+    "hotkeys.none":  "(Không có)"
 }

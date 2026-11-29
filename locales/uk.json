@@ -183,5 +183,15 @@
     "excluded.title":  "Виключені програми",
     "excluded.desc":  "MonkeySounds автоматично призупинить звуки, коли одна з цих програм у фокусі:",
     "excluded.addLabel":  "Ім\u0027я процесу (напр. discord.exe) або виберіть запущену програму:",
-    "excluded.pickRunning":  "-- Виберіть запущену програму --"
+    "excluded.pickRunning":  "-- Виберіть запущену програму --",
+    "settings.hotkeys":  "Глобальні гарячі клавіші...",
+    "hotkeys.title":  "Глобальні гарячі клавіші",
+    "hotkeys.desc":  "Натисніть кнопку та комбінацію клавіш (напр. Ctrl+Alt+K). Backspace очищує.",
+    "hotkeys.toggleKb":  "Увімк/вимк звуки клавіатури:",
+    "hotkeys.toggleMouse":  "Увімк/вимк звуки миші:",
+    "hotkeys.muteAll":  "Вимкнути / Увімкнути все:",
+    "hotkeys.cycleKbFav":  "Наст. обране клавіатури:",
+    "hotkeys.cycleMouseFav":  "Наст. обране миші:",
+    "hotkeys.pressKeys":  "Натисніть клавіші...",
+    "hotkeys.none":  "(Немає)"
 }

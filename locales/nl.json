@@ -183,5 +183,15 @@
     "excluded.title":  "Uitgesloten toepassingen",
     "excluded.desc":  "MonkeySounds pauzeert geluiden automatisch wanneer een van deze apps actief is:",
     "excluded.addLabel":  "Procesnaam (bijv. discord.exe) of kies een actieve app:",
-    "excluded.pickRunning":  "-- Kies een actieve toepassing --"
+    "excluded.pickRunning":  "-- Kies een actieve toepassing --",
+    "settings.hotkeys":  "Globale sneltoetsen...",
+    "hotkeys.title":  "Globale sneltoetsen",
+    "hotkeys.desc":  "Klik op een knop en druk een toetscombinatie in (bijv. Ctrl+Alt+K). Backspace wist.",
+    "hotkeys.toggleKb":  "Toetsenbordgeluiden aan/uit:",
+    "hotkeys.toggleMouse":  "Muisgeluiden aan/uit:",
+    "hotkeys.muteAll":  "Alles dempen / dempen opheffen:",
+    "hotkeys.cycleKbFav":  "Volgende toetsenbordfavoriet:",
+    "hotkeys.cycleMouseFav":  "Volgende muisfavoriet:",
+    "hotkeys.pressKeys":  "Druk op toetsen...",
+    "hotkeys.none":  "(Geen)"
 }

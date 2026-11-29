@@ -183,5 +183,15 @@
     "excluded.title":  "Wykluczone aplikacje",
     "excluded.desc":  "MonkeySounds automatycznie wstrzyma dźwięki, gdy któraś z tych aplikacji jest aktywna:",
     "excluded.addLabel":  "Nazwa procesu (np. discord.exe) lub wybierz uruchomioną aplikację:",
-    "excluded.pickRunning":  "-- Wybierz uruchomioną aplikację --"
+    "excluded.pickRunning":  "-- Wybierz uruchomioną aplikację --",
+    "settings.hotkeys":  "Globalne skróty...",
+    "hotkeys.title":  "Globalne skróty klawiszowe",
+    "hotkeys.desc":  "Kliknij przycisk i naciśnij kombinację klawiszy (np. Ctrl+Alt+K). Backspace czyści.",
+    "hotkeys.toggleKb":  "Przełącz dźwięki klawiatury:",
+    "hotkeys.toggleMouse":  "Przełącz dźwięki myszy:",
+    "hotkeys.muteAll":  "Wycisz / Włącz wszystko:",
+    "hotkeys.cycleKbFav":  "Następny ulubiony klawiatury:",
+    "hotkeys.cycleMouseFav":  "Następny ulubiony myszy:",
+    "hotkeys.pressKeys":  "Naciśnij klawisze...",
+    "hotkeys.none":  "(Brak)"
 }

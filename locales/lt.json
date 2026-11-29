@@ -183,5 +183,15 @@
     "excluded.title":  "Išskirtos programos",
     "excluded.desc":  "MonkeySounds automatiškai pristabdys garsus, kai kuri nors iš šių programų bus aktyvi:",
     "excluded.addLabel":  "Proceso pavadinimas (pvz. discord.exe) arba pasirinkite veikiančią programą:",
-    "excluded.pickRunning":  "-- Pasirinkite veikiančią programą --"
+    "excluded.pickRunning":  "-- Pasirinkite veikiančią programą --",
+    "settings.hotkeys":  "Visuotiniai spartieji klavišai...",
+    "hotkeys.title":  "Visuotiniai spartieji klavišai",
+    "hotkeys.desc":  "Spustelėkite mygtuką ir paspauskite kombinaciją (pvz., Ctrl+Alt+K). Backspace išvalo.",
+    "hotkeys.toggleKb":  "Perjungti klaviatūros garsus:",
+    "hotkeys.toggleMouse":  "Perjungti pelės garsus:",
+    "hotkeys.muteAll":  "Nutildyti / Įjungti visus:",
+    "hotkeys.cycleKbFav":  "Kitas klaviatūros mėgstamas:",
+    "hotkeys.cycleMouseFav":  "Kitas pelės mėgstamas:",
+    "hotkeys.pressKeys":  "Paspauskite klavišus...",
+    "hotkeys.none":  "(Nėra)"
 }

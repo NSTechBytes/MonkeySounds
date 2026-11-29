@@ -183,5 +183,15 @@
     "excluded.title":  "Εξαιρούμενες εφαρμογές",
     "excluded.desc":  "Το MonkeySounds θα παύει αυτόματα τους ήχους όταν εστιάζετε σε μία από αυτές τις εφαρμογές:",
     "excluded.addLabel":  "Όνομα διεργασίας (π.χ. discord.exe) ή επιλέξτε ενεργή εφαρμογή:",
-    "excluded.pickRunning":  "-- Επιλέξτε ενεργή εφαρμογή --"
+    "excluded.pickRunning":  "-- Επιλέξτε ενεργή εφαρμογή --",
+    "settings.hotkeys":  "Καθολικές συντομεύσεις...",
+    "hotkeys.title":  "Καθολικές συντομεύσεις",
+    "hotkeys.desc":  "Κάντε κλικ και πατήστε συνδυασμό (π.χ. Ctrl+Alt+K). Backspace για εκκαθάριση.",
+    "hotkeys.toggleKb":  "Εναλλαγή ήχων πληκτρολογίου:",
+    "hotkeys.toggleMouse":  "Εναλλαγή ήχων ποντικιού:",
+    "hotkeys.muteAll":  "Σίγαση / Επαναφορά όλων:",
+    "hotkeys.cycleKbFav":  "Επόμενο αγαπημένο πληκτρολογίου:",
+    "hotkeys.cycleMouseFav":  "Επόμενο αγαπημένο ποντικιού:",
+    "hotkeys.pressKeys":  "Πατήστε πλήκτρα...",
+    "hotkeys.none":  "(Κανένα)"
 }

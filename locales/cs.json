@@ -183,5 +183,15 @@
     "excluded.title":  "Vyloučené aplikace",
     "excluded.desc":  "MonkeySounds automaticky pozastaví zvuky, když je některá z těchto aplikací aktivní:",
     "excluded.addLabel":  "Název procesu (např. discord.exe) nebo vyberte spuštěnou aplikaci:",
-    "excluded.pickRunning":  "-- Vyberte spuštěnou aplikaci --"
+    "excluded.pickRunning":  "-- Vyberte spuštěnou aplikaci --",
+    "settings.hotkeys":  "Globální zkratky...",
+    "hotkeys.title":  "Globální klávesové zkratky",
+    "hotkeys.desc":  "Klikněte na tlačítko zkratky a stiskněte kombinaci (např. Ctrl+Alt+K). Backspace vymaže.",
+    "hotkeys.toggleKb":  "Přepnout zvuky klávesnice:",
+    "hotkeys.toggleMouse":  "Přepnout zvuky myši:",
+    "hotkeys.muteAll":  "Ztlumit / Zrušit ztlumení:",
+    "hotkeys.cycleKbFav":  "Další oblíbená klávesnice:",
+    "hotkeys.cycleMouseFav":  "Další oblíbená myš:",
+    "hotkeys.pressKeys":  "Stiskněte klávesy...",
+    "hotkeys.none":  "(Žádná)"
 }

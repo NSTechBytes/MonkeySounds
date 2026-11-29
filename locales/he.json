@@ -183,5 +183,15 @@
     "excluded.title":  "יישומים מוחרגים",
     "excluded.desc":  "MonkeySounds ישהה צלילים אוטומטית כאשר אחד מהיישומים האלה במוקד:",
     "excluded.addLabel":  "שם תהליך (למשל discord.exe) או בחר יישום פעיל:",
-    "excluded.pickRunning":  "-- בחר יישום פעיל --"
+    "excluded.pickRunning":  "-- בחר יישום פעיל --",
+    "settings.hotkeys":  "קיצורי דרך גלובליים...",
+    "hotkeys.title":  "קיצורי דרך גלובליים",
+    "hotkeys.desc":  "לחץ על כפתור קיצור ולחץ על צירוף מקשים (למשל Ctrl+Alt+K). Backspace לניקוי.",
+    "hotkeys.toggleKb":  "החלף צלילי מקלדת:",
+    "hotkeys.toggleMouse":  "החלף צלילי עכבר:",
+    "hotkeys.muteAll":  "השתק / בטל השתקת הכל:",
+    "hotkeys.cycleKbFav":  "מועדף מקלדת הבא:",
+    "hotkeys.cycleMouseFav":  "מועדף עכבר הבא:",
+    "hotkeys.pressKeys":  "לחץ על מקשים...",
+    "hotkeys.none":  "(ללא)"
 }

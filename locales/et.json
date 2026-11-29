@@ -183,5 +183,15 @@
     "excluded.title":  "Välistatud rakendused",
     "excluded.desc":  "MonkeySounds peatab helid automaatselt, kui mõni neist rakendustest on fookuses:",
     "excluded.addLabel":  "Protsessi nimi (nt discord.exe) või vali töötav rakendus:",
-    "excluded.pickRunning":  "-- Vali töötav rakendus --"
+    "excluded.pickRunning":  "-- Vali töötav rakendus --",
+    "settings.hotkeys":  "Globaalsed kiirklahvid...",
+    "hotkeys.title":  "Globaalsed kiirklahvid",
+    "hotkeys.desc":  "Klõpsa nupul ja vajuta klahvikombinatsiooni (nt Ctrl+Alt+K). Backspace tühjendab.",
+    "hotkeys.toggleKb":  "Lülita klaviatuuri helid:",
+    "hotkeys.toggleMouse":  "Lülita hiire helid:",
+    "hotkeys.muteAll":  "Vaigista / Lülita kõik sisse:",
+    "hotkeys.cycleKbFav":  "Järgmine klaviatuuri lemmik:",
+    "hotkeys.cycleMouseFav":  "Järgmine hiire lemmik:",
+    "hotkeys.pressKeys":  "Vajuta klahve...",
+    "hotkeys.none":  "(Puudub)"
 }

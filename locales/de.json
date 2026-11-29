@@ -183,5 +183,15 @@
     "excluded.title":  "Ausgeschlossene Anwendungen",
     "excluded.desc":  "MonkeySounds pausiert Sounds automatisch, wenn eine dieser Apps im Fokus ist:",
     "excluded.addLabel":  "Prozessname (z. B. discord.exe) oder laufende App wählen:",
-    "excluded.pickRunning":  "-- Laufende Anwendung wählen --"
+    "excluded.pickRunning":  "-- Laufende Anwendung wählen --",
+    "settings.hotkeys":  "Globale Hotkeys...",
+    "hotkeys.title":  "Globale Hotkeys",
+    "hotkeys.desc":  "Schaltfläche anklicken und Tastenkombination drücken (z. B. Ctrl+Alt+K). Backspace löscht.",
+    "hotkeys.toggleKb":  "Tastaturgeräusche umschalten:",
+    "hotkeys.toggleMouse":  "Mausgeräusche umschalten:",
+    "hotkeys.muteAll":  "Alle stummschalten / aktivieren:",
+    "hotkeys.cycleKbFav":  "Nächster Tastatur-Favorit:",
+    "hotkeys.cycleMouseFav":  "Nächster Maus-Favorit:",
+    "hotkeys.pressKeys":  "Tasten drücken...",
+    "hotkeys.none":  "(Keine)"
 }

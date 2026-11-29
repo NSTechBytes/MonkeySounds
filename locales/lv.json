@@ -183,5 +183,15 @@
     "excluded.title":  "Izslēgtās lietotnes",
     "excluded.desc":  "MonkeySounds automātiski apturēs skaņas, kad kāda no šīm lietotnēm būs fokusā:",
     "excluded.addLabel":  "Procesa nosaukums (piem. discord.exe) vai izvēlieties aktīvu lietotni:",
-    "excluded.pickRunning":  "-- Izvēlieties aktīvu lietotni --"
+    "excluded.pickRunning":  "-- Izvēlieties aktīvu lietotni --",
+    "settings.hotkeys":  "Globālie īsinājumtaustiņi...",
+    "hotkeys.title":  "Globālie īsinājumtaustiņi",
+    "hotkeys.desc":  "Noklikšķiniet uz pogas un nospiediet kombināciju (piem. Ctrl+Alt+K). Backspace notīra.",
+    "hotkeys.toggleKb":  "Pārslēgt tastatūras skaņas:",
+    "hotkeys.toggleMouse":  "Pārslēgt peles skaņas:",
+    "hotkeys.muteAll":  "Izslēgt / Ieslēgt visu:",
+    "hotkeys.cycleKbFav":  "Nākamais tastatūras izlases:",
+    "hotkeys.cycleMouseFav":  "Nākamais peles izlases:",
+    "hotkeys.pressKeys":  "Nospiediet taustiņus...",
+    "hotkeys.none":  "(Nav)"
 }

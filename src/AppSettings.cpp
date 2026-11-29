@@ -82,6 +82,17 @@ void AppSettings::Load() {
                 if (item.is_string())
                     m_config.mouseFavorites.push_back(Utils::Utf8ToWide(item.get<std::string>()));
         }
+
+        if (j.contains("hkToggleKeyboard") && j["hkToggleKeyboard"].is_string())
+            m_config.hkToggleKeyboard = j["hkToggleKeyboard"].get<std::string>();
+        if (j.contains("hkToggleMouse") && j["hkToggleMouse"].is_string())
+            m_config.hkToggleMouse = j["hkToggleMouse"].get<std::string>();
+        if (j.contains("hkMuteAll") && j["hkMuteAll"].is_string())
+            m_config.hkMuteAll = j["hkMuteAll"].get<std::string>();
+        if (j.contains("hkCycleKbFavorite") && j["hkCycleKbFavorite"].is_string())
+            m_config.hkCycleKbFavorite = j["hkCycleKbFavorite"].get<std::string>();
+        if (j.contains("hkCycleMouseFavorite") && j["hkCycleMouseFavorite"].is_string())
+            m_config.hkCycleMouseFavorite = j["hkCycleMouseFavorite"].get<std::string>();
     } catch (...) {}
 
     m_config.autoStart = IsAutoStartEnabled();
@@ -121,6 +132,11 @@ void AppSettings::Save() {
         for (auto& p : m_config.mouseFavorites)
             mouseFavArr.push_back(Utils::WideToUtf8(p));
         j["mouseFavorites"] = mouseFavArr;
+        j["hkToggleKeyboard"] = m_config.hkToggleKeyboard;
+        j["hkToggleMouse"] = m_config.hkToggleMouse;
+        j["hkMuteAll"] = m_config.hkMuteAll;
+        j["hkCycleKbFavorite"] = m_config.hkCycleKbFavorite;
+        j["hkCycleMouseFavorite"] = m_config.hkCycleMouseFavorite;
 
         std::ofstream file(path);
         if (file.is_open()) {

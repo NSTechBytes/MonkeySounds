@@ -183,5 +183,15 @@
     "excluded.title":  "제외된 애플리케이션",
     "excluded.desc":  "다음 앱 중 하나가 포커스 상태일 때 MonkeySounds가 소리를 자동으로 일시 중지합니다:",
     "excluded.addLabel":  "프로세스 이름 (예: discord.exe) 또는 실행 중인 앱 선택:",
-    "excluded.pickRunning":  "-- 실행 중인 앱 선택 --"
+    "excluded.pickRunning":  "-- 실행 중인 앱 선택 --",
+    "settings.hotkeys":  "전역 단축키...",
+    "hotkeys.title":  "전역 단축키",
+    "hotkeys.desc":  "단축키 버튼을 클릭하고 키 조합을 누르세요 (예: Ctrl+Alt+K). Backspace로 지우기.",
+    "hotkeys.toggleKb":  "키보드 소리 켜기/끄기:",
+    "hotkeys.toggleMouse":  "마우스 소리 켜기/끄기:",
+    "hotkeys.muteAll":  "모두 음소거 / 해제:",
+    "hotkeys.cycleKbFav":  "다음 키보드 즐겨찾기:",
+    "hotkeys.cycleMouseFav":  "다음 마우스 즐겨찾기:",
+    "hotkeys.pressKeys":  "키를 누르세요...",
+    "hotkeys.none":  "(없음)"
 }

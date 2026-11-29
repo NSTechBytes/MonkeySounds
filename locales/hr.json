@@ -183,5 +183,15 @@
     "excluded.title":  "Izuzete aplikacije",
     "excluded.desc":  "MonkeySounds će automatski pauzirati zvukove kada je neka od ovih aplikacija u fokusu:",
     "excluded.addLabel":  "Naziv procesa (npr. discord.exe) ili odaberite aktivnu aplikaciju:",
-    "excluded.pickRunning":  "-- Odaberite aktivnu aplikaciju --"
+    "excluded.pickRunning":  "-- Odaberite aktivnu aplikaciju --",
+    "settings.hotkeys":  "Globalni prečaci...",
+    "hotkeys.title":  "Globalni prečaci",
+    "hotkeys.desc":  "Kliknite gumb prečaca i pritisnite kombinaciju tipki (npr. Ctrl+Alt+K). Backspace briše.",
+    "hotkeys.toggleKb":  "Uključi/isključi zvuk tipkovnice:",
+    "hotkeys.toggleMouse":  "Uključi/isključi zvuk miša:",
+    "hotkeys.muteAll":  "Isključi / Uključi sve:",
+    "hotkeys.cycleKbFav":  "Sljedeći favorit tipkovnice:",
+    "hotkeys.cycleMouseFav":  "Sljedeći favorit miša:",
+    "hotkeys.pressKeys":  "Pritisnite tipke...",
+    "hotkeys.none":  "(Ništa)"
 }

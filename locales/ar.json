@@ -183,5 +183,15 @@
     "excluded.title":  "التطبيقات المستبعدة",
     "excluded.desc":  "سيقوم MonkeySounds بإيقاف الأصوات مؤقتاً عند التركيز على أي من هذه التطبيقات:",
     "excluded.addLabel":  "اسم العملية (مثل discord.exe) أو اختر تطبيقاً قيد التشغيل:",
-    "excluded.pickRunning":  "-- اختر تطبيقاً قيد التشغيل --"
+    "excluded.pickRunning":  "-- اختر تطبيقاً قيد التشغيل --",
+    "settings.hotkeys":  "الاختصارات العامة...",
+    "hotkeys.title":  "الاختصارات العامة",
+    "hotkeys.desc":  "انقر على زر الاختصار واضغط مجموعة مفاتيح (مثل Ctrl+Alt+K). اضغط Backspace للمسح.",
+    "hotkeys.toggleKb":  "تبديل أصوات لوحة المفاتيح:",
+    "hotkeys.toggleMouse":  "تبديل أصوات الفأرة:",
+    "hotkeys.muteAll":  "كتم / إلغاء كتم الكل:",
+    "hotkeys.cycleKbFav":  "المفضلة التالية للوحة المفاتيح:",
+    "hotkeys.cycleMouseFav":  "المفضلة التالية للفأرة:",
+    "hotkeys.pressKeys":  "اضغط المفاتيح...",
+    "hotkeys.none":  "(لا شيء)"
 }

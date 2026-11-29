@@ -183,5 +183,15 @@
     "excluded.title":  "Aplikasi Dikecualikan",
     "excluded.desc":  "MonkeySounds akan menjeda suara secara otomatis saat salah satu aplikasi ini aktif:",
     "excluded.addLabel":  "Nama proses (mis. discord.exe) atau pilih aplikasi berjalan:",
-    "excluded.pickRunning":  "-- Pilih aplikasi yang sedang berjalan --"
+    "excluded.pickRunning":  "-- Pilih aplikasi yang sedang berjalan --",
+    "settings.hotkeys":  "Pintasan Global...",
+    "hotkeys.title":  "Pintasan Global",
+    "hotkeys.desc":  "Klik tombol pintasan lalu tekan kombinasi tombol (mis. Ctrl+Alt+K). Backspace untuk menghapus.",
+    "hotkeys.toggleKb":  "Alihkan Suara Keyboard:",
+    "hotkeys.toggleMouse":  "Alihkan Suara Mouse:",
+    "hotkeys.muteAll":  "Bisukan / Aktifkan Semua:",
+    "hotkeys.cycleKbFav":  "Favorit Keyboard Berikutnya:",
+    "hotkeys.cycleMouseFav":  "Favorit Mouse Berikutnya:",
+    "hotkeys.pressKeys":  "Tekan tombol...",
+    "hotkeys.none":  "(Tidak ada)"
 }

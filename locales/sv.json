@@ -183,5 +183,15 @@
     "excluded.title":  "Undantagna program",
     "excluded.desc":  "MonkeySounds pausar ljud automatiskt när någon av dessa appar är i fokus:",
     "excluded.addLabel":  "Processnamn (t.ex. discord.exe) eller välj en pågående app:",
-    "excluded.pickRunning":  "-- Välj ett program som körs --"
+    "excluded.pickRunning":  "-- Välj ett program som körs --",
+    "settings.hotkeys":  "Globala snabbtangenter...",
+    "hotkeys.title":  "Globala snabbtangenter",
+    "hotkeys.desc":  "Klicka på en knapp och tryck en tangentkombination (t.ex. Ctrl+Alt+K). Backspace rensar.",
+    "hotkeys.toggleKb":  "Växla tangentbordsljud:",
+    "hotkeys.toggleMouse":  "Växla musljud:",
+    "hotkeys.muteAll":  "Tysta / Aktivera allt:",
+    "hotkeys.cycleKbFav":  "Nästa tangentbordsfavorit:",
+    "hotkeys.cycleMouseFav":  "Nästa musfavorit:",
+    "hotkeys.pressKeys":  "Tryck på tangenter...",
+    "hotkeys.none":  "(Ingen)"
 }

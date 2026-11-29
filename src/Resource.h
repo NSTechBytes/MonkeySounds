@@ -69,6 +69,7 @@
 #define IDC_CHK_MUTE_FULLSCREEN     1327
 #define IDC_CHK_MUTE_EXCLUDED       1328
 #define IDC_BTN_EXCLUDED_APPS       1329
+#define IDC_BTN_GLOBAL_HOTKEYS      1330
 
 // About tab controls
 #define IDC_STATIC_ABOUT_LOGO       1310

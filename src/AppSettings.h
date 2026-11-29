@@ -22,6 +22,11 @@ struct AppConfig {
     std::wstring audioDeviceId;   // empty = Windows default output device
     std::vector<std::wstring> kbFavorites;    // profile json paths marked as favorite
     std::vector<std::wstring> mouseFavorites; // profile json paths marked as favorite
+    std::string hkToggleKeyboard;
+    std::string hkToggleMouse;
+    std::string hkMuteAll;
+    std::string hkCycleKbFavorite;
+    std::string hkCycleMouseFavorite;
 };
 
 class AppSettings {
