@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <img src=".github/images/AppBanner.jpeg" alt="MonkeySounds Banner" width="100%"/>
 
@@ -16,7 +16,7 @@
 
 <div align="center">
   <a href="https://res.cloudinary.com/xkzylop3/video/upload/v1787455349/monkeysounds_demo.mp4" target="_blank">
-    <img src="https://res.cloudinary.com/xkzylop3/video/upload/so_0,w_720,h_400,c_fill/v1787455349/monkeysounds_demo.jpg" alt="MonkeySounds Demo — Click to Watch" width="720"/>
+    <img src="https://res.cloudinary.com/xkzylop3/video/upload/so_0,w_720,h_400,c_fill/v1787455349/monkeysounds_demo.jpg" alt="MonkeySounds Demo - Click to Watch" width="720"/>
     <br/>
     <img src="https://img.shields.io/badge/▶_Click_to_Watch_Demo-0078D4?style=for-the-badge" alt="Click to Watch Demo"/>
   </a>
@@ -26,17 +26,17 @@
 
 ## What is MonkeySounds?
 
-MonkeySounds is a lightweight Windows app that plays realistic mechanical keyboard and mouse click sounds as you type and click — just like the popular browser extension, but system-wide for **every** application on your PC.
+MonkeySounds is a lightweight Windows app that plays realistic mechanical keyboard and mouse click sounds as you type and click - just like the popular browser extension, but system-wide for **every** application on your PC.
 
 - Runs silently in the system tray with **Favorites**, **Keyboard Profiles**, and **Mouse Profiles** quick-switch submenus
-- Zero performance impact — uses a low-latency audio engine with selectable **Output Audio Device**
+- Zero performance impact - uses a low-latency audio engine with selectable **Output Audio Device**
 - Ships with **16 keyboard profiles** (Cherry MX, Holy Panda, Alpaca, and more) and mouse click, scroll wheel, and side button sounds
-- **Per-app auto-profile switching** — automatically switch profiles based on the active window
-- **Smart auto-mute** — pause sounds in fullscreen, for excluded apps, or whenever your microphone is active
-- **Global Hotkeys** — toggle keyboard/mouse sounds, mute all, or cycle favorite profiles from anywhere
+- **Per-app auto-profile switching** - automatically switch profiles based on the active window
+- **Smart auto-mute** - pause sounds in fullscreen, for excluded apps, or whenever your microphone is active
+- **Global Hotkeys** - toggle keyboard/mouse sounds, mute all, or cycle favorite profiles from anywhere
 - **Light / Dark / System** themes and **39 languages** (including RTL support)
-- Fully customizable — create your own profiles with any audio files you like
-- Portable or installed — your choice
+- Fully customizable - create your own profiles with any audio files you like
+- Portable or installed - your choice
 
 ---
 
@@ -45,13 +45,13 @@ MonkeySounds is a lightweight Windows app that plays realistic mechanical keyboa
 | | |
 |---|---|
 | **OS** | Windows 10 or Windows 11 (64-bit) |
-| **Runtime** | None — the EXE is fully self-contained |
+| **Runtime** | None - the EXE is fully self-contained |
 
 ---
 
 ## Installation
 
-### Option 1 — Installer (recommended for most users)
+### Option 1 - Installer (recommended for most users)
 
 1. Go to the [Releases page](https://github.com/NSTechBytes/MonkeySounds/releases/latest)
 2. Download `MonkeySounds_Setup_vX.X.X.X.exe`
@@ -62,9 +62,9 @@ During installation you will be asked to choose a mode:
 | Mode | Description |
 |---|---|
 | **Standard** | Installs to `Program Files`, creates Start Menu & Desktop shortcuts, adds an uninstaller to Windows Settings |
-| **Portable** | Copies all files to a folder you choose — no registry entries, no shortcuts. Ideal for USB drives or shared PCs |
+| **Portable** | Copies all files to a folder you choose - no registry entries, no shortcuts. Ideal for USB drives or shared PCs |
 
-### Option 2 — Portable ZIP
+### Option 2 - Portable ZIP
 
 If you prefer not to run an installer at all:
 
@@ -87,7 +87,7 @@ Look for the monkey icon near the clock in your taskbar:
 | **Double-click** the tray icon | Opens the main window |
 | **Right-click** the tray icon | Quick menu: **Favorites**, **Keyboard Profiles**, and **Mouse Profiles** 1-click submenus, mute keyboard/mouse, show window, exit |
 
-The app starts playing sounds immediately — just open any text editor and start typing!
+The app starts playing sounds immediately - just open any text editor and start typing!
 
 ---
 
@@ -105,7 +105,7 @@ This is where you control everything about how the sounds work.
 | **Enable Keyboard Sounds** checkbox | Turns keyboard sounds on or off |
 | **+ New Profile...** | Opens the Profile Wizard to create a new sound profile from scratch |
 | **Preset** dropdown | Switch between installed keyboard profiles |
-| **★** (star button) | Mark/unmark the current profile as a favourite — favourites appear at the top of the list |
+| **★** (star button) | Mark/unmark the current profile as a favourite - favourites appear at the top of the list |
 | **ⓘ** (info button) | Shows the profile name, author, description and number of sounds |
 | **▶** (play button) | Plays a quick preview of the current profile |
 | **Export** | Saves the current profile as a `.zip` file you can share |
@@ -179,7 +179,7 @@ MonkeySounds ships with the following profiles out of the box:
 
 ## Creating Your Own Profile
 
-MonkeySounds includes a built-in **Profile Wizard** that walks you through creating a custom profile step by step — no JSON editing required.
+MonkeySounds includes a built-in **Profile Wizard** that walks you through creating a custom profile step by step - no JSON editing required.
 
 Click **+ New Profile...** in either the Keyboard or Mouse section to open it.
 
@@ -195,10 +195,10 @@ Click **+ New Profile...** in either the Keyboard or Mouse section to open it.
 
 ### What the wizard asks for
 
-1. **Profile name, author, description** — so you can identify it later
-2. **Default sounds** — audio files (`.wav`, `.ogg`, `.mp3`) played for any key/button not specifically mapped. You can add multiple files and MonkeySounds will randomly pick one each time for variety
-3. **Specific bindings** *(optional)* — assign different sounds to individual keys (e.g. a louder thock for `Space` and `Enter`)
-4. **Options** — activate the profile immediately after creation, and optionally export it as a `.zip` for sharing
+1. **Profile name, author, description** - so you can identify it later
+2. **Default sounds** - audio files (`.wav`, `.ogg`, `.mp3`) played for any key/button not specifically mapped. You can add multiple files and MonkeySounds will randomly pick one each time for variety
+3. **Specific bindings** *(optional)* - assign different sounds to individual keys (e.g. a louder thock for `Space` and `Enter`)
+4. **Options** - activate the profile immediately after creation, and optionally export it as a `.zip` for sharing
 
 ---
 
@@ -310,6 +310,22 @@ MyProfile/
       {
         "buttons": ["middle"],
         "sound": "click_middle"
+      },
+      {
+        "buttons": ["scroll_up"],
+        "sound": "scroll_up"
+      },
+      {
+        "buttons": ["scroll_down"],
+        "sound": "scroll_down"
+      },
+      {
+        "buttons": ["xbutton1"],
+        "sound": "side_back"
+      },
+      {
+        "buttons": ["xbutton2"],
+        "sound": "side_forward"
       }
     ]
   },
@@ -333,6 +349,30 @@ MyProfile/
       "source": {
         "press": "middle.wav"
       }
+    },
+    {
+      "id": "scroll_up",
+      "source": {
+        "press": "scroll_up.wav"
+      }
+    },
+    {
+      "id": "scroll_down",
+      "source": {
+        "press": "scroll_down.wav"
+      }
+    },
+    {
+      "id": "side_back",
+      "source": {
+        "press": "side_back.wav"
+      }
+    },
+    {
+      "id": "side_forward",
+      "source": {
+        "press": "side_forward.wav"
+      }
     }
   ]
 }
@@ -354,13 +394,13 @@ MyProfile/
 
 > **Tip:** The `release` field is optional. If omitted, no sound plays when the key is released.  
 > **Tip:** Audio files can be `.wav`, `.mp3`, or `.ogg`. Paths are relative to the profile folder.  
-> **Tip:** To add variation, list multiple source IDs in `default` — MonkeySounds picks one at random each time.
+> **Tip:** To add variation, list multiple source IDs in `default` - MonkeySounds picks one at random each time.
 
 ---
 
 ## Key Aliases
 
-When writing `keys.other` rules in `profile.json`, use these names in the `keys` array. MonkeySounds recognizes multiple aliases for each key — use whichever you prefer.
+When writing `keys.other` rules in `profile.json`, use these names in the `keys` array. MonkeySounds recognizes multiple aliases for each key - use whichever you prefer.
 
 ### Regular Keys
 
@@ -453,7 +493,7 @@ Use these in `buttons.other` rules in a mouse `profile.json`:
 ## Sharing profiles
 
 - **Export**: click **Export** next to any preset to save it as a `.zip`
-- **Import**: click **Import ZIP...** and pick the `.zip` — MonkeySounds extracts it and loads it automatically
+- **Import**: click **Import ZIP...** and pick the `.zip` - MonkeySounds extracts it and loads it automatically
 
 The ZIP just needs to contain the profile folder (with `profile.json` at its root).
 
@@ -533,4 +573,5 @@ Pull requests and profile submissions are welcome!
 MonkeySounds is released under the **GNU General Public License v2.0**.
 See [LICENSE.txt](LICENSE.txt) for the full text.
 
-© 2026 MonkeySounds — NSTechBytes
+© 2026 MonkeySounds - NSTechBytes
+
