@@ -341,7 +341,6 @@ Function .onInit
   SetShellVarContext current
   StrCpy $UserAppDataDir "$APPDATA"
   StrCpy $InstallMode "standard"
-  !insertmacro SelectSection ${SecMain}
 
   ${If} ${UAC_IsInnerInstance}
     ${IfNot} ${UAC_IsAdmin}
