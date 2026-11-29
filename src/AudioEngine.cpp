@@ -431,6 +431,18 @@ static std::vector<std::string> GetMouseAliases(const std::string& buttonName) {
     if (norm == "middle" || norm == "click_middle" || norm == "wheel" || norm == "mclick") {
         return { "middle", "click_middle", "wheel", "mclick", "button3" };
     }
+    if (norm == "scroll_up" || norm == "wheel_up" || norm == "scrollup" || norm == "wheelup") {
+        return { "scroll_up", "wheel_up", "scrollup", "wheelup", "scroll" };
+    }
+    if (norm == "scroll_down" || norm == "wheel_down" || norm == "scrolldown" || norm == "wheeldown") {
+        return { "scroll_down", "wheel_down", "scrolldown", "wheeldown", "scroll" };
+    }
+    if (norm == "xbutton1" || norm == "back" || norm == "mouse4" || norm == "button4" || norm == "side1") {
+        return { "xbutton1", "back", "mouse4", "button4", "side1" };
+    }
+    if (norm == "xbutton2" || norm == "forward" || norm == "mouse5" || norm == "button5" || norm == "side2") {
+        return { "xbutton2", "forward", "mouse5", "button5", "side2" };
+    }
     return { norm };
 }
 
@@ -714,7 +726,10 @@ void AudioEngine::PlayMouse(const std::string& buttonName, bool isPress) {
             }
         }
 
-        if (soundId.empty() && !m_currentMouseProfile.defaultButtons.empty()) {
+        std::string normBtn = NormalizeKeyOrId(buttonName);
+        bool isScroll = (normBtn == "scroll_up" || normBtn == "scroll_down" ||
+                         normBtn == "wheel_up"  || normBtn == "wheel_down");
+        if (soundId.empty() && !isScroll && !m_currentMouseProfile.defaultButtons.empty()) {
             std::uniform_int_distribution<size_t> dist(0, m_currentMouseProfile.defaultButtons.size() - 1);
             soundId = m_currentMouseProfile.defaultButtons[dist(m_rng)];
         }

@@ -183,7 +183,7 @@
     "excluded.title":  "Aplikasi Dikecualikan",
     "excluded.desc":  "MonkeySounds akan menjeda bunyi secara automatik apabila mana-mana apl ini difokuskan:",
     "excluded.addLabel":  "Nama proses (cth. discord.exe) atau pilih apl sedang berjalan:",
-    "excluded.pickRunning":  "-- Pilih aplikasi yang sedang berjalan --",
+    "excluded.pickRunning":  "Pilih aplikasi yang sedang berjalan",
     "settings.hotkeys":  "Kekunci Pintas Global...",
     "hotkeys.title":  "Kekunci Pintas Global",
     "hotkeys.desc":  "Klik butang pintasan dan tekan gabungan kekunci (cth. Ctrl+Alt+K). Backspace untuk padam.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Urus Peraturan...",
     "appProfile.colMouse":  "Profil Tetikus",
     "appProfile.addLbl":  "Nama proses (cth. code.exe) atau pilih aplikasi berjalan:",
-    "appProfile.noChange":  "— Tiada perubahan —",
-    "appProfile.pickApp":  "— Pilih aplikasi berjalan —",
+    "appProfile.noChange":  "Tiada perubahan",
+    "appProfile.pickApp":  "Pilih aplikasi berjalan",
     "settings.autoProfile":  "Tukar profil automatik mengikut aplikasi:"
 }

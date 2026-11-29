@@ -183,7 +183,7 @@
     "excluded.title":  "Izuzete aplikacije",
     "excluded.desc":  "MonkeySounds će automatski pauzirati zvukove kada je neka od ovih aplikacija u fokusu:",
     "excluded.addLabel":  "Naziv procesa (npr. discord.exe) ili odaberite aktivnu aplikaciju:",
-    "excluded.pickRunning":  "-- Odaberite aktivnu aplikaciju --",
+    "excluded.pickRunning":  "Odaberite aktivnu aplikaciju",
     "settings.hotkeys":  "Globalni prečaci...",
     "hotkeys.title":  "Globalni prečaci",
     "hotkeys.desc":  "Kliknite gumb prečaca i pritisnite kombinaciju tipki (npr. Ctrl+Alt+K). Backspace briše.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Upravljaj pravilima...",
     "appProfile.colMouse":  "Profil miša",
     "appProfile.addLbl":  "Naziv procesa (npr. code.exe) ili odaberite aktivnu aplikaciju:",
-    "appProfile.noChange":  "— Bez promjene —",
-    "appProfile.pickApp":  "— Odaberite aktivnu aplikaciju —",
+    "appProfile.noChange":  "Bez promjene",
+    "appProfile.pickApp":  "Odaberite aktivnu aplikaciju",
     "settings.autoProfile":  "Automatski mijenjaj profil prema aplikaciji:"
 }

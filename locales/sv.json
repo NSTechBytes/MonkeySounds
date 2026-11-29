@@ -183,7 +183,7 @@
     "excluded.title":  "Undantagna program",
     "excluded.desc":  "MonkeySounds pausar ljud automatiskt när någon av dessa appar är i fokus:",
     "excluded.addLabel":  "Processnamn (t.ex. discord.exe) eller välj en pågående app:",
-    "excluded.pickRunning":  "-- Välj ett program som körs --",
+    "excluded.pickRunning":  "Välj ett program som körs",
     "settings.hotkeys":  "Globala snabbtangenter...",
     "hotkeys.title":  "Globala snabbtangenter",
     "hotkeys.desc":  "Klicka på en knapp och tryck en tangentkombination (t.ex. Ctrl+Alt+K). Backspace rensar.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Hantera regler...",
     "appProfile.colMouse":  "Musprofil",
     "appProfile.addLbl":  "Processnamn (t.ex. code.exe) eller välj en app som körs:",
-    "appProfile.noChange":  "— Ingen ändring —",
-    "appProfile.pickApp":  "— Välj en app som körs —",
+    "appProfile.noChange":  "Ingen ändring",
+    "appProfile.pickApp":  "Välj en app som körs",
     "settings.autoProfile":  "Byt profil automatiskt efter app:"
 }

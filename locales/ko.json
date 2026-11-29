@@ -183,7 +183,7 @@
     "excluded.title":  "제외된 애플리케이션",
     "excluded.desc":  "다음 앱 중 하나가 포커스 상태일 때 MonkeySounds가 소리를 자동으로 일시 중지합니다:",
     "excluded.addLabel":  "프로세스 이름 (예: discord.exe) 또는 실행 중인 앱 선택:",
-    "excluded.pickRunning":  "-- 실행 중인 앱 선택 --",
+    "excluded.pickRunning":  "실행 중인 앱 선택",
     "settings.hotkeys":  "전역 단축키...",
     "hotkeys.title":  "전역 단축키",
     "hotkeys.desc":  "단축키 버튼을 클릭하고 키 조합을 누르세요 (예: Ctrl+Alt+K). Backspace로 지우기.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "규칙 관리...",
     "appProfile.colMouse":  "마우스 프로필",
     "appProfile.addLbl":  "프로세스 이름(예: code.exe) 또는 실행 중인 앱 선택:",
-    "appProfile.noChange":  "— 변경 안 함 —",
-    "appProfile.pickApp":  "— 실행 중인 앱 선택 —",
+    "appProfile.noChange":  "변경 안 함",
+    "appProfile.pickApp":  "실행 중인 앱 선택",
     "settings.autoProfile":  "앱별 프로필 자동 전환:"
 }

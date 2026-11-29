@@ -183,7 +183,7 @@
     "excluded.title":  "Vylúčené aplikácie",
     "excluded.desc":  "MonkeySounds automaticky pozastaví zvuky, keď je niektorá z týchto aplikácií aktívna:",
     "excluded.addLabel":  "Názov procesu (napr. discord.exe) alebo vyberte spustenú aplikáciu:",
-    "excluded.pickRunning":  "-- Vyberte spustenú aplikáciu --",
+    "excluded.pickRunning":  "Vyberte spustenú aplikáciu",
     "settings.hotkeys":  "Globálne skratky...",
     "hotkeys.title":  "Globálne klávesové skratky",
     "hotkeys.desc":  "Kliknite na tlačidlo a stlačte kombináciu klávesov (napr. Ctrl+Alt+K). Backspace vymaže.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Spravovať pravidlá...",
     "appProfile.colMouse":  "Profil myši",
     "appProfile.addLbl":  "Názov procesu (napr. code.exe) alebo vyberte spustenú aplikáciu:",
-    "appProfile.noChange":  "— Bez zmeny —",
-    "appProfile.pickApp":  "— Vyberte spustenú aplikáciu —",
+    "appProfile.noChange":  "Bez zmeny",
+    "appProfile.pickApp":  "Vyberte spustenú aplikáciu",
     "settings.autoProfile":  "Automaticky prepínať profil podľa aplikácie:"
 }

@@ -183,7 +183,7 @@
     "excluded.title":  "Udelukkede programmer",
     "excluded.desc":  "MonkeySounds sætter automatisk lyde på pause, når en af disse apps er i fokus:",
     "excluded.addLabel":  "Procesnavn (f.eks. discord.exe) eller vælg en kørende app:",
-    "excluded.pickRunning":  "-- Vælg et kørende program --",
+    "excluded.pickRunning":  "Vælg et kørende program",
     "settings.hotkeys":  "Globale genveje...",
     "hotkeys.title":  "Globale genveje",
     "hotkeys.desc":  "Klik på en genvejsknap og tryk en tastekombination (f.eks. Ctrl+Alt+K). Backspace rydder.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Administrer regler...",
     "appProfile.colMouse":  "Museprofil",
     "appProfile.addLbl":  "Procesnavn (f.eks. code.exe) eller vælg en kørende app:",
-    "appProfile.noChange":  "— Ingen ændring —",
-    "appProfile.pickApp":  "— Vælg en kørende app —",
+    "appProfile.noChange":  "Ingen ændring",
+    "appProfile.pickApp":  "Vælg en kørende app",
     "settings.autoProfile":  "Skift profil automatisk efter app:"
 }

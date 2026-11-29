@@ -183,7 +183,7 @@
     "excluded.title":  "Ausgeschlossene Anwendungen",
     "excluded.desc":  "MonkeySounds pausiert Sounds automatisch, wenn eine dieser Apps im Fokus ist:",
     "excluded.addLabel":  "Prozessname (z. B. discord.exe) oder laufende App wählen:",
-    "excluded.pickRunning":  "-- Laufende Anwendung wählen --",
+    "excluded.pickRunning":  "Laufende Anwendung wählen",
     "settings.hotkeys":  "Globale Hotkeys...",
     "hotkeys.title":  "Globale Hotkeys",
     "hotkeys.desc":  "Schaltfläche anklicken und Tastenkombination drücken (z. B. Ctrl+Alt+K). Backspace löscht.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Regeln verwalten...",
     "appProfile.colMouse":  "Mausprofil",
     "appProfile.addLbl":  "Prozessname (z. B. code.exe) oder laufende App wählen:",
-    "appProfile.noChange":  "— Keine Änderung —",
-    "appProfile.pickApp":  "— Laufende App wählen —",
+    "appProfile.noChange":  "Keine Änderung",
+    "appProfile.pickApp":  "Laufende App wählen",
     "settings.autoProfile":  "Profil automatisch je App wechseln:"
 }

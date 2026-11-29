@@ -183,7 +183,7 @@
     "excluded.title":  "Išskirtos programos",
     "excluded.desc":  "MonkeySounds automatiškai pristabdys garsus, kai kuri nors iš šių programų bus aktyvi:",
     "excluded.addLabel":  "Proceso pavadinimas (pvz. discord.exe) arba pasirinkite veikiančią programą:",
-    "excluded.pickRunning":  "-- Pasirinkite veikiančią programą --",
+    "excluded.pickRunning":  "Pasirinkite veikiančią programą",
     "settings.hotkeys":  "Visuotiniai spartieji klavišai...",
     "hotkeys.title":  "Visuotiniai spartieji klavišai",
     "hotkeys.desc":  "Spustelėkite mygtuką ir paspauskite kombinaciją (pvz., Ctrl+Alt+K). Backspace išvalo.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Tvarkyti taisykles...",
     "appProfile.colMouse":  "Pelės profilis",
     "appProfile.addLbl":  "Proceso pavadinimas (pvz., code.exe) arba pasirinkite programą:",
-    "appProfile.noChange":  "— Nekeisti —",
-    "appProfile.pickApp":  "— Pasirinkite veikiančią programą —",
+    "appProfile.noChange":  "Nekeisti",
+    "appProfile.pickApp":  "Pasirinkite veikiančią programą",
     "settings.autoProfile":  "Automatiškai perjungti profilį pagal programą:"
 }

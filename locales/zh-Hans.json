@@ -183,7 +183,7 @@
     "excluded.title":  "排除的应用程序",
     "excluded.desc":  "当以下任意应用处于焦点时，MonkeySounds 将自动暂停音效:",
     "excluded.addLabel":  "进程名称 (例如 discord.exe) 或选择正在运行的应用:",
-    "excluded.pickRunning":  "-- 选择正在运行的应用 --",
+    "excluded.pickRunning":  "选择正在运行的应用",
     "settings.hotkeys":  "全局快捷键...",
     "hotkeys.title":  "全局快捷键",
     "hotkeys.desc":  "点击快捷键按钮并按下组合键 (例如 Ctrl+Alt+K)。按 Backspace 清除。",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "管理规则...",
     "appProfile.colMouse":  "鼠标配置文件",
     "appProfile.addLbl":  "进程名称（如 code.exe）或选择正在运行的应用:",
-    "appProfile.noChange":  "— 不更改 —",
-    "appProfile.pickApp":  "— 选择正在运行的应用 —",
+    "appProfile.noChange":  "不更改",
+    "appProfile.pickApp":  "选择正在运行的应用",
     "settings.autoProfile":  "按应用自动切换配置文件:"
 }

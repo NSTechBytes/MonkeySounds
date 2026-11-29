@@ -107,6 +107,31 @@ LRESULT CALLBACK InputHook::LowLevelMouseProc(int nCode, WPARAM wParam, LPARAM l
         case WM_MBUTTONUP:
             AudioEngine::GetInstance().PlayMouse("middle", false);
             break;
+        case WM_MOUSEWHEEL: {
+            MSLLHOOKSTRUCT* pMouse = reinterpret_cast<MSLLHOOKSTRUCT*>(lParam);
+            short delta = static_cast<short>(HIWORD(pMouse->mouseData));
+            if (delta > 0) {
+                AudioEngine::GetInstance().PlayMouse("scroll_up", true);
+                if (g_hMainWnd) PostMessageW(g_hMainWnd, WM_VU_PULSE, 0, 0);
+            } else if (delta < 0) {
+                AudioEngine::GetInstance().PlayMouse("scroll_down", true);
+                if (g_hMainWnd) PostMessageW(g_hMainWnd, WM_VU_PULSE, 0, 0);
+            }
+            break;
+        }
+        case WM_XBUTTONDOWN: {
+            MSLLHOOKSTRUCT* pMouse = reinterpret_cast<MSLLHOOKSTRUCT*>(lParam);
+            WORD xbtn = HIWORD(pMouse->mouseData);
+            AudioEngine::GetInstance().PlayMouse(xbtn == XBUTTON1 ? "xbutton1" : "xbutton2", true);
+            if (g_hMainWnd) PostMessageW(g_hMainWnd, WM_VU_PULSE, 0, 0);
+            break;
+        }
+        case WM_XBUTTONUP: {
+            MSLLHOOKSTRUCT* pMouse = reinterpret_cast<MSLLHOOKSTRUCT*>(lParam);
+            WORD xbtn = HIWORD(pMouse->mouseData);
+            AudioEngine::GetInstance().PlayMouse(xbtn == XBUTTON1 ? "xbutton1" : "xbutton2", false);
+            break;
+        }
         }
     }
     return CallNextHookEx(NULL, nCode, wParam, lParam);

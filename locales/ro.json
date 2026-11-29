@@ -183,7 +183,7 @@
     "excluded.title":  "Aplicații excluse",
     "excluded.desc":  "MonkeySounds va întrerupe automat sunetele când una dintre aceste aplicații este activă:",
     "excluded.addLabel":  "Nume proces (ex. discord.exe) sau alegeți o aplicație activă:",
-    "excluded.pickRunning":  "-- Alegeți o aplicație activă --",
+    "excluded.pickRunning":  "Alegeți o aplicație activă",
     "settings.hotkeys":  "Taste rapide globale...",
     "hotkeys.title":  "Taste rapide globale",
     "hotkeys.desc":  "Faceți clic pe un buton și apăsați o combinație (ex. Ctrl+Alt+K). Backspace șterge.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Gestionează reguli...",
     "appProfile.colMouse":  "Profil mouse",
     "appProfile.addLbl":  "Nume proces (ex. code.exe) sau alege o aplicație activă:",
-    "appProfile.noChange":  "— Fără modificare —",
-    "appProfile.pickApp":  "— Alege o aplicație activă —",
+    "appProfile.noChange":  "Fără modificare",
+    "appProfile.pickApp":  "Alege o aplicație activă",
     "settings.autoProfile":  "Schimbare automată a profilului după aplicație:"
 }

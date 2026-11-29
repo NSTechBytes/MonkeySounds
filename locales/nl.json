@@ -183,7 +183,7 @@
     "excluded.title":  "Uitgesloten toepassingen",
     "excluded.desc":  "MonkeySounds pauzeert geluiden automatisch wanneer een van deze apps actief is:",
     "excluded.addLabel":  "Procesnaam (bijv. discord.exe) of kies een actieve app:",
-    "excluded.pickRunning":  "-- Kies een actieve toepassing --",
+    "excluded.pickRunning":  "Kies een actieve toepassing",
     "settings.hotkeys":  "Globale sneltoetsen...",
     "hotkeys.title":  "Globale sneltoetsen",
     "hotkeys.desc":  "Klik op een knop en druk een toetscombinatie in (bijv. Ctrl+Alt+K). Backspace wist.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Regels beheren...",
     "appProfile.colMouse":  "Muisprofiel",
     "appProfile.addLbl":  "Procesnaam (bijv. code.exe) of kies een actieve app:",
-    "appProfile.noChange":  "— Geen wijziging —",
-    "appProfile.pickApp":  "— Kies een actieve app —",
+    "appProfile.noChange":  "Geen wijziging",
+    "appProfile.pickApp":  "Kies een actieve app",
     "settings.autoProfile":  "Profiel automatisch wisselen per app:"
 }

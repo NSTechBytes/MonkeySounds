@@ -183,7 +183,7 @@
     "excluded.title":  "Ekskluderte programmer",
     "excluded.desc":  "MonkeySounds vil automatisk sette lyder på pause når en av disse appene er i fokus:",
     "excluded.addLabel":  "Prosessnavn (f.eks. discord.exe) eller velg en kjørende app:",
-    "excluded.pickRunning":  "-- Velg et kjørende program --",
+    "excluded.pickRunning":  "Velg et kjørende program",
     "settings.hotkeys":  "Globale hurtigtaster...",
     "hotkeys.title":  "Globale hurtigtaster",
     "hotkeys.desc":  "Klikk på en knapp og trykk en tastekombinasjon (f.eks. Ctrl+Alt+K). Backspace tømmer.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Administrer regler...",
     "appProfile.colMouse":  "Museprofil",
     "appProfile.addLbl":  "Prosessnavn (f.eks. code.exe) eller velg en kjørende app:",
-    "appProfile.noChange":  "— Ingen endring —",
-    "appProfile.pickApp":  "— Velg en kjørende app —",
+    "appProfile.noChange":  "Ingen endring",
+    "appProfile.pickApp":  "Velg en kjørende app",
     "settings.autoProfile":  "Bytt profil automatisk etter app:"
 }

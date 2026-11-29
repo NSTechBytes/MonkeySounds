@@ -183,7 +183,7 @@
     "excluded.title":  "除外アプリケーション",
     "excluded.desc":  "これらのアプリがフォーカスの間、MonkeySounds は自動的にサウンドを一時停止します:",
     "excluded.addLabel":  "プロセス名 (例: discord.exe) または実行中のアプリを選択:",
-    "excluded.pickRunning":  "-- 実行中のアプリを選択 --",
+    "excluded.pickRunning":  "実行中のアプリを選択",
     "settings.hotkeys":  "グローバルホットキー...",
     "hotkeys.title":  "グローバルホットキー",
     "hotkeys.desc":  "ボタンをクリックしてキーの組み合わせを押してください (例: Ctrl+Alt+K)。Backspace でクリア。",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "ルールを管理...",
     "appProfile.colMouse":  "マウスプロファイル",
     "appProfile.addLbl":  "プロセス名 (例: code.exe) または実行中のアプリを選択:",
-    "appProfile.noChange":  "— 変更なし —",
-    "appProfile.pickApp":  "— 実行中のアプリを選択 —",
+    "appProfile.noChange":  "変更なし",
+    "appProfile.pickApp":  "実行中のアプリを選択",
     "settings.autoProfile":  "アプリごとにプロファイルを自動切替:"
 }

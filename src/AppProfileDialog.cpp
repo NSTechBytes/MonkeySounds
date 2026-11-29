@@ -402,7 +402,7 @@ bool ShowAppProfileDialog(HWND hParent,
 
     UINT dpi  = DpiUtil::GetWindowDpi(hParent);
     DWORD style   = WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_VISIBLE;
-    DWORD exStyle = WS_EX_DLGMODALFRAME;
+    DWORD exStyle = WS_EX_DLGMODALFRAME | (Lang::IsRTL() ? WS_EX_LAYOUTRTL : 0);
     // Client area: 490 x 350 logical pixels
     RECT rc{ 0, 0, DpiUtil::Scale(490, dpi), DpiUtil::Scale(350, dpi) };
     AdjustWindowRectEx(&rc, style, FALSE, exStyle);

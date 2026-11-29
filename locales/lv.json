@@ -183,7 +183,7 @@
     "excluded.title":  "Izslēgtās lietotnes",
     "excluded.desc":  "MonkeySounds automātiski apturēs skaņas, kad kāda no šīm lietotnēm būs fokusā:",
     "excluded.addLabel":  "Procesa nosaukums (piem. discord.exe) vai izvēlieties aktīvu lietotni:",
-    "excluded.pickRunning":  "-- Izvēlieties aktīvu lietotni --",
+    "excluded.pickRunning":  "Izvēlieties aktīvu lietotni",
     "settings.hotkeys":  "Globālie īsinājumtaustiņi...",
     "hotkeys.title":  "Globālie īsinājumtaustiņi",
     "hotkeys.desc":  "Noklikšķiniet uz pogas un nospiediet kombināciju (piem. Ctrl+Alt+K). Backspace notīra.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Pārvaldīt kārtulas...",
     "appProfile.colMouse":  "Peles profils",
     "appProfile.addLbl":  "Procesa nosaukums (piem., code.exe) vai izvēlieties lietotni:",
-    "appProfile.noChange":  "— Nemainīt —",
-    "appProfile.pickApp":  "— Izvēlieties strādājošu lietotni —",
+    "appProfile.noChange":  "Nemainīt",
+    "appProfile.pickApp":  "Izvēlieties strādājošu lietotni",
     "settings.autoProfile":  "Automātiski pārslēgt profilu pēc lietotnes:"
 }

@@ -183,7 +183,7 @@
     "excluded.title":  "Ứng dụng loại trừ",
     "excluded.desc":  "MonkeySounds sẽ tự động tạm dừng âm thanh khi một trong các ứng dụng này đang hoạt động:",
     "excluded.addLabel":  "Tên tiến trình (vd: discord.exe) hoặc chọn ứng dụng đang chạy:",
-    "excluded.pickRunning":  "-- Chọn ứng dụng đang chạy --",
+    "excluded.pickRunning":  "Chọn ứng dụng đang chạy",
     "settings.hotkeys":  "Phím tắt toàn cục...",
     "hotkeys.title":  "Phím tắt toàn cục",
     "hotkeys.desc":  "Nhấn nút và bấm tổ hợp phím (vd Ctrl+Alt+K). Bấm Backspace để xóa.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Quản lý quy tắc...",
     "appProfile.colMouse":  "Hồ sơ chuột",
     "appProfile.addLbl":  "Tên tiến trình (vd: code.exe) hoặc chọn ứng dụng đang chạy:",
-    "appProfile.noChange":  "— Không thay đổi —",
-    "appProfile.pickApp":  "— Chọn ứng dụng đang chạy —",
+    "appProfile.noChange":  "Không thay đổi",
+    "appProfile.pickApp":  "Chọn ứng dụng đang chạy",
     "settings.autoProfile":  "Tự động chuyển hồ sơ theo ứng dụng:"
 }

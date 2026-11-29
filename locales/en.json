@@ -183,7 +183,7 @@
     "excluded.title":  "Excluded Applications",
     "excluded.desc":  "MonkeySounds will automatically pause sounds when any of these apps is in focus:",
     "excluded.addLabel":  "Process name (e.g. discord.exe) or pick a running app:",
-    "excluded.pickRunning":  "-- Pick a running application --",
+    "excluded.pickRunning":  "Pick a running application",
     "settings.hotkeys":  "Global Hotkeys...",
     "hotkeys.title":  "Global Hotkeys",
     "hotkeys.desc":  "Click a shortcut button and press a key combination (e.g. Ctrl+Alt+K). Press Backspace to clear.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Manage Rules...",
     "appProfile.colMouse":  "Mouse Profile",
     "appProfile.addLbl":  "Process name (e.g. code.exe) or pick a running app:",
-    "appProfile.noChange":  "— No change —",
-    "appProfile.pickApp":  "— Pick a running app —",
+    "appProfile.noChange":  "No change",
+    "appProfile.pickApp":  "Pick a running app",
     "settings.autoProfile":  "Auto-switch profile by app:"
 }

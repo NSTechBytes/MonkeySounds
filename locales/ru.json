@@ -183,7 +183,7 @@
     "excluded.title":  "Исключённые приложения",
     "excluded.desc":  "MonkeySounds автоматически приостановит звуки, когда одно из этих приложений активно:",
     "excluded.addLabel":  "Имя процесса (напр. discord.exe) или выберите запущенное приложение:",
-    "excluded.pickRunning":  "-- Выберите запущенное приложение --",
+    "excluded.pickRunning":  "Выберите запущенное приложение",
     "settings.hotkeys":  "Глобальные горячие клавиши...",
     "hotkeys.title":  "Глобальные горячие клавиши",
     "hotkeys.desc":  "Нажмите кнопку и введите комбинацию (напр. Ctrl+Alt+K). Backspace очищает.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Правила...",
     "appProfile.colMouse":  "Профиль мыши",
     "appProfile.addLbl":  "Имя процесса (напр. code.exe) или выберите запущенное приложение:",
-    "appProfile.noChange":  "— Без изменений —",
-    "appProfile.pickApp":  "— Выберите приложение —",
+    "appProfile.noChange":  "Без изменений",
+    "appProfile.pickApp":  "Выберите приложение",
     "settings.autoProfile":  "Автопереключение профиля по приложению:"
 }

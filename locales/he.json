@@ -183,7 +183,7 @@
     "excluded.title":  "יישומים מוחרגים",
     "excluded.desc":  "MonkeySounds ישהה צלילים אוטומטית כאשר אחד מהיישומים האלה במוקד:",
     "excluded.addLabel":  "שם תהליך (למשל discord.exe) או בחר יישום פעיל:",
-    "excluded.pickRunning":  "-- בחר יישום פעיל --",
+    "excluded.pickRunning":  "בחר יישום פעיל",
     "settings.hotkeys":  "קיצורי דרך גלובליים...",
     "hotkeys.title":  "קיצורי דרך גלובליים",
     "hotkeys.desc":  "לחץ על כפתור קיצור ולחץ על צירוף מקשים (למשל Ctrl+Alt+K). Backspace לניקוי.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "נהל כללים...",
     "appProfile.colMouse":  "פרופיל עכבר",
     "appProfile.addLbl":  "שם תהליך (למשל code.exe) או בחר אפליקציה פעילה:",
-    "appProfile.noChange":  "— ללא שינוי —",
-    "appProfile.pickApp":  "— בחר אפליקציה פעילה —",
+    "appProfile.noChange":  "ללא שינוי",
+    "appProfile.pickApp":  "בחר אפליקציה פעילה",
     "settings.autoProfile":  "החלף פרופיל אוטומטית לפי אפליקציה:"
 }

@@ -183,7 +183,7 @@
     "excluded.title":  "Wykluczone aplikacje",
     "excluded.desc":  "MonkeySounds automatycznie wstrzyma dźwięki, gdy któraś z tych aplikacji jest aktywna:",
     "excluded.addLabel":  "Nazwa procesu (np. discord.exe) lub wybierz uruchomioną aplikację:",
-    "excluded.pickRunning":  "-- Wybierz uruchomioną aplikację --",
+    "excluded.pickRunning":  "Wybierz uruchomioną aplikację",
     "settings.hotkeys":  "Globalne skróty...",
     "hotkeys.title":  "Globalne skróty klawiszowe",
     "hotkeys.desc":  "Kliknij przycisk i naciśnij kombinację klawiszy (np. Ctrl+Alt+K). Backspace czyści.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Zarządzaj regułami...",
     "appProfile.colMouse":  "Profil myszy",
     "appProfile.addLbl":  "Nazwa procesu (np. code.exe) lub wybierz działającą aplikację:",
-    "appProfile.noChange":  "— Bez zmian —",
-    "appProfile.pickApp":  "— Wybierz działającą aplikację —",
+    "appProfile.noChange":  "Bez zmian",
+    "appProfile.pickApp":  "Wybierz działającą aplikację",
     "settings.autoProfile":  "Automatycznie przełączaj profil wg aplikacji:"
 }

@@ -183,7 +183,7 @@
     "excluded.title":  "Aplicaciones excluidas",
     "excluded.desc":  "MonkeySounds pausará los sonidos automáticamente cuando una de estas aplicaciones esté en primer plano:",
     "excluded.addLabel":  "Nombre del proceso (ej. discord.exe) o elige una aplicación activa:",
-    "excluded.pickRunning":  "-- Elegir una aplicación en ejecución --",
+    "excluded.pickRunning":  "Elegir una aplicación en ejecución",
     "settings.hotkeys":  "Atajos globales...",
     "hotkeys.title":  "Atajos globales",
     "hotkeys.desc":  "Haz clic en un botón y pulsa una combinación (ej. Ctrl+Alt+K). Backspace para borrar.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Gestionar reglas...",
     "appProfile.colMouse":  "Perfil de ratón",
     "appProfile.addLbl":  "Nombre del proceso (ej. code.exe) o elige una app activa:",
-    "appProfile.noChange":  "— Sin cambios —",
-    "appProfile.pickApp":  "— Elegir una app activa —",
+    "appProfile.noChange":  "Sin cambios",
+    "appProfile.pickApp":  "Elegir una app activa",
     "settings.autoProfile":  "Cambiar perfil automáticamente por app:"
 }

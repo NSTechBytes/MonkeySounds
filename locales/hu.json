@@ -183,7 +183,7 @@
     "excluded.title":  "Kizárt alkalmazások",
     "excluded.desc":  "A MonkeySounds automatikusan szünetelteti a hangokat, ha ezen alkalmazások valamelyike aktív:",
     "excluded.addLabel":  "Folyamat neve (pl. discord.exe) vagy válasszon futó alkalmazást:",
-    "excluded.pickRunning":  "-- Válasszon futó alkalmazást --",
+    "excluded.pickRunning":  "Válasszon futó alkalmazást",
     "settings.hotkeys":  "Globális gyorsbillentyűk...",
     "hotkeys.title":  "Globális gyorsbillentyűk",
     "hotkeys.desc":  "Kattintson a gombra és nyomjon billentyűkombinációt (pl. Ctrl+Alt+K). Backspace törli.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Szabályok kezelése...",
     "appProfile.colMouse":  "Egérprofil",
     "appProfile.addLbl":  "Folyamat neve (pl. code.exe) vagy válasszon futó alkalmazást:",
-    "appProfile.noChange":  "— Nincs változás —",
-    "appProfile.pickApp":  "— Válasszon futó alkalmazást —",
+    "appProfile.noChange":  "Nincs változás",
+    "appProfile.pickApp":  "Válasszon futó alkalmazást",
     "settings.autoProfile":  "Profil automatikus váltása alkalmazásonként:"
 }

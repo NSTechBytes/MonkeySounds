@@ -446,7 +446,11 @@ static void PopulateKeyPresets(WizardDialogState* pWiz) {
         const wchar_t* mouseKeys[] = {
             L"left (Left Click)",
             L"right (Right Click)",
-            L"middle (Middle Click / Wheel)"
+            L"middle (Middle Click)",
+            L"scroll_up (Scroll Up)",
+            L"scroll_down (Scroll Down)",
+            L"xbutton1 (Side Back)",
+            L"xbutton2 (Side Forward)"
         };
         for (auto m : mouseKeys) {
             SendMessageW(pWiz->hComboKeyList, CB_ADDSTRING, 0, (LPARAM)m);

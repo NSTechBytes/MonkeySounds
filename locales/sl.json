@@ -183,7 +183,7 @@
     "excluded.title":  "Izključene aplikacije",
     "excluded.desc":  "MonkeySounds bo samodejno začasno ustavil zvoke, ko bo katera od teh aplikacij v fokusu:",
     "excluded.addLabel":  "Ime procesa (npr. discord.exe) ali izberite zagnano aplikacijo:",
-    "excluded.pickRunning":  "-- Izberite zagnano aplikacijo --",
+    "excluded.pickRunning":  "Izberite zagnano aplikacijo",
     "settings.hotkeys":  "Globalne bližnjice...",
     "hotkeys.title":  "Globalne bližnjice",
     "hotkeys.desc":  "Kliknite gumb in pritisnite kombinacijo tipk (npr. Ctrl+Alt+K). Backspace počisti.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Upravljaj pravila...",
     "appProfile.colMouse":  "Profil miške",
     "appProfile.addLbl":  "Ime procesa (npr. code.exe) ali izberite delujočo aplikacijo:",
-    "appProfile.noChange":  "— Brez spremembe —",
-    "appProfile.pickApp":  "— Izberite delujočo aplikacijo —",
+    "appProfile.noChange":  "Brez spremembe",
+    "appProfile.pickApp":  "Izberite delujočo aplikacijo",
     "settings.autoProfile":  "Samodejni preklop profila glede na aplikacijo:"
 }

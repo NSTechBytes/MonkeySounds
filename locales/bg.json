@@ -183,7 +183,7 @@
     "excluded.title":  "Изключени приложения",
     "excluded.desc":  "MonkeySounds ще поставя звуците на пауза, когато някое от тези приложения е на фокус:",
     "excluded.addLabel":  "Име на процес (напр. discord.exe) или изберете работещо приложение:",
-    "excluded.pickRunning":  "-- Изберете работещо приложение --",
+    "excluded.pickRunning":  "Изберете работещо приложение",
     "settings.hotkeys":  "Глобални клавиши...",
     "hotkeys.title":  "Глобални клавишни комбинации",
     "hotkeys.desc":  "Щракнете бутона и натиснете комбинация (напр. Ctrl+Alt+K). Backspace за изчистване.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Правила...",
     "appProfile.colMouse":  "Профил мишка",
     "appProfile.addLbl":  "Име на процес (напр. code.exe) или изберете работещо приложение:",
-    "appProfile.noChange":  "— Без промяна —",
-    "appProfile.pickApp":  "— Изберете работещо приложение —",
+    "appProfile.noChange":  "Без промяна",
+    "appProfile.pickApp":  "Изберете работещо приложение",
     "settings.autoProfile":  "Автоматично превключване по приложение:"
 }

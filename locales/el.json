@@ -183,7 +183,7 @@
     "excluded.title":  "Εξαιρούμενες εφαρμογές",
     "excluded.desc":  "Το MonkeySounds θα παύει αυτόματα τους ήχους όταν εστιάζετε σε μία από αυτές τις εφαρμογές:",
     "excluded.addLabel":  "Όνομα διεργασίας (π.χ. discord.exe) ή επιλέξτε ενεργή εφαρμογή:",
-    "excluded.pickRunning":  "-- Επιλέξτε ενεργή εφαρμογή --",
+    "excluded.pickRunning":  "Επιλέξτε ενεργή εφαρμογή",
     "settings.hotkeys":  "Καθολικές συντομεύσεις...",
     "hotkeys.title":  "Καθολικές συντομεύσεις",
     "hotkeys.desc":  "Κάντε κλικ και πατήστε συνδυασμό (π.χ. Ctrl+Alt+K). Backspace για εκκαθάριση.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Διαχείριση κανόνων...",
     "appProfile.colMouse":  "Προφίλ ποντικιού",
     "appProfile.addLbl":  "Όνομα διεργασίας (π.χ. code.exe) ή επιλέξτε εφαρμογή:",
-    "appProfile.noChange":  "— Χωρίς αλλαγή —",
-    "appProfile.pickApp":  "— Επιλέξτε ενεργή εφαρμογή —",
+    "appProfile.noChange":  "Χωρίς αλλαγή",
+    "appProfile.pickApp":  "Επιλέξτε ενεργή εφαρμογή",
     "settings.autoProfile":  "Αυτόματη εναλλαγή προφίλ ανά εφαρμογή:"
 }

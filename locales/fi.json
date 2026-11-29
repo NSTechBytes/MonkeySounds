@@ -183,7 +183,7 @@
     "excluded.title":  "Poissuljetut sovellukset",
     "excluded.desc":  "MonkeySounds keskeyttää äänet automaattisesti, kun jokin näistä sovelluksista on aktiivisena:",
     "excluded.addLabel":  "Prosessin nimi (esim. discord.exe) tai valitse käynnissä oleva sovellus:",
-    "excluded.pickRunning":  "-- Valitse käynnissä oleva sovellus --",
+    "excluded.pickRunning":  "Valitse käynnissä oleva sovellus",
     "settings.hotkeys":  "Yleiset pikanäppäimet...",
     "hotkeys.title":  "Yleiset pikanäppäimet",
     "hotkeys.desc":  "Napsauta painiketta ja paina näppäinyhdistelmää (esim. Ctrl+Alt+K). Backspace tyhjentää.",
@@ -206,7 +206,7 @@
     "settings.manageAppProfiles":  "Hallitse sääntöjä...",
     "appProfile.colMouse":  "Hiiriprofiili",
     "appProfile.addLbl":  "Prosessin nimi (esim. code.exe) tai valitse käynnissä oleva sovellus:",
-    "appProfile.noChange":  "— Ei muutosta —",
-    "appProfile.pickApp":  "— Valitse käynnissä oleva sovellus —",
+    "appProfile.noChange":  "Ei muutosta",
+    "appProfile.pickApp":  "Valitse käynnissä oleva sovellus",
     "settings.autoProfile":  "Vaihda profiilia automaattisesti sovelluksen mukaan:"
 }

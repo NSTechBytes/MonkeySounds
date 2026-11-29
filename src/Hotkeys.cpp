@@ -457,7 +457,7 @@ bool ShowHotkeysDialog(HWND hParent, AppConfig& inOutCfg) {
 
     UINT dpi = DpiUtil::GetWindowDpi(hParent);
     DWORD style = WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_VISIBLE;
-    DWORD exStyle = WS_EX_DLGMODALFRAME;
+    DWORD exStyle = WS_EX_DLGMODALFRAME | (Lang::IsRTL() ? WS_EX_LAYOUTRTL : 0);
     RECT rcDesired{ 0, 0, DpiUtil::Scale(430, dpi), DpiUtil::Scale(272, dpi) };
     AdjustWindowRectEx(&rcDesired, style, FALSE, exStyle);
     int w = rcDesired.right - rcDesired.left;
