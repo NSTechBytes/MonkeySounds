@@ -264,7 +264,7 @@ static LRESULT CALLBACK ApdWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lP
 
         // OK / Cancel
         py += 6;
-        state->hBtnOk = CreateWindowExW(0, L"BUTTON", L"OK",
+        state->hBtnOk = CreateWindowExW(0, L"BUTTON", TR("common.ok"),
             WS_CHILD | WS_VISIBLE | BS_DEFPUSHBUTTON,
             S(W - 200), S(py), S(90), S(pH), hWnd, (HMENU)(INT_PTR)IDC_APD_BTN_OK, hI, NULL);
         sf(state->hBtnOk);

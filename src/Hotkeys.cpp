@@ -289,7 +289,7 @@ LRESULT CALLBACK HotkeysWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM l
             W - pad - okBtnW, btnY, okBtnW, S(28), hWnd, (HMENU)(INT_PTR)IDC_HK_CANCEL, hInst, NULL);
         SendMessageW(state->hCancel, WM_SETFONT, reinterpret_cast<WPARAM>(state->hFont), TRUE);
 
-        state->hOk = CreateWindowExW(0, L"BUTTON", L"OK",
+        state->hOk = CreateWindowExW(0, L"BUTTON", TR("common.ok"),
             WS_CHILD | WS_VISIBLE | BS_DEFPUSHBUTTON | WS_TABSTOP,
             W - pad - 2 * okBtnW - S(8), btnY, okBtnW, S(28), hWnd, (HMENU)(INT_PTR)IDC_HK_OK, hInst, NULL);
         SendMessageW(state->hOk, WM_SETFONT, reinterpret_cast<WPARAM>(state->hFont), TRUE);

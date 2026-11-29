@@ -232,7 +232,7 @@ LRESULT CALLBACK ExcludedAppsWndProc(HWND hWnd, UINT message, WPARAM wParam, LPA
             WS_CHILD | WS_VISIBLE | BS_PUSHBUTTON | WS_TABSTOP,
             W - pad - btnW, btnY, btnW, S(28), hWnd, (HMENU)(INT_PTR)IDC_EXCL_BTN_CANCEL, hInst, NULL);
 
-        state->hBtnOk = CreateWindowExW(0, L"BUTTON", L"OK",
+        state->hBtnOk = CreateWindowExW(0, L"BUTTON", TR("common.ok"),
             WS_CHILD | WS_VISIBLE | BS_DEFPUSHBUTTON | WS_TABSTOP,
             W - pad - 2 * btnW - S(8), btnY, btnW, S(28), hWnd, (HMENU)(INT_PTR)IDC_EXCL_BTN_OK, hInst, NULL);
 
