@@ -379,8 +379,12 @@ bool ShowExcludedAppsDialog(HWND hParent, std::vector<std::wstring>& inOutExclud
     state.apps = inOutExcludedApps;
 
     UINT dpi = DpiUtil::GetWindowDpi(hParent);
-    int w = DpiUtil::Scale(410, dpi);
-    int h = DpiUtil::Scale(335, dpi);
+    DWORD style = WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_VISIBLE;
+    DWORD exStyle = WS_EX_DLGMODALFRAME;
+    RECT rcDesired{ 0, 0, DpiUtil::Scale(410, dpi), DpiUtil::Scale(330, dpi) };
+    AdjustWindowRectEx(&rcDesired, style, FALSE, exStyle);
+    int w = rcDesired.right - rcDesired.left;
+    int h = rcDesired.bottom - rcDesired.top;
 
     RECT rcParent{};
     GetWindowRect(hParent, &rcParent);
@@ -389,8 +393,8 @@ bool ShowExcludedAppsDialog(HWND hParent, std::vector<std::wstring>& inOutExclud
 
     EnableWindow(hParent, FALSE);
     HWND hDlg = CreateWindowExW(
-        WS_EX_DLGMODALFRAME, kClassName, TR("excluded.title"),
-        WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_VISIBLE,
+        exStyle, kClassName, TR("excluded.title"),
+        style,
         x, y, w, h, hParent, NULL, hInst, &state
     );
 
