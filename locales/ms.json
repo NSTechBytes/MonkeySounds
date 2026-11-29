@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "ms",
     "common.ok":  "OK",
     "tab.about":  "Perihal",
     "tab.settings":  "Tetapan",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Pilihan Nyahpasang",
     "installer.visitGithub":  "Lawati GitHub",
     "installer.welcomeText":  "Program ini akan memasang MonkeySounds pada komputer anda.\n\nMonkeySounds menambah bunyi papan kekunci dan tetikus pada setiap klik.\n\nKlik Seterusnya untuk meneruskan.",
-    "installer.welcomeTitle":  "Selamat datang ke Pemasangan MonkeySounds",
-    "locale":  "ms"
+    "installer.welcomeTitle":  "Selamat datang ke Pemasangan MonkeySounds"
 }

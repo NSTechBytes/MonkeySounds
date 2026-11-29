@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "tr",
     "common.ok":  "Tamam",
     "tab.about":  "Hakkında",
     "tab.settings":  "Ayarlar",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Kaldırma Seçenekleri",
     "installer.visitGithub":  "GitHub\u0027ı Ziyaret Et",
     "installer.welcomeText":  "Bu program MonkeySounds uygulamasını bilgisayarınıza kuracaktır.\n\nMonkeySounds her tuş ve tıklamaya klavye ve fare sesleri ekler.\n\nDevam etmek için İleri\u0027ye tıklayın.",
-    "installer.welcomeTitle":  "MonkeySounds Kurulum Sihirbazına Hoşgeldiniz",
-    "locale":  "tr"
+    "installer.welcomeTitle":  "MonkeySounds Kurulum Sihirbazına Hoşgeldiniz"
 }

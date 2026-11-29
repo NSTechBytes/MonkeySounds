@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "ar",
     "common.ok":  "موافق",
     "tab.about":  "حول",
     "tab.settings":  "الإعدادات",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "خيارات إلغاء التثبيت",
     "installer.visitGithub":  "زيارة GitHub",
     "installer.welcomeText":  "سيقوم هذا البرنامج بتثبيت MonkeySounds على جهازك.\n\nيضيف MonkeySounds أصواتاً ممتعة للوحة المفاتيح والفأرة.\n\nانقر التالي للمتابعة.",
-    "installer.welcomeTitle":  "مرحباً بك في إعداد MonkeySounds",
-    "locale":  "ar"
+    "installer.welcomeTitle":  "مرحباً بك في إعداد MonkeySounds"
 }

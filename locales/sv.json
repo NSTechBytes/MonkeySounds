@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "sv",
     "common.ok":  "OK",
     "tab.about":  "Om",
     "tab.settings":  "Inställningar",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Avinstallationsalternativ",
     "installer.visitGithub":  "Besök GitHub",
     "installer.welcomeText":  "Detta program installerar MonkeySounds på din dator.\n\nMonkeySounds lägger till tangentbords- och musljud vid varje klick.\n\nKlicka på Nästa för att fortsätta.",
-    "installer.welcomeTitle":  "Välkommen till installationen av MonkeySounds",
-    "locale":  "sv"
+    "installer.welcomeTitle":  "Välkommen till installationen av MonkeySounds"
 }

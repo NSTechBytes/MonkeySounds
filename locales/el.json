@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "el",
     "common.ok":  "OK",
     "tab.about":  "Σχετικά",
     "tab.settings":  "Ρυθμίσεις",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Επιλογές απεγκατάστασης",
     "installer.visitGithub":  "Επίσκεψη στο GitHub",
     "installer.welcomeText":  "Αυτό το πρόγραμμα θα εγκαταστήσει το MonkeySounds στον υπολογιστή σας.\n\nΤο MonkeySounds προσθέτει ήχους πληκτρολογίου και ποντικιού σε κάθε κλικ.\n\nΚάντε κλικ στο Επόμενο για συνέχεια.",
-    "installer.welcomeTitle":  "Καλώς ήρθατε στην εγκατάσταση του MonkeySounds",
-    "locale":  "el"
+    "installer.welcomeTitle":  "Καλώς ήρθατε στην εγκατάσταση του MonkeySounds"
 }

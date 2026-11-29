@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "da",
     "common.ok":  "OK",
     "tab.about":  "Om",
     "tab.settings":  "Indstillinger",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Afinstallationsindstillinger",
     "installer.visitGithub":  "Besøg GitHub",
     "installer.welcomeText":  "Dette program installerer MonkeySounds på din computer.\n\nMonkeySounds tilføjer tastatur- og muselyde til hvert klik.\n\nKlik på Næste for at fortsætte.",
-    "installer.welcomeTitle":  "Velkommen til installation af MonkeySounds",
-    "locale":  "da"
+    "installer.welcomeTitle":  "Velkommen til installation af MonkeySounds"
 }

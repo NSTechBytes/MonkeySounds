@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "th",
     "common.ok":  "ตกลง",
     "tab.about":  "เกี่ยวกับ",
     "tab.settings":  "การตั้งค่า",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "ตัวเลือกการถอนการติดตั้ง",
     "installer.visitGithub":  "เยี่ยมชม GitHub",
     "installer.welcomeText":  "โปรแกรมนี้จะติดตั้ง MonkeySounds บนคอมพิวเตอร์ของคุณ\n\nMonkeySounds เพิ่มเสียงคีย์บอร์ดและเมาส์ทุกครั้งที่กด\n\nคลิก ถัดไป เพื่อดำเนินการต่อ",
-    "installer.welcomeTitle":  "ยินดีต้อนรับสู่ตัวติดตั้ง MonkeySounds",
-    "locale":  "th"
+    "installer.welcomeTitle":  "ยินดีต้อนรับสู่ตัวติดตั้ง MonkeySounds"
 }

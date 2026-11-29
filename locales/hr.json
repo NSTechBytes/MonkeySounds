@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "hr",
     "common.ok":  "U redu",
     "tab.about":  "O programu",
     "tab.settings":  "Postavke",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Mogućnosti deinstalacije",
     "installer.visitGithub":  "Posjetite GitHub",
     "installer.welcomeText":  "Ovaj će program instalirati MonkeySounds na vaše računalo.\n\nMonkeySounds dodaje zvukove tipkovnice i miša svakom kliku.\n\nKliknite Dalje za nastavak.",
-    "installer.welcomeTitle":  "Dobrodošli u instalaciju MonkeySounds",
-    "locale":  "hr"
+    "installer.welcomeTitle":  "Dobrodošli u instalaciju MonkeySounds"
 }

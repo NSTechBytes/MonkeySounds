@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "he",
     "common.ok":  "אישור",
     "tab.about":  "אודות",
     "tab.settings":  "הגדרות",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "אפשרויות הסרת התקנה",
     "installer.visitGithub":  "בקר ב-GitHub",
     "installer.welcomeText":  "תוכנית זו תתקין את MonkeySounds במחשב שלך.\n\nMonkeySounds מוסיפה צלילי מקלדת ועכבר לכל לחיצה.\n\nלחץ על הבא כדי להמשיך.",
-    "installer.welcomeTitle":  "ברוך הבא להתקנת MonkeySounds",
-    "locale":  "he"
+    "installer.welcomeTitle":  "ברוך הבא להתקנת MonkeySounds"
 }

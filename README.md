@@ -28,9 +28,13 @@
 
 MonkeySounds is a lightweight Windows app that plays realistic mechanical keyboard and mouse click sounds as you type and click — just like the popular browser extension, but system-wide for **every** application on your PC.
 
-- Runs silently in the system tray
-- Zero performance impact — uses a low-latency audio engine
-- Ships with **16 keyboard profiles** (Cherry MX, Holy Panda, Alpaca, and more)
+- Runs silently in the system tray with **Favorites**, **Keyboard Profiles**, and **Mouse Profiles** quick-switch submenus
+- Zero performance impact — uses a low-latency audio engine with selectable **Output Audio Device**
+- Ships with **16 keyboard profiles** (Cherry MX, Holy Panda, Alpaca, and more) and mouse click, scroll wheel, and side button sounds
+- **Per-app auto-profile switching** — automatically switch profiles based on the active window
+- **Smart auto-mute** — pause sounds in fullscreen, for excluded apps, or whenever your microphone is active
+- **Global Hotkeys** — toggle keyboard/mouse sounds, mute all, or cycle favorite profiles from anywhere
+- **Light / Dark / System** themes and **39 languages** (including RTL support)
 - Fully customizable — create your own profiles with any audio files you like
 - Portable or installed — your choice
 
@@ -81,7 +85,7 @@ Look for the monkey icon near the clock in your taskbar:
 | Action | Result |
 |---|---|
 | **Double-click** the tray icon | Opens the main window |
-| **Right-click** the tray icon | Quick menu: mute keyboard, mute mouse, open settings, exit |
+| **Right-click** the tray icon | Quick menu: **Favorites**, **Keyboard Profiles**, and **Mouse Profiles** 1-click submenus, mute keyboard/mouse, show window, exit |
 
 The app starts playing sounds immediately — just open any text editor and start typing!
 
@@ -121,10 +125,18 @@ The Mouse Sounds section works exactly the same way as Keyboard Sounds, but cont
 
 | Option | Description |
 |---|---|
-| **Current Version** | Shows the installed version of MonkeySounds |
-| **Check for Updates** | Opens the GitHub releases page in your browser |
+| **Theme** | Choose **System**, **Light**, or **Dark** mode |
+| **Language** | Choose from **39 languages** (including RTL layout support) |
+| **Output Device** | Pick a specific audio playback device (e.g. headphones only) or **System Default** |
 | **Auto-start on Windows startup** | MonkeySounds will launch automatically when you log in |
+| **Global Hotkeys...** | Configure global shortcuts to toggle Keyboard Sounds, toggle Mouse Sounds, Mute/Unmute All, or cycle Favorite Keyboard/Mouse profiles |
 | **Show notification on startup** | Shows a tray balloon when the app starts in the background |
+| **Ignore key autorepeat** | Ignores OS key-repeat events while holding down a key |
+| **Auto-mute when an app is in fullscreen** | Automatically pauses sounds whenever any fullscreen app/game is active |
+| **Auto-mute for excluded apps** / **Excluded Apps...** | Pause sounds whenever specified apps (e.g. games, Discord, Zoom, OBS) are in focus |
+| **Auto-mute when microphone is in use** | Automatically pauses sounds while any app is actively using your microphone (WASAPI detection) |
+| **Auto-switch profile by app** / **Manage Rules...** | Automatically switch keyboard/mouse profiles based on the active window, restoring your default profile when switching back |
+| **Current Version** / **Check for Updates** | Shows the installed version and checks GitHub for updates (with optional startup & background checks) |
 
 ### About Tab
 
@@ -431,6 +443,10 @@ Use these in `buttons.other` rules in a mouse `profile.json`:
 | Left click | `left`, `click_left`, `primary`, `lclick`, `button1` |
 | Right click | `right`, `click_right`, `secondary`, `rclick`, `button2` |
 | Middle click | `middle`, `click_middle`, `wheel`, `mclick`, `button3` |
+| Scroll up | `scroll_up`, `wheel_up`, `scrollup`, `wheelup`, `scroll` |
+| Scroll down | `scroll_down`, `wheel_down`, `scrolldown`, `wheeldown`, `scroll` |
+| Side button 1 (Back) | `xbutton1`, `back`, `mouse4`, `button4`, `side1` |
+| Side button 2 (Forward) | `xbutton2`, `forward`, `mouse5`, `button5`, `side2` |
 
 ---
 
@@ -489,7 +505,7 @@ cd MonkeySounds
 ```
 
 The compiled EXE ends up in `x64\Release\MonkeySounds.exe`.
-The `dist\` folder contains the EXE and `Sounds\` folder ready for distribution.
+The `dist\` folder contains the EXE, `Sounds\`, and `locales\` folders ready for distribution.
 
 ---
 

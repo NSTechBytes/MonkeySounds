@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "lt",
     "common.ok":  "Gerai",
     "tab.about":  "Apie",
     "tab.settings":  "Nustatymai",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Šalinimo parinktys",
     "installer.visitGithub":  "Apsilankyti GitHub",
     "installer.welcomeText":  "Ši programa įdiegs MonkeySounds jūsų kompiuteryje.\n\nMonkeySounds prideda klaviatūros ir pelės garsus kiekvienam paspaudimui.\n\nSpustelėkite Pirmyn, kad tęstumėte.",
-    "installer.welcomeTitle":  "Sveiki atvykę į MonkeySounds diegimą",
-    "locale":  "lt"
+    "installer.welcomeTitle":  "Sveiki atvykę į MonkeySounds diegimą"
 }

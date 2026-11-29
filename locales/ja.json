@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "ja",
     "common.ok":  "OK",
     "tab.about":  "情報",
     "tab.settings":  "設定",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "アンインストールオプション",
     "installer.visitGithub":  "GitHubを訪問する",
     "installer.welcomeText":  "このプログラムはコンピューターに MonkeySounds をインストールします。\n\nMonkeySounds はキーボードとマウスの音を追加します。\n\n次へをクリックして続行してください。",
-    "installer.welcomeTitle":  "MonkeySounds セットアップへようこそ",
-    "locale":  "ja"
+    "installer.welcomeTitle":  "MonkeySounds セットアップへようこそ"
 }

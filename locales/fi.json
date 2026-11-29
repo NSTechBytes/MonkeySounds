@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "fi",
     "common.ok":  "OK",
     "tab.about":  "Tietoja",
     "tab.settings":  "Asetukset",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Asennuksen poiston asetukset",
     "installer.visitGithub":  "Käy GitHubissa",
     "installer.welcomeText":  "Tämä ohjelma asentaa sovelluksen MonkeySounds tietokoneellesi.\n\nMonkeySounds lisää näppäimistö- ja hiiriäänet jokaiseen painallukseen.\n\nJatka napsauttamalla Seuraava.",
-    "installer.welcomeTitle":  "Tervetuloa MonkeySounds -asennukseen",
-    "locale":  "fi"
+    "installer.welcomeTitle":  "Tervetuloa MonkeySounds -asennukseen"
 }

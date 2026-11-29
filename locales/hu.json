@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "hu",
     "common.ok":  "OK",
     "tab.about":  "Névjegy",
     "tab.settings":  "Beállítások",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Eltávolítási beállítások",
     "installer.visitGithub":  "GitHub megtekintése",
     "installer.welcomeText":  "Ez a program telepíti a MonkeySounds alkalmazást a számítógépére.\n\nA MonkeySounds billentyűzet- és egérhangokat ad minden kattintáshoz.\n\nA folytatáshoz kattintson a Tovább gombra.",
-    "installer.welcomeTitle":  "Üdvözli a MonkeySounds telepítője",
-    "locale":  "hu"
+    "installer.welcomeTitle":  "Üdvözli a MonkeySounds telepítője"
 }

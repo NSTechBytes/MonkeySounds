@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "en",
     "common.ok":  "OK",
     "tab.about":  "About",
     "tab.settings":  "Settings",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Uninstall Options",
     "installer.visitGithub":  "Visit GitHub",
     "installer.welcomeText":  "This will install MonkeySounds on your computer.\n\nMonkeySounds adds satisfying keyboard and mouse sounds to every click and keystroke.\n\nClick Next to continue.",
-    "installer.welcomeTitle":  "Welcome to MonkeySounds Setup",
-    "locale":  "en"
+    "installer.welcomeTitle":  "Welcome to MonkeySounds Setup"
 }

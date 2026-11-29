@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "lv",
     "common.ok":  "Labi",
     "tab.about":  "Par",
     "tab.settings":  "Iestatījumi",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Atinstalēšanas opcijas",
     "installer.visitGithub":  "Apmeklēt GitHub",
     "installer.welcomeText":  "Šī programma instalēs MonkeySounds jūsu datorā.\n\nMonkeySounds pievieno tastatūras un peles skaņas katram klikšķim.\n\nNoklikšķiniet uz Tālāk, lai turpinātu.",
-    "installer.welcomeTitle":  "Laipni lūdzam MonkeySounds instalācijā",
-    "locale":  "lv"
+    "installer.welcomeTitle":  "Laipni lūdzam MonkeySounds instalācijā"
 }

@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "fr",
     "common.ok":  "OK",
     "tab.about":  "À propos",
     "tab.settings":  "Paramètres",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Options de désinstallation",
     "installer.visitGithub":  "Visiter GitHub",
     "installer.welcomeText":  "Ce programme va installer MonkeySounds sur votre ordinateur.\n\nMonkeySounds ajoute des sons de clavier et de souris à chaque frappe.\n\nCliquez sur Suivant pour continuer.",
-    "installer.welcomeTitle":  "Bienvenue dans l\u0027installation de MonkeySounds",
-    "locale":  "fr"
+    "installer.welcomeTitle":  "Bienvenue dans l\u0027installation de MonkeySounds"
 }

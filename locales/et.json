@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "et",
     "common.ok":  "OK",
     "tab.about":  "Teave",
     "tab.settings":  "Sätted",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Desinstallimise suvandid",
     "installer.visitGithub":  "Külasta GitHubi",
     "installer.welcomeText":  "See programm paigaldab MonkeySounds teie arvutisse.\n\nMonkeySounds lisab igale klõpsule ja klahvivajutusele heli.\n\nJätkamiseks klõpsake Edasi.",
-    "installer.welcomeTitle":  "Tere tulemast MonkeySounds paigaldamisse",
-    "locale":  "et"
+    "installer.welcomeTitle":  "Tere tulemast MonkeySounds paigaldamisse"
 }

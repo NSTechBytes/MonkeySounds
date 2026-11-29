@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "id",
     "common.ok":  "OK",
     "tab.about":  "Tentang",
     "tab.settings":  "Pengaturan",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Opsi Penghapusan Instalasi",
     "installer.visitGithub":  "Kunjungi GitHub",
     "installer.welcomeText":  "Program ini akan memasang MonkeySounds di komputer Anda.\n\nMonkeySounds menambahkan suara keyboard dan mouse pada setiap klik.\n\nKlik Lanjut untuk melanjutkan.",
-    "installer.welcomeTitle":  "Selamat datang di Penginstal MonkeySounds",
-    "locale":  "id"
+    "installer.welcomeTitle":  "Selamat datang di Penginstal MonkeySounds"
 }

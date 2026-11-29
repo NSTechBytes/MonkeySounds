@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "ro",
     "common.ok":  "OK",
     "tab.about":  "Despre",
     "tab.settings":  "Setări",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Opțiuni de dezinstalare",
     "installer.visitGithub":  "Vizitați GitHub",
     "installer.welcomeText":  "Acest program va instala MonkeySounds pe calculatorul dvs.\n\nMonkeySounds adaugă sunete de tastatură și mouse la fiecare apăsare.\n\nFaceți clic pe Următorul pentru a continua.",
-    "installer.welcomeTitle":  "Bun venit la instalarea MonkeySounds",
-    "locale":  "ro"
+    "installer.welcomeTitle":  "Bun venit la instalarea MonkeySounds"
 }

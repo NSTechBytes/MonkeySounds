@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "nl",
     "common.ok":  "OK",
     "tab.about":  "Over",
     "tab.settings":  "Instellingen",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Verwijderopties",
     "installer.visitGithub":  "GitHub bezoeken",
     "installer.welcomeText":  "Dit programma installeert MonkeySounds op uw computer.\n\nMonkeySounds voegt toetsenbord- en muisgeluiden toe aan elke klik.\n\nKlik op Volgende om door te gaan.",
-    "installer.welcomeTitle":  "Welkom bij de installatie van MonkeySounds",
-    "locale":  "nl"
+    "installer.welcomeTitle":  "Welkom bij de installatie van MonkeySounds"
 }

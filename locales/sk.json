@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "sk",
     "common.ok":  "OK",
     "tab.about":  "O programe",
     "tab.settings":  "Nastavenia",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Možnosti odinštalovania",
     "installer.visitGithub":  "Navštíviť GitHub",
     "installer.welcomeText":  "Tento program nainštaluje MonkeySounds do vášho počítača.\n\nMonkeySounds pridáva zvuky klávesnice a myši ku každému stlačeniu.\n\nPokračujte kliknutím na Ďalej.",
-    "installer.welcomeTitle":  "Vitajte v inštalátore MonkeySounds",
-    "locale":  "sk"
+    "installer.welcomeTitle":  "Vitajte v inštalátore MonkeySounds"
 }

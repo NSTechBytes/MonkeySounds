@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "zh-Hans",
     "common.ok":  "确定",
     "tab.about":  "关于",
     "tab.settings":  "设置",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "卸载选项",
     "installer.visitGithub":  "访问 GitHub",
     "installer.welcomeText":  "此程序将在您的计算机上安装 MonkeySounds。\n\nMonkeySounds 为每次点击和按键添加悦耳的声音。\n\n点击“下一步”继续。",
-    "installer.welcomeTitle":  "欢迎安装 MonkeySounds",
-    "locale":  "zh-Hans"
+    "installer.welcomeTitle":  "欢迎安装 MonkeySounds"
 }

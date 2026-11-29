@@ -1,4 +1,5 @@
 ﻿{
+    "locale":  "vi",
     "common.ok":  "OK",
     "tab.about":  "Giới thiệu",
     "tab.settings":  "Cài đặt",
@@ -208,6 +209,5 @@
     "installer.uninstallOptions":  "Tùy chọn gỡ cài đặt",
     "installer.visitGithub":  "Truy cập GitHub",
     "installer.welcomeText":  "Chương trình này sẽ cài đặt MonkeySounds trên máy tính của bạn.\n\nMonkeySounds thêm âm thanh bàn phím và chuột vào mỗi lần nhấp.\n\nNhấp Tiếp theo để tiếp tục.",
-    "installer.welcomeTitle":  "Chào mừng đến với trình cài đặt MonkeySounds",
-    "locale":  "vi"
+    "installer.welcomeTitle":  "Chào mừng đến với trình cài đặt MonkeySounds"
 }
