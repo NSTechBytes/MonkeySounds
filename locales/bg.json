@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "bg",
     "tab.sounds":  "Звуци",
     "tab.settings":  "Настройки",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Следващ любим за клавиатура:",
     "hotkeys.cycleMouseFav":  "Следващ любим за мишка:",
     "hotkeys.pressKeys":  "Натиснете клавиши...",
-    "hotkeys.none":  "(Няма)"
+    "hotkeys.none":  "(Няма)",
+    "settings.muteMic":  "Автоматично заглушаване при активен микрофон"
 }

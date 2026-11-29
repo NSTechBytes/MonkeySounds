@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "lt",
     "tab.sounds":  "Garsai",
     "tab.settings":  "Nustatymai",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Kitas klaviatūros mėgstamas:",
     "hotkeys.cycleMouseFav":  "Kitas pelės mėgstamas:",
     "hotkeys.pressKeys":  "Paspauskite klavišus...",
-    "hotkeys.none":  "(Nėra)"
+    "hotkeys.none":  "(Nėra)",
+    "settings.muteMic":  "Automatiškai nutildyti, kai naudojamas mikrofonas"
 }

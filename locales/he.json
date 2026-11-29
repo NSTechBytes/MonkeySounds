@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "he",
     "tab.sounds":  "צלילים",
     "tab.settings":  "הגדרות",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "מועדף מקלדת הבא:",
     "hotkeys.cycleMouseFav":  "מועדף עכבר הבא:",
     "hotkeys.pressKeys":  "לחץ על מקשים...",
-    "hotkeys.none":  "(ללא)"
+    "hotkeys.none":  "(ללא)",
+    "settings.muteMic":  "השתק אוטומטי כשהמיקרופון בשימוש"
 }

@@ -105,6 +105,7 @@ static const std::unordered_map<std::string, std::wstring> kFallback = {
     {"settings.ignoreAutorepeat",   L"Ignore key autorepeat (typing & gaming)"},
     {"settings.muteFullscreen",     L"Auto-mute when an app is in fullscreen"},
     {"settings.muteExcluded",       L"Auto-mute for excluded apps:"},
+    {"settings.muteMic",            L"Auto-mute when microphone is in use"},
     {"settings.manageExcluded",     L"Excluded Apps..."},
     {"excluded.title",              L"Excluded Applications"},
     {"excluded.desc",               L"MonkeySounds will automatically pause sounds when any of these apps is in focus:"},

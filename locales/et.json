@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "et",
     "tab.sounds":  "Helid",
     "tab.settings":  "Sätted",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Järgmine klaviatuuri lemmik:",
     "hotkeys.cycleMouseFav":  "Järgmine hiire lemmik:",
     "hotkeys.pressKeys":  "Vajuta klahve...",
-    "hotkeys.none":  "(Puudub)"
+    "hotkeys.none":  "(Puudub)",
+    "settings.muteMic":  "Vaigista automaatselt, kui mikrofon on kasutuses"
 }

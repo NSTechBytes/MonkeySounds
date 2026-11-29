@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "sv",
     "tab.sounds":  "Ljud",
     "tab.settings":  "Inställningar",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Nästa tangentbordsfavorit:",
     "hotkeys.cycleMouseFav":  "Nästa musfavorit:",
     "hotkeys.pressKeys":  "Tryck på tangenter...",
-    "hotkeys.none":  "(Ingen)"
+    "hotkeys.none":  "(Ingen)",
+    "settings.muteMic":  "Tysta automatiskt när mikrofon används"
 }

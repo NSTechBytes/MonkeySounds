@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "cs",
     "tab.sounds":  "Zvuky",
     "tab.settings":  "Nastavení",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Další oblíbená klávesnice:",
     "hotkeys.cycleMouseFav":  "Další oblíbená myš:",
     "hotkeys.pressKeys":  "Stiskněte klávesy...",
-    "hotkeys.none":  "(Žádná)"
+    "hotkeys.none":  "(Žádná)",
+    "settings.muteMic":  "Automatické ztlumení při aktivním mikrofonu"
 }

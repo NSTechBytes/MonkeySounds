@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "zh-Hant",
     "tab.sounds":  "聲音",
     "tab.settings":  "設定",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "下一個最愛鍵盤:",
     "hotkeys.cycleMouseFav":  "下一個最愛滑鼠:",
     "hotkeys.pressKeys":  "請按鍵...",
-    "hotkeys.none":  "(無)"
+    "hotkeys.none":  "(無)",
+    "settings.muteMic":  "使用麥克風時自動靜音"
 }

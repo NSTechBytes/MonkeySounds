@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "ja",
     "tab.sounds":  "サウンド",
     "tab.settings":  "設定",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "次のキーボードお気に入り:",
     "hotkeys.cycleMouseFav":  "次のマウスお気に入り:",
     "hotkeys.pressKeys":  "キーを押してください...",
-    "hotkeys.none":  "(なし)"
+    "hotkeys.none":  "(なし)",
+    "settings.muteMic":  "マイク使用中は自動でミュート"
 }

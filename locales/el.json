@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "el",
     "tab.sounds":  "Ήχοι",
     "tab.settings":  "Ρυθμίσεις",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Επόμενο αγαπημένο πληκτρολογίου:",
     "hotkeys.cycleMouseFav":  "Επόμενο αγαπημένο ποντικιού:",
     "hotkeys.pressKeys":  "Πατήστε πλήκτρα...",
-    "hotkeys.none":  "(Κανένα)"
+    "hotkeys.none":  "(Κανένα)",
+    "settings.muteMic":  "Αυτόματη σίγαση όταν το μικρόφωνο είναι ενεργό"
 }

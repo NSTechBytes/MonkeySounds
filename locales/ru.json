@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "ru",
     "tab.sounds":  "Звуки",
     "tab.settings":  "Настройки",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "След. избранное клавиатуры:",
     "hotkeys.cycleMouseFav":  "След. избранное мыши:",
     "hotkeys.pressKeys":  "Нажмите клавиши...",
-    "hotkeys.none":  "(Нет)"
+    "hotkeys.none":  "(Нет)",
+    "settings.muteMic":  "Автоматически заглушить при активном микрофоне"
 }

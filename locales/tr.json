@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "tr",
     "tab.sounds":  "Sesler",
     "tab.settings":  "Ayarlar",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Sonraki Favori Klavye:",
     "hotkeys.cycleMouseFav":  "Sonraki Favori Fare:",
     "hotkeys.pressKeys":  "Tuşlara basın...",
-    "hotkeys.none":  "(Yok)"
+    "hotkeys.none":  "(Yok)",
+    "settings.muteMic":  "Mikrofon kullanımdayken otomatik sessize al"
 }

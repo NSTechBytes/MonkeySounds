@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "zh-Hans",
     "tab.sounds":  "声音",
     "tab.settings":  "设置",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "下一个收藏键盘:",
     "hotkeys.cycleMouseFav":  "下一个收藏鼠标:",
     "hotkeys.pressKeys":  "请按键...",
-    "hotkeys.none":  "(无)"
+    "hotkeys.none":  "(无)",
+    "settings.muteMic":  "使用麦克风时自动静音"
 }

@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "ar",
     "tab.sounds":  "الأصوات",
     "tab.settings":  "الإعدادات",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "المفضلة التالية للوحة المفاتيح:",
     "hotkeys.cycleMouseFav":  "المفضلة التالية للفأرة:",
     "hotkeys.pressKeys":  "اضغط المفاتيح...",
-    "hotkeys.none":  "(لا شيء)"
+    "hotkeys.none":  "(لا شيء)",
+    "settings.muteMic":  "إيقاف الصوت تلقائيًا عند استخدام الميكروفون"
 }

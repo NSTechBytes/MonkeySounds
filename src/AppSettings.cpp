@@ -93,6 +93,7 @@ void AppSettings::Load() {
             m_config.hkCycleKbFavorite = j["hkCycleKbFavorite"].get<std::string>();
         if (j.contains("hkCycleMouseFavorite") && j["hkCycleMouseFavorite"].is_string())
             m_config.hkCycleMouseFavorite = j["hkCycleMouseFavorite"].get<std::string>();
+        if (j.contains("muteOnMicActive")) m_config.muteOnMicActive = j["muteOnMicActive"].get<bool>();
     } catch (...) {}
 
     m_config.autoStart = IsAutoStartEnabled();
@@ -137,6 +138,7 @@ void AppSettings::Save() {
         j["hkMuteAll"] = m_config.hkMuteAll;
         j["hkCycleKbFavorite"] = m_config.hkCycleKbFavorite;
         j["hkCycleMouseFavorite"] = m_config.hkCycleMouseFavorite;
+        j["muteOnMicActive"] = m_config.muteOnMicActive;
 
         std::ofstream file(path);
         if (file.is_open()) {

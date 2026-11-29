@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "pt-BR",
     "tab.sounds":  "Sons",
     "tab.settings":  "Configurações",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Próximo favorito de teclado:",
     "hotkeys.cycleMouseFav":  "Próximo favorito de mouse:",
     "hotkeys.pressKeys":  "Pressione as teclas...",
-    "hotkeys.none":  "(Nenhum)"
+    "hotkeys.none":  "(Nenhum)",
+    "settings.muteMic":  "Silenciar automaticamente quando o microfone estiver em uso"
 }

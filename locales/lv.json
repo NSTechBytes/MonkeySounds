@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "lv",
     "tab.sounds":  "Skaņas",
     "tab.settings":  "Iestatījumi",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Nākamais tastatūras izlases:",
     "hotkeys.cycleMouseFav":  "Nākamais peles izlases:",
     "hotkeys.pressKeys":  "Nospiediet taustiņus...",
-    "hotkeys.none":  "(Nav)"
+    "hotkeys.none":  "(Nav)",
+    "settings.muteMic":  "Automātiski apklusināt, kad mikrofons tiek lietots"
 }

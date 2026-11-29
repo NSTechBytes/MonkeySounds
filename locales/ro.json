@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "ro",
     "tab.sounds":  "Sunete",
     "tab.settings":  "Setări",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Următorul favorit tastatură:",
     "hotkeys.cycleMouseFav":  "Următorul favorit mouse:",
     "hotkeys.pressKeys":  "Apăsați tastele...",
-    "hotkeys.none":  "(Niciuna)"
+    "hotkeys.none":  "(Niciuna)",
+    "settings.muteMic":  "Silentios automat când microfonul este în uz"
 }

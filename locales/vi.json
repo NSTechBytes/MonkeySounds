@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "vi",
     "tab.sounds":  "Âm thanh",
     "tab.settings":  "Cài đặt",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Yêu thích bàn phím tiếp:",
     "hotkeys.cycleMouseFav":  "Yêu thích chuột tiếp:",
     "hotkeys.pressKeys":  "Nhấn phím...",
-    "hotkeys.none":  "(Không có)"
+    "hotkeys.none":  "(Không có)",
+    "settings.muteMic":  "Tự động tắt tiếng khi micrô đang hoạt động"
 }

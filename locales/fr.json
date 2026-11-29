@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "fr",
     "tab.sounds":  "Sons",
     "tab.settings":  "Paramètres",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Favori clavier suivant :",
     "hotkeys.cycleMouseFav":  "Favori souris suivant :",
     "hotkeys.pressKeys":  "Appuyez sur les touches...",
-    "hotkeys.none":  "(Aucun)"
+    "hotkeys.none":  "(Aucun)",
+    "settings.muteMic":  "Couper le son automatiquement quand le micro est actif"
 }

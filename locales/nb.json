@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "nb",
     "tab.sounds":  "Lyder",
     "tab.settings":  "Innstillinger",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Neste tastaturfavoritt:",
     "hotkeys.cycleMouseFav":  "Neste musefavoritt:",
     "hotkeys.pressKeys":  "Trykk taster...",
-    "hotkeys.none":  "(Ingen)"
+    "hotkeys.none":  "(Ingen)",
+    "settings.muteMic":  "Demp automatisk når mikrofon er i bruk"
 }

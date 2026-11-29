@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "id",
     "tab.sounds":  "Suara",
     "tab.settings":  "Pengaturan",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Favorit Keyboard Berikutnya:",
     "hotkeys.cycleMouseFav":  "Favorit Mouse Berikutnya:",
     "hotkeys.pressKeys":  "Tekan tombol...",
-    "hotkeys.none":  "(Tidak ada)"
+    "hotkeys.none":  "(Tidak ada)",
+    "settings.muteMic":  "Bisukan otomatis saat mikrofon digunakan"
 }

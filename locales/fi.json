@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "fi",
     "tab.sounds":  "Äänet",
     "tab.settings":  "Asetukset",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Seuraava näppäimistösuosikki:",
     "hotkeys.cycleMouseFav":  "Seuraava hiirisuosikki:",
     "hotkeys.pressKeys":  "Paina näppäimiä...",
-    "hotkeys.none":  "(Ei mitään)"
+    "hotkeys.none":  "(Ei mitään)",
+    "settings.muteMic":  "Mykistä automaattisesti, kun mikrofoni on käytössä"
 }

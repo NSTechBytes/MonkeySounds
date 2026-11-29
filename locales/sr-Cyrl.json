@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "sr-Cyrl",
     "tab.sounds":  "Звукови",
     "tab.settings":  "Подешавања",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Следећи омиљени тастатуре:",
     "hotkeys.cycleMouseFav":  "Следећи омиљени миша:",
     "hotkeys.pressKeys":  "Притисните тастере...",
-    "hotkeys.none":  "(Ништа)"
+    "hotkeys.none":  "(Ништа)",
+    "settings.muteMic":  "Аутоматски искључи звук кад је микрофон активан"
 }

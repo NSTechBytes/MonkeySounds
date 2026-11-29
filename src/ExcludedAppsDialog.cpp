@@ -9,6 +9,11 @@
 #include <algorithm>
 #include <set>
 #include <filesystem>
+// WASAPI mic detection
+#include <mmdeviceapi.h>
+#include <audiopolicy.h>
+#include <endpointvolume.h>
+#pragma comment(lib, "ole32.lib")
 
 #ifndef DWMWA_CLOAKED
 #define DWMWA_CLOAKED 14
@@ -334,6 +339,53 @@ LRESULT CALLBACK ExcludedAppsWndProc(HWND hWnd, UINT message, WPARAM wParam, LPA
 
 bool ShouldAutoMuteForeground() {
     const auto& cfg = AppSettings::GetInstance().GetConfig();
+
+    // --- Mic-active mute (WASAPI) ---
+    // Check early: enumerate capture-device sessions and look for a non-zero peak.
+    if (cfg.muteOnMicActive) {
+        IMMDeviceEnumerator* pEnum = nullptr;
+        if (SUCCEEDED(CoCreateInstance(__uuidof(MMDeviceEnumerator), nullptr,
+                CLSCTX_ALL, __uuidof(IMMDeviceEnumerator), (void**)&pEnum))) {
+            IMMDevice* pDev = nullptr;
+            if (SUCCEEDED(pEnum->GetDefaultAudioEndpoint(eCapture, eCommunications, &pDev))) {
+                IAudioSessionManager2* pMgr = nullptr;
+                if (SUCCEEDED(pDev->Activate(__uuidof(IAudioSessionManager2),
+                        CLSCTX_ALL, nullptr, (void**)&pMgr))) {
+                    IAudioSessionEnumerator* pSessEnum = nullptr;
+                    if (SUCCEEDED(pMgr->GetSessionEnumerator(&pSessEnum))) {
+                        int count = 0;
+                        pSessEnum->GetCount(&count);
+                        for (int i = 0; i < count; ++i) {
+                            IAudioSessionControl* pCtrl = nullptr;
+                            if (FAILED(pSessEnum->GetSession(i, &pCtrl))) continue;
+                            IAudioMeterInformation* pMeter = nullptr;
+                            if (SUCCEEDED(pCtrl->QueryInterface(__uuidof(IAudioMeterInformation),
+                                    (void**)&pMeter))) {
+                                float peak = 0.f;
+                                if (SUCCEEDED(pMeter->GetPeakValue(&peak)) && peak > 0.001f) {
+                                    pMeter->Release();
+                                    pCtrl->Release();
+                                    pSessEnum->Release();
+                                    pMgr->Release();
+                                    pDev->Release();
+                                    pEnum->Release();
+                                    return true;
+                                }
+                                pMeter->Release();
+                            }
+                            pCtrl->Release();
+                        }
+                        pSessEnum->Release();
+                    }
+                    pMgr->Release();
+                }
+                pDev->Release();
+            }
+            pEnum->Release();
+        }
+    }
+
+    // --- Fullscreen / excluded-apps mute ---
     if (!cfg.muteOnFullscreen && (!cfg.muteOnExcludedApps || cfg.excludedApps.empty())) {
         return false;
     }

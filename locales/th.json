@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "th",
     "tab.sounds":  "เสียง",
     "tab.settings":  "การตั้งค่า",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "รายการโปรดคีย์บอร์ดถัดไป:",
     "hotkeys.cycleMouseFav":  "รายการโปรดเมาส์ถัดไป:",
     "hotkeys.pressKeys":  "กดปุ่ม...",
-    "hotkeys.none":  "(ไม่มี)"
+    "hotkeys.none":  "(ไม่มี)",
+    "settings.muteMic":  "ปิดเสียงอัตโนมัติเมื่อใช้งานไมโครโฟน"
 }

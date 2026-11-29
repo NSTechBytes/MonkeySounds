@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "en",
     "tab.sounds":  "Sounds",
     "tab.settings":  "Settings",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Next Favorite Keyboard:",
     "hotkeys.cycleMouseFav":  "Next Favorite Mouse:",
     "hotkeys.pressKeys":  "Press keys...",
-    "hotkeys.none":  "(None)"
+    "hotkeys.none":  "(None)",
+    "settings.muteMic":  "Auto-mute when microphone is in use"
 }

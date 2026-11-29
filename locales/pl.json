@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "pl",
     "tab.sounds":  "Dźwięki",
     "tab.settings":  "Ustawienia",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Następny ulubiony klawiatury:",
     "hotkeys.cycleMouseFav":  "Następny ulubiony myszy:",
     "hotkeys.pressKeys":  "Naciśnij klawisze...",
-    "hotkeys.none":  "(Brak)"
+    "hotkeys.none":  "(Brak)",
+    "settings.muteMic":  "Automatyczne wyciszenie przy aktywnym mikrofonie"
 }

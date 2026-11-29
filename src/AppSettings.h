@@ -27,6 +27,7 @@ struct AppConfig {
     std::string hkMuteAll;
     std::string hkCycleKbFavorite;
     std::string hkCycleMouseFavorite;
+    bool muteOnMicActive = false; ///< Auto-mute both sounds while any app is using the microphone
 };
 
 class AppSettings {

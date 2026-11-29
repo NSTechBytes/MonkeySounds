@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "sr-Latn",
     "tab.sounds":  "Zvukovi",
     "tab.settings":  "Podešavanja",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Sledeći omiljeni tastature:",
     "hotkeys.cycleMouseFav":  "Sledeći omiljeni miša:",
     "hotkeys.pressKeys":  "Pritisnite tastere...",
-    "hotkeys.none":  "(Ništa)"
+    "hotkeys.none":  "(Ništa)",
+    "settings.muteMic":  "Automatski isključi zvuk kad je mikrofon aktivan"
 }

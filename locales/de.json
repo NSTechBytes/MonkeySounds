@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "de",
     "tab.sounds":  "Klänge",
     "tab.settings":  "Einstellungen",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Nächster Tastatur-Favorit:",
     "hotkeys.cycleMouseFav":  "Nächster Maus-Favorit:",
     "hotkeys.pressKeys":  "Tasten drücken...",
-    "hotkeys.none":  "(Keine)"
+    "hotkeys.none":  "(Keine)",
+    "settings.muteMic":  "Automatisch stumm schalten, wenn Mikrofon aktiv"
 }

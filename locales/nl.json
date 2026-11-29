@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "nl",
     "tab.sounds":  "Geluiden",
     "tab.settings":  "Instellingen",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Volgende toetsenbordfavoriet:",
     "hotkeys.cycleMouseFav":  "Volgende muisfavoriet:",
     "hotkeys.pressKeys":  "Druk op toetsen...",
-    "hotkeys.none":  "(Geen)"
+    "hotkeys.none":  "(Geen)",
+    "settings.muteMic":  "Automatisch dempen als microfoon in gebruik is"
 }

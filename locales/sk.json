@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "sk",
     "tab.sounds":  "Zvuky",
     "tab.settings":  "Nastavenia",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Ďalšia obľúbená klávesnica:",
     "hotkeys.cycleMouseFav":  "Ďalšia obľúbená myš:",
     "hotkeys.pressKeys":  "Stlačte klávesy...",
-    "hotkeys.none":  "(Žiadna)"
+    "hotkeys.none":  "(Žiadna)",
+    "settings.muteMic":  "Automatické stlmenie pri aktívnom mikrofóne"
 }

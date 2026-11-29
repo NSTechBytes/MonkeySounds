@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "uk",
     "tab.sounds":  "Звуки",
     "tab.settings":  "Налаштування",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Наст. обране клавіатури:",
     "hotkeys.cycleMouseFav":  "Наст. обране миші:",
     "hotkeys.pressKeys":  "Натисніть клавіші...",
-    "hotkeys.none":  "(Немає)"
+    "hotkeys.none":  "(Немає)",
+    "settings.muteMic":  "Автоматично вимкнути звук при активному мікрофоні"
 }

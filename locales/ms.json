@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "ms",
     "tab.sounds":  "Bunyi",
     "tab.settings":  "Tetapan",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Kegemaran Papan Kekunci Seterusnya:",
     "hotkeys.cycleMouseFav":  "Kegemaran Tetikus Seterusnya:",
     "hotkeys.pressKeys":  "Tekan kekunci...",
-    "hotkeys.none":  "(Tiada)"
+    "hotkeys.none":  "(Tiada)",
+    "settings.muteMic":  "Redam automatik apabila mikrofon digunakan"
 }

@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "da",
     "tab.sounds":  "Lyde",
     "tab.settings":  "Indstillinger",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "Næste tastaturfavorit:",
     "hotkeys.cycleMouseFav":  "Næste musefavorit:",
     "hotkeys.pressKeys":  "Tryk på taster...",
-    "hotkeys.none":  "(Ingen)"
+    "hotkeys.none":  "(Ingen)",
+    "settings.muteMic":  "Slå lyd fra automatisk, når mikrofon er aktiv"
 }

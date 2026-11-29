@@ -1,4 +1,4 @@
-{
+﻿{
     "locale":  "ko",
     "tab.sounds":  "사운드",
     "tab.settings":  "설정",
@@ -193,5 +193,6 @@
     "hotkeys.cycleKbFav":  "다음 키보드 즐겨찾기:",
     "hotkeys.cycleMouseFav":  "다음 마우스 즐겨찾기:",
     "hotkeys.pressKeys":  "키를 누르세요...",
-    "hotkeys.none":  "(없음)"
+    "hotkeys.none":  "(없음)",
+    "settings.muteMic":  "마이크 사용 중 자동 음소거"
 }
