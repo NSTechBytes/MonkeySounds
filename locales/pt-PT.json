@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Sem perfis)",
     "settings.group.audio":  "Saída de áudio",
     "settings.audioDevice":  "Dispositivo de saída:",
-    "settings.audioDevice.default":  "Predefinição do sistema"
+    "settings.audioDevice.default":  "Predefinição do sistema",
+    "settings.muteFullscreen":  "Silenciar automaticamente em ecrã inteiro",
+    "settings.muteExcluded":  "Silenciar para aplicações excluídas:",
+    "settings.manageExcluded":  "Aplicações excluídas...",
+    "excluded.title":  "Aplicações excluídas",
+    "excluded.desc":  "O MonkeySounds irá pausar os sons automaticamente quando uma destas aplicações estiver em foco:",
+    "excluded.addLabel":  "Nome do processo (ex. discord.exe) ou escolha uma app em execução:",
+    "excluded.pickRunning":  "-- Escolher aplicação em execução --"
 }

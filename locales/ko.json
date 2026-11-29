@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(프로필 없음)",
     "settings.group.audio":  "오디오 출력",
     "settings.audioDevice":  "출력 장치:",
-    "settings.audioDevice.default":  "시스템 기본값"
+    "settings.audioDevice.default":  "시스템 기본값",
+    "settings.muteFullscreen":  "전체 화면 앱 실행 시 자동 음소거",
+    "settings.muteExcluded":  "제외된 앱에서 자동 음소거:",
+    "settings.manageExcluded":  "제외된 앱...",
+    "excluded.title":  "제외된 애플리케이션",
+    "excluded.desc":  "다음 앱 중 하나가 포커스 상태일 때 MonkeySounds가 소리를 자동으로 일시 중지합니다:",
+    "excluded.addLabel":  "프로세스 이름 (예: discord.exe) 또는 실행 중인 앱 선택:",
+    "excluded.pickRunning":  "-- 실행 중인 앱 선택 --"
 }

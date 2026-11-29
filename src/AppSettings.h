@@ -12,6 +12,9 @@ struct AppConfig {
     bool autoStart = false;
     bool showStartupNotification = true;
     bool ignoreKeyAutorepeat = false;
+    bool muteOnFullscreen = false;
+    bool muteOnExcludedApps = false;
+    std::vector<std::wstring> excludedApps;
     bool checkUpdatesOnStartup = true;
     bool checkUpdatesInBackground = false;
     std::string theme = "system"; // "system", "dark", "light"

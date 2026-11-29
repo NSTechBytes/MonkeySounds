@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Nessun profilo)",
     "settings.group.audio":  "Uscita audio",
     "settings.audioDevice":  "Dispositivo di uscita:",
-    "settings.audioDevice.default":  "Predefinito di sistema"
+    "settings.audioDevice.default":  "Predefinito di sistema",
+    "settings.muteFullscreen":  "Disattiva audio automaticamente a schermo intero",
+    "settings.muteExcluded":  "Disattiva audio per app escluse:",
+    "settings.manageExcluded":  "App escluse...",
+    "excluded.title":  "Applicazioni escluse",
+    "excluded.desc":  "MonkeySounds metterà in pausa i suoni automaticamente quando una di queste app è in primo piano:",
+    "excluded.addLabel":  "Nome processo (es. discord.exe) o scegli un\u0027app in esecuzione:",
+    "excluded.pickRunning":  "-- Scegli un\u0027applicazione in esecuzione --"
 }

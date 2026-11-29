@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(無設定檔)",
     "settings.group.audio":  "音訊輸出",
     "settings.audioDevice":  "輸出裝置:",
-    "settings.audioDevice.default":  "系統預設"
+    "settings.audioDevice.default":  "系統預設",
+    "settings.muteFullscreen":  "全螢幕應用時自動靜音",
+    "settings.muteExcluded":  "對排除的應用程式自動靜音:",
+    "settings.manageExcluded":  "排除的應用程式...",
+    "excluded.title":  "排除的應用程式",
+    "excluded.desc":  "當以下任一應用程式處於焦點時，MonkeySounds 將自動暫停音效:",
+    "excluded.addLabel":  "處理程序名稱 (例如 discord.exe) 或選擇執行中的應用程式:",
+    "excluded.pickRunning":  "-- 選擇執行中的應用程式 --"
 }

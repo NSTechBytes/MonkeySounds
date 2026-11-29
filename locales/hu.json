@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Nincsenek profilok)",
     "settings.group.audio":  "Hangkimenet",
     "settings.audioDevice":  "Kimeneti eszköz:",
-    "settings.audioDevice.default":  "Rendszer alapértelmezett"
+    "settings.audioDevice.default":  "Rendszer alapértelmezett",
+    "settings.muteFullscreen":  "Automatikus némítás teljes képernyőn",
+    "settings.muteExcluded":  "Automatikus némítás kizárt alkalmazásoknál:",
+    "settings.manageExcluded":  "Kizárt alkalmazások...",
+    "excluded.title":  "Kizárt alkalmazások",
+    "excluded.desc":  "A MonkeySounds automatikusan szünetelteti a hangokat, ha ezen alkalmazások valamelyike aktív:",
+    "excluded.addLabel":  "Folyamat neve (pl. discord.exe) vagy válasszon futó alkalmazást:",
+    "excluded.pickRunning":  "-- Válasszon futó alkalmazást --"
 }

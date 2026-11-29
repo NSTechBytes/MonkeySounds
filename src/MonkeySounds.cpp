@@ -7,6 +7,7 @@
 #include "Utils.h"
 #include "ZipUtils.h"
 #include "ProfileWizard.h"
+#include "ExcludedAppsDialog.h"
 #include "WindowsTheme.h"
 #include "DpiUtil.h"
 #include "Lang.h"
@@ -44,10 +45,11 @@ static std::wstring Utf8ToWide(const std::string& str) {
 }
 
 #define WINDOW_WIDTH  510
-#define WINDOW_HEIGHT 494
+#define WINDOW_HEIGHT 544
 #define TIMER_CPU_ID    1001
 #define TIMER_VU_ID     1002
 #define TIMER_UPDATE_ID 1003
+#define TIMER_AUTOMUTE_ID 1004
 #define UPDATE_CHECK_INTERVAL_MS (60 * 60 * 1000) // 1 hour
 
 // VU visualizer state
@@ -117,6 +119,9 @@ HWND g_hCheckUpdatesBtn = NULL;
 HWND g_hAutoStartChk = NULL;
 HWND g_hStartupNotifChk = NULL;
 HWND g_hIgnoreAutorepeatChk = NULL;
+HWND g_hMuteFullscreenChk = NULL;
+HWND g_hMuteExcludedChk = NULL;
+HWND g_hManageExcludedBtn = NULL;
 HWND g_hUpdateStartupChk = NULL;
 HWND g_hUpdateBgChk = NULL;
 HWND g_hThemeLbl = NULL;
@@ -128,6 +133,15 @@ HWND g_hLangCombo = NULL;
 static std::atomic<bool> g_isCheckingForUpdates{false};
 static std::atomic<bool> g_updateDialogOpen{false};
 static std::atomic<bool> g_updateDialogShownThisSession{false};
+static HWINEVENTHOOK g_hFgWinEventHook = NULL;
+
+static void RefreshAutoMuteState() {
+    AudioEngine::GetInstance().SetAutoMuted(ShouldAutoMuteForeground());
+}
+
+static void CALLBACK FgWinEventProc(HWINEVENTHOOK, DWORD, HWND, LONG, LONG, DWORD, DWORD) {
+    RefreshAutoMuteState();
+}
 
 // Control HWNDs - About Tab
 HWND g_hAboutLogo = NULL;
@@ -234,6 +248,9 @@ static void ApplyFontsToControls() {
     sf(g_hAutoStartChk,         g_hFontNormal);
     sf(g_hStartupNotifChk,      g_hFontNormal);
     sf(g_hIgnoreAutorepeatChk,  g_hFontNormal);
+    sf(g_hMuteFullscreenChk,    g_hFontNormal);
+    sf(g_hMuteExcludedChk,      g_hFontNormal);
+    sf(g_hManageExcludedBtn,    g_hFontNormal);
     sf(g_hUpdateStartupChk,     g_hFontNormal);
     sf(g_hUpdateBgChk,          g_hFontNormal);
     sf(g_hThemeLbl,             g_hFontNormal);
@@ -330,7 +347,7 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
     SendMessageW(g_hStatusBar, WM_SIZE, 0, 0);
 
     // Tab Control (must stay at HWND_BOTTOM so child-area controls above it are not clipped out)
-    SetWindowPos(g_hTabCtrl, HWND_BOTTOM, S(8), S(6), W - S(30), S(394), SWP_NOACTIVATE);
+    SetWindowPos(g_hTabCtrl, HWND_BOTTOM, S(8), S(6), W - S(30), S(444), SWP_NOACTIVATE);
 
     // --- Sounds Tab: Keyboard Group ---
     SetWindowPos(g_hKbGroup,       NULL, S(16), S(36), W-S(50),   S(130), SWP_NOZORDER | SWP_NOACTIVATE);
@@ -371,16 +388,19 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
     SetWindowPos(g_hAudioDeviceLbl,      NULL, S(28), S(148), S(96),    S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hAudioDeviceCombo,    NULL, S(128), S(145), W-S(178), S(200), SWP_NOZORDER | SWP_NOACTIVATE);
 
-    SetWindowPos(g_hGroupBehavior,       NULL, S(16), S(190), W-S(50),  S(92),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hGroupBehavior,       NULL, S(16), S(190), W-S(50),  S(142), SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hAutoStartChk,        NULL, S(28), S(210), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hStartupNotifChk,     NULL, S(28), S(232), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hIgnoreAutorepeatChk, NULL, S(28), S(254), S(320),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hMuteFullscreenChk,   NULL, S(28), S(276), S(340),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hMuteExcludedChk,     NULL, S(28), S(300), S(230),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hManageExcludedBtn,   NULL, W-S(190), S(297), S(142), S(24), SWP_NOZORDER | SWP_NOACTIVATE);
 
-    SetWindowPos(g_hGroupUpdates,        NULL, S(16), S(290), W-S(50),  S(98),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hVersionLbl,          NULL, S(28), S(312), S(200),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hCheckUpdatesBtn,     NULL, W-S(190), S(308), S(142), S(25), SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hUpdateStartupChk,    NULL, S(28), S(338), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hUpdateBgChk,         NULL, S(28), S(360), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hGroupUpdates,        NULL, S(16), S(340), W-S(50),  S(98),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hVersionLbl,          NULL, S(28), S(362), S(200),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hCheckUpdatesBtn,     NULL, W-S(190), S(358), S(142), S(25), SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hUpdateStartupChk,    NULL, S(28), S(388), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hUpdateBgChk,         NULL, S(28), S(410), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
 
     // --- About Tab ---
     SetWindowPos(g_hAboutLogo,  NULL, (W-S(88))/2, S(45),  S(88), S(88), SWP_NOZORDER | SWP_NOACTIVATE);
@@ -945,10 +965,34 @@ void CreateControls(HWND hWnd) {
     g_hIgnoreAutorepeatChk = CreateWindowExW(
         0, L"BUTTON", TR("settings.ignoreAutorepeat"),
         WS_CHILD | BS_AUTOCHECKBOX,
-        28, 190, 320, 20,
+        28, 254, 320, 20,
         hWnd, (HMENU)IDC_CHK_IGNORE_AUTOREPEAT, g_hInstance, NULL
     );
     SetControlFont(g_hIgnoreAutorepeatChk, g_hFontNormal);
+
+    g_hMuteFullscreenChk = CreateWindowExW(
+        0, L"BUTTON", TR("settings.muteFullscreen"),
+        WS_CHILD | BS_AUTOCHECKBOX,
+        28, 276, 340, 20,
+        hWnd, (HMENU)IDC_CHK_MUTE_FULLSCREEN, g_hInstance, NULL
+    );
+    SetControlFont(g_hMuteFullscreenChk, g_hFontNormal);
+
+    g_hMuteExcludedChk = CreateWindowExW(
+        0, L"BUTTON", TR("settings.muteExcluded"),
+        WS_CHILD | BS_AUTOCHECKBOX,
+        28, 300, 230, 20,
+        hWnd, (HMENU)IDC_CHK_MUTE_EXCLUDED, g_hInstance, NULL
+    );
+    SetControlFont(g_hMuteExcludedChk, g_hFontNormal);
+
+    g_hManageExcludedBtn = CreateWindowExW(
+        0, L"BUTTON", TR("settings.manageExcluded"),
+        WS_CHILD | BS_PUSHBUTTON,
+        WINDOW_WIDTH - 190, 297, 142, 24,
+        hWnd, (HMENU)IDC_BTN_EXCLUDED_APPS, g_hInstance, NULL
+    );
+    SetControlFont(g_hManageExcludedBtn, g_hFontNormal);
 
     g_hGroupUpdates = CreateWindowExW(
         WS_EX_TRANSPARENT, L"BUTTON", TR("settings.group.updates"),
@@ -1131,6 +1175,9 @@ void UpdateTabVisibility(int tabIndex) {
     ShowWindow(g_hAutoStartChk, showSettings);
     ShowWindow(g_hStartupNotifChk, showSettings);
     ShowWindow(g_hIgnoreAutorepeatChk, showSettings);
+    ShowWindow(g_hMuteFullscreenChk, showSettings);
+    ShowWindow(g_hMuteExcludedChk, showSettings);
+    ShowWindow(g_hManageExcludedBtn, showSettings);
     ShowWindow(g_hGroupAppearance, showSettings);
     ShowWindow(g_hThemeLbl, showSettings);
     ShowWindow(g_hThemeCombo, showSettings);
@@ -1286,6 +1333,8 @@ void LoadSettingsToUI() {
     Button_SetCheck(g_hAutoStartChk, config.autoStart ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hStartupNotifChk, config.showStartupNotification ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hIgnoreAutorepeatChk, config.ignoreKeyAutorepeat ? BST_CHECKED : BST_UNCHECKED);
+    Button_SetCheck(g_hMuteFullscreenChk, config.muteOnFullscreen ? BST_CHECKED : BST_UNCHECKED);
+    Button_SetCheck(g_hMuteExcludedChk, config.muteOnExcludedApps ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hUpdateStartupChk, config.checkUpdatesOnStartup ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hUpdateBgChk, config.checkUpdatesInBackground ? BST_CHECKED : BST_UNCHECKED);
 
@@ -1318,6 +1367,8 @@ void SaveCurrentSettings() {
     cfg.autoStart = (Button_GetCheck(g_hAutoStartChk) == BST_CHECKED);
     cfg.showStartupNotification = (Button_GetCheck(g_hStartupNotifChk) == BST_CHECKED);
     cfg.ignoreKeyAutorepeat = (Button_GetCheck(g_hIgnoreAutorepeatChk) == BST_CHECKED);
+    cfg.muteOnFullscreen = (Button_GetCheck(g_hMuteFullscreenChk) == BST_CHECKED);
+    cfg.muteOnExcludedApps = (Button_GetCheck(g_hMuteExcludedChk) == BST_CHECKED);
     cfg.checkUpdatesOnStartup = (Button_GetCheck(g_hUpdateStartupChk) == BST_CHECKED);
     cfg.checkUpdatesInBackground = (Button_GetCheck(g_hUpdateBgChk) == BST_CHECKED);
 
@@ -2114,6 +2165,9 @@ void ApplyLanguageToMainWindow(HWND hWnd) {
     SetWindowTextW(g_hAutoStartChk,        TR("settings.autoStart"));
     SetWindowTextW(g_hStartupNotifChk,     TR("settings.startupNotif"));
     SetWindowTextW(g_hIgnoreAutorepeatChk, TR("settings.ignoreAutorepeat"));
+    SetWindowTextW(g_hMuteFullscreenChk,   TR("settings.muteFullscreen"));
+    SetWindowTextW(g_hMuteExcludedChk,     TR("settings.muteExcluded"));
+    SetWindowTextW(g_hManageExcludedBtn,   TR("settings.manageExcluded"));
     SetWindowTextW(g_hGroupAppearance,     TR("settings.group.appearance"));
     SetWindowTextW(g_hThemeLbl,            TR("settings.theme"));
     SetWindowTextW(g_hLangLbl,             TR("settings.language"));
@@ -2162,6 +2216,12 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
         ApplyThemeToMainWindow(hWnd);
         SetTimer(hWnd, TIMER_CPU_ID, 1000, NULL);
         SetTimer(hWnd, TIMER_VU_ID,    30, NULL);   // ~33 fps decay
+        SetTimer(hWnd, TIMER_AUTOMUTE_ID, 500, NULL);
+        g_hFgWinEventHook = SetWinEventHook(
+            EVENT_SYSTEM_FOREGROUND, EVENT_SYSTEM_FOREGROUND,
+            NULL, FgWinEventProc, 0, 0, WINEVENT_OUTOFCONTEXT | WINEVENT_SKIPOWNPROCESS
+        );
+        RefreshAutoMuteState();
         UpdateCpuUsage();
         ConfigureBackgroundUpdateTimer(hWnd);
         if (AppSettings::GetInstance().GetConfig().checkUpdatesOnStartup) {
@@ -2244,6 +2304,8 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             UpdateCpuUsage();
         } else if (wParam == TIMER_VU_ID) {
             VuDecay();
+        } else if (wParam == TIMER_AUTOMUTE_ID) {
+            RefreshAutoMuteState();
         } else if (wParam == TIMER_UPDATE_ID) {
             if (AppSettings::GetInstance().GetConfig().checkUpdatesInBackground) {
                 StartAsyncUpdateCheck(hWnd, true);
@@ -2495,6 +2557,21 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             SaveCurrentSettings();
             break;
 
+        case IDC_CHK_MUTE_FULLSCREEN:
+        case IDC_CHK_MUTE_EXCLUDED:
+            SaveCurrentSettings();
+            RefreshAutoMuteState();
+            break;
+
+        case IDC_BTN_EXCLUDED_APPS: {
+            auto& excluded = AppSettings::GetInstance().GetConfig().excludedApps;
+            if (ShowExcludedAppsDialog(hWnd, excluded)) {
+                SaveCurrentSettings();
+                RefreshAutoMuteState();
+            }
+            break;
+        }
+
         case IDC_CHK_UPDATE_STARTUP:
             SaveCurrentSettings();
             break;
@@ -2598,8 +2675,10 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
         Shell_NotifyIconW(NIM_DELETE, &nid);
         InputHook::GetInstance().UninstallHooks();
         AudioEngine::GetInstance().Shutdown();
+        if (g_hFgWinEventHook) { UnhookWinEvent(g_hFgWinEventHook); g_hFgWinEventHook = NULL; }
         KillTimer(hWnd, TIMER_CPU_ID);
         KillTimer(hWnd, TIMER_VU_ID);
+        KillTimer(hWnd, TIMER_AUTOMUTE_ID);
         KillTimer(hWnd, TIMER_UPDATE_ID);
         if (g_hVuBgBrush) { DeleteObject(g_hVuBgBrush); g_hVuBgBrush = NULL; }
         PostQuitMessage(0);

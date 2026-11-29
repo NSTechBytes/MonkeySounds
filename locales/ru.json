@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Нет профилей)",
     "settings.group.audio":  "Вывод звука",
     "settings.audioDevice":  "Устройство вывода:",
-    "settings.audioDevice.default":  "По умолчанию в системе"
+    "settings.audioDevice.default":  "По умолчанию в системе",
+    "settings.muteFullscreen":  "Авто-отключение звука в полноэкранном режиме",
+    "settings.muteExcluded":  "Авто-отключение для исключённых приложений:",
+    "settings.manageExcluded":  "Исключённые приложения...",
+    "excluded.title":  "Исключённые приложения",
+    "excluded.desc":  "MonkeySounds автоматически приостановит звуки, когда одно из этих приложений активно:",
+    "excluded.addLabel":  "Имя процесса (напр. discord.exe) или выберите запущенное приложение:",
+    "excluded.pickRunning":  "-- Выберите запущенное приложение --"
 }

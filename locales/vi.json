@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Không có hồ sơ)",
     "settings.group.audio":  "Đầu ra âm thanh",
     "settings.audioDevice":  "Thiết bị đầu ra:",
-    "settings.audioDevice.default":  "Mặc định hệ thống"
+    "settings.audioDevice.default":  "Mặc định hệ thống",
+    "settings.muteFullscreen":  "Tự động tắt tiếng khi toàn màn hình",
+    "settings.muteExcluded":  "Tự động tắt tiếng cho ứng dụng loại trừ:",
+    "settings.manageExcluded":  "Ứng dụng loại trừ...",
+    "excluded.title":  "Ứng dụng loại trừ",
+    "excluded.desc":  "MonkeySounds sẽ tự động tạm dừng âm thanh khi một trong các ứng dụng này đang hoạt động:",
+    "excluded.addLabel":  "Tên tiến trình (vd: discord.exe) hoặc chọn ứng dụng đang chạy:",
+    "excluded.pickRunning":  "-- Chọn ứng dụng đang chạy --"
 }

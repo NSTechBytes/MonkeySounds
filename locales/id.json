@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Tidak ada profil)",
     "settings.group.audio":  "Output Audio",
     "settings.audioDevice":  "Perangkat Output:",
-    "settings.audioDevice.default":  "Default Sistem"
+    "settings.audioDevice.default":  "Default Sistem",
+    "settings.muteFullscreen":  "Bisukan otomatis saat layar penuh",
+    "settings.muteExcluded":  "Bisukan otomatis untuk aplikasi dikecualikan:",
+    "settings.manageExcluded":  "Aplikasi Dikecualikan...",
+    "excluded.title":  "Aplikasi Dikecualikan",
+    "excluded.desc":  "MonkeySounds akan menjeda suara secara otomatis saat salah satu aplikasi ini aktif:",
+    "excluded.addLabel":  "Nama proses (mis. discord.exe) atau pilih aplikasi berjalan:",
+    "excluded.pickRunning":  "-- Pilih aplikasi yang sedang berjalan --"
 }

@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(プロファイルなし)",
     "settings.group.audio":  "オーディオ出力",
     "settings.audioDevice":  "出力デバイス:",
-    "settings.audioDevice.default":  "システム既定"
+    "settings.audioDevice.default":  "システム既定",
+    "settings.muteFullscreen":  "フルスクリーン時に自動ミュート",
+    "settings.muteExcluded":  "除外アプリで自動ミュート:",
+    "settings.manageExcluded":  "除外アプリ...",
+    "excluded.title":  "除外アプリケーション",
+    "excluded.desc":  "これらのアプリがフォーカスの間、MonkeySounds は自動的にサウンドを一時停止します:",
+    "excluded.addLabel":  "プロセス名 (例: discord.exe) または実行中のアプリを選択:",
+    "excluded.pickRunning":  "-- 実行中のアプリを選択 --"
 }

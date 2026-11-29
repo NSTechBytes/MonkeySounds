@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(אין פרופילים)",
     "settings.group.audio":  "פלט שמע",
     "settings.audioDevice":  "התקן פלט:",
-    "settings.audioDevice.default":  "ברירת מחדל של המערכת"
+    "settings.audioDevice.default":  "ברירת מחדל של המערכת",
+    "settings.muteFullscreen":  "השתקה אוטומטית במסך מלא",
+    "settings.muteExcluded":  "השתקה אוטומטית עבור יישומים מוחרגים:",
+    "settings.manageExcluded":  "יישומים מוחרגים...",
+    "excluded.title":  "יישומים מוחרגים",
+    "excluded.desc":  "MonkeySounds ישהה צלילים אוטומטית כאשר אחד מהיישומים האלה במוקד:",
+    "excluded.addLabel":  "שם תהליך (למשל discord.exe) או בחר יישום פעיל:",
+    "excluded.pickRunning":  "-- בחר יישום פעיל --"
 }

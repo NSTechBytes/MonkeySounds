@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Ingen profiler)",
     "settings.group.audio":  "Lydutgang",
     "settings.audioDevice":  "Utgangsenhet:",
-    "settings.audioDevice.default":  "Systemstandard"
+    "settings.audioDevice.default":  "Systemstandard",
+    "settings.muteFullscreen":  "Demp automatisk i fullskjerm",
+    "settings.muteExcluded":  "Demp automatisk for ekskluderte apper:",
+    "settings.manageExcluded":  "Ekskluderte apper...",
+    "excluded.title":  "Ekskluderte programmer",
+    "excluded.desc":  "MonkeySounds vil automatisk sette lyder på pause når en av disse appene er i fokus:",
+    "excluded.addLabel":  "Prosessnavn (f.eks. discord.exe) eller velg en kjørende app:",
+    "excluded.pickRunning":  "-- Velg et kjørende program --"
 }

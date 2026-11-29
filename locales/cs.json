@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Žádné profily)",
     "settings.group.audio":  "Zvukový výstup",
     "settings.audioDevice":  "Výstupní zařízení:",
-    "settings.audioDevice.default":  "Výchozí systémové"
+    "settings.audioDevice.default":  "Výchozí systémové",
+    "settings.muteFullscreen":  "Automaticky ztlumit na celé obrazovce",
+    "settings.muteExcluded":  "Automaticky ztlumit pro vyloučené aplikace:",
+    "settings.manageExcluded":  "Vyloučené aplikace...",
+    "excluded.title":  "Vyloučené aplikace",
+    "excluded.desc":  "MonkeySounds automaticky pozastaví zvuky, když je některá z těchto aplikací aktivní:",
+    "excluded.addLabel":  "Název procesu (např. discord.exe) nebo vyberte spuštěnou aplikaci:",
+    "excluded.pickRunning":  "-- Vyberte spuštěnou aplikaci --"
 }

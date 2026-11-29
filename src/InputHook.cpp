@@ -52,7 +52,7 @@ void InputHook::UninstallHooks() {
 }
 
 LRESULT CALLBACK InputHook::LowLevelKeyboardProc(int nCode, WPARAM wParam, LPARAM lParam) {
-    if (nCode == HC_ACTION) {
+    if (nCode == HC_ACTION && !AudioEngine::GetInstance().IsAutoMuted()) {
         KBDLLHOOKSTRUCT* pKbd = (KBDLLHOOKSTRUCT*)lParam;
         InputHook& hook = InputHook::GetInstance();
 
@@ -84,7 +84,7 @@ LRESULT CALLBACK InputHook::LowLevelKeyboardProc(int nCode, WPARAM wParam, LPARA
 }
 
 LRESULT CALLBACK InputHook::LowLevelMouseProc(int nCode, WPARAM wParam, LPARAM lParam) {
-    if (nCode == HC_ACTION) {
+    if (nCode == HC_ACTION && !AudioEngine::GetInstance().IsAutoMuted()) {
         switch (wParam) {
         case WM_LBUTTONDOWN:
             AudioEngine::GetInstance().PlayMouse("left", true);

@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Nėra profilių)",
     "settings.group.audio":  "Garso išvestis",
     "settings.audioDevice":  "Išvesties įrenginys:",
-    "settings.audioDevice.default":  "Sistemos numatytasis"
+    "settings.audioDevice.default":  "Sistemos numatytasis",
+    "settings.muteFullscreen":  "Automatiškai nutildyti visame ekrane",
+    "settings.muteExcluded":  "Automatiškai nutildyti išskirtoms programoms:",
+    "settings.manageExcluded":  "Išskirtos programos...",
+    "excluded.title":  "Išskirtos programos",
+    "excluded.desc":  "MonkeySounds automatiškai pristabdys garsus, kai kuri nors iš šių programų bus aktyvi:",
+    "excluded.addLabel":  "Proceso pavadinimas (pvz. discord.exe) arba pasirinkite veikiančią programą:",
+    "excluded.pickRunning":  "-- Pasirinkite veikiančią programą --"
 }

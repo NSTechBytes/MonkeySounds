@@ -45,6 +45,16 @@ void AppSettings::Load() {
         if (j.contains("mouseProfilePath")) m_config.mouseProfilePath = Utils::Utf8ToWide(j["mouseProfilePath"].get<std::string>());
         if (j.contains("showStartupNotification")) m_config.showStartupNotification = j["showStartupNotification"].get<bool>();
         if (j.contains("ignoreKeyAutorepeat")) m_config.ignoreKeyAutorepeat = j["ignoreKeyAutorepeat"].get<bool>();
+        if (j.contains("muteOnFullscreen")) m_config.muteOnFullscreen = j["muteOnFullscreen"].get<bool>();
+        if (j.contains("muteOnExcludedApps")) m_config.muteOnExcludedApps = j["muteOnExcludedApps"].get<bool>();
+        if (j.contains("excludedApps") && j["excludedApps"].is_array()) {
+            m_config.excludedApps.clear();
+            for (const auto& item : j["excludedApps"]) {
+                if (item.is_string()) {
+                    m_config.excludedApps.push_back(Utils::Utf8ToWide(item.get<std::string>()));
+                }
+            }
+        }
         if (j.contains("checkUpdatesOnStartup")) m_config.checkUpdatesOnStartup = j["checkUpdatesOnStartup"].get<bool>();
         if (j.contains("checkUpdatesInBackground")) m_config.checkUpdatesInBackground = j["checkUpdatesInBackground"].get<bool>();
         if (j.contains("theme") && j["theme"].is_string()) {
@@ -89,6 +99,12 @@ void AppSettings::Save() {
         j["mouseProfilePath"] = Utils::WideToUtf8(m_config.mouseProfilePath);
         j["showStartupNotification"] = m_config.showStartupNotification;
         j["ignoreKeyAutorepeat"] = m_config.ignoreKeyAutorepeat;
+        j["muteOnFullscreen"] = m_config.muteOnFullscreen;
+        j["muteOnExcludedApps"] = m_config.muteOnExcludedApps;
+        auto excludedArr = nlohmann::json::array();
+        for (const auto& app : m_config.excludedApps)
+            excludedArr.push_back(Utils::WideToUtf8(app));
+        j["excludedApps"] = excludedArr;
         j["checkUpdatesOnStartup"] = m_config.checkUpdatesOnStartup;
         j["checkUpdatesInBackground"] = m_config.checkUpdatesInBackground;
         j["theme"] = m_config.theme;

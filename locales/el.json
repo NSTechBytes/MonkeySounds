@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Χωρίς προφίλ)",
     "settings.group.audio":  "Έξοδος ήχου",
     "settings.audioDevice":  "Συσκευή εξόδου:",
-    "settings.audioDevice.default":  "Προεπιλογή συστήματος"
+    "settings.audioDevice.default":  "Προεπιλογή συστήματος",
+    "settings.muteFullscreen":  "Αυτόματη σίγαση σε πλήρη οθόνη",
+    "settings.muteExcluded":  "Αυτόματη σίγαση για εξαιρούμενες εφαρμογές:",
+    "settings.manageExcluded":  "Εξαιρούμενες εφαρμογές...",
+    "excluded.title":  "Εξαιρούμενες εφαρμογές",
+    "excluded.desc":  "Το MonkeySounds θα παύει αυτόματα τους ήχους όταν εστιάζετε σε μία από αυτές τις εφαρμογές:",
+    "excluded.addLabel":  "Όνομα διεργασίας (π.χ. discord.exe) ή επιλέξτε ενεργή εφαρμογή:",
+    "excluded.pickRunning":  "-- Επιλέξτε ενεργή εφαρμογή --"
 }

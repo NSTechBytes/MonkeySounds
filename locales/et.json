@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Profiile pole)",
     "settings.group.audio":  "Heliväljund",
     "settings.audioDevice":  "Väljundseade:",
-    "settings.audioDevice.default":  "Süsteemi vaikeväärtus"
+    "settings.audioDevice.default":  "Süsteemi vaikeväärtus",
+    "settings.muteFullscreen":  "Vaigista automaatselt täisekraanil",
+    "settings.muteExcluded":  "Vaigista välistatud rakenduste puhul:",
+    "settings.manageExcluded":  "Välistatud rakendused...",
+    "excluded.title":  "Välistatud rakendused",
+    "excluded.desc":  "MonkeySounds peatab helid automaatselt, kui mõni neist rakendustest on fookuses:",
+    "excluded.addLabel":  "Protsessi nimi (nt discord.exe) või vali töötav rakendus:",
+    "excluded.pickRunning":  "-- Vali töötav rakendus --"
 }

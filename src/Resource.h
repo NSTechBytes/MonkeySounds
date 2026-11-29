@@ -66,6 +66,9 @@
 #define IDC_GB_AUDIO                1324
 #define IDC_LBL_AUDIO_DEVICE        1325
 #define IDC_COMBO_AUDIO_DEVICE      1326
+#define IDC_CHK_MUTE_FULLSCREEN     1327
+#define IDC_CHK_MUTE_EXCLUDED       1328
+#define IDC_BTN_EXCLUDED_APPS       1329
 
 // About tab controls
 #define IDC_STATIC_ABOUT_LOGO       1310

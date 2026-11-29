@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Fără profiluri)",
     "settings.group.audio":  "Ieșire audio",
     "settings.audioDevice":  "Dispozitiv de ieșire:",
-    "settings.audioDevice.default":  "Implicit de sistem"
+    "settings.audioDevice.default":  "Implicit de sistem",
+    "settings.muteFullscreen":  "Dezactivează sunetul automat în ecran complet",
+    "settings.muteExcluded":  "Dezactivează sunetul pentru aplicații excluse:",
+    "settings.manageExcluded":  "Aplicații excluse...",
+    "excluded.title":  "Aplicații excluse",
+    "excluded.desc":  "MonkeySounds va întrerupe automat sunetele când una dintre aceste aplicații este activă:",
+    "excluded.addLabel":  "Nume proces (ex. discord.exe) sau alegeți o aplicație activă:",
+    "excluded.pickRunning":  "-- Alegeți o aplicație activă --"
 }

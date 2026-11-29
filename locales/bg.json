@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Няма профили)",
     "settings.group.audio":  "Аудио изход",
     "settings.audioDevice":  "Изходно устройство:",
-    "settings.audioDevice.default":  "По подразбиране на системата"
+    "settings.audioDevice.default":  "По подразбиране на системата",
+    "settings.muteFullscreen":  "Автоматично заглушаване на цял екран",
+    "settings.muteExcluded":  "Автоматично заглушаване за изключени приложения:",
+    "settings.manageExcluded":  "Изключени приложения...",
+    "excluded.title":  "Изключени приложения",
+    "excluded.desc":  "MonkeySounds ще поставя звуците на пауза, когато някое от тези приложения е на фокус:",
+    "excluded.addLabel":  "Име на процес (напр. discord.exe) или изберете работещо приложение:",
+    "excluded.pickRunning":  "-- Изберете работещо приложение --"
 }

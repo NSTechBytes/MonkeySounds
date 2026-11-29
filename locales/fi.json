@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Ei profiileja)",
     "settings.group.audio":  "Äänilähtö",
     "settings.audioDevice":  "Lähtölaite:",
-    "settings.audioDevice.default":  "Järjestelmän oletus"
+    "settings.audioDevice.default":  "Järjestelmän oletus",
+    "settings.muteFullscreen":  "Mykistä automaattisesti koko näytön tilassa",
+    "settings.muteExcluded":  "Mykistä poissuljetuissa sovelluksissa:",
+    "settings.manageExcluded":  "Poissuljetut sovellukset...",
+    "excluded.title":  "Poissuljetut sovellukset",
+    "excluded.desc":  "MonkeySounds keskeyttää äänet automaattisesti, kun jokin näistä sovelluksista on aktiivisena:",
+    "excluded.addLabel":  "Prosessin nimi (esim. discord.exe) tai valitse käynnissä oleva sovellus:",
+    "excluded.pickRunning":  "-- Valitse käynnissä oleva sovellus --"
 }

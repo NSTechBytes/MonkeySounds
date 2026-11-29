@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Nav profilu)",
     "settings.group.audio":  "Audio izvade",
     "settings.audioDevice":  "Izvades ierīce:",
-    "settings.audioDevice.default":  "Sistēmas noklusējums"
+    "settings.audioDevice.default":  "Sistēmas noklusējums",
+    "settings.muteFullscreen":  "Automātiski izslēgt skaņu pilnekrānā",
+    "settings.muteExcluded":  "Automātiski izslēgt skaņu izslēgtajām lietotnēm:",
+    "settings.manageExcluded":  "Izslēgtās lietotnes...",
+    "excluded.title":  "Izslēgtās lietotnes",
+    "excluded.desc":  "MonkeySounds automātiski apturēs skaņas, kad kāda no šīm lietotnēm būs fokusā:",
+    "excluded.addLabel":  "Procesa nosaukums (piem. discord.exe) vai izvēlieties aktīvu lietotni:",
+    "excluded.pickRunning":  "-- Izvēlieties aktīvu lietotni --"
 }

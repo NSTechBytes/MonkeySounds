@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Keine Profile)",
     "settings.group.audio":  "Audioausgabe",
     "settings.audioDevice":  "Ausgabegerät:",
-    "settings.audioDevice.default":  "Systemstandard"
+    "settings.audioDevice.default":  "Systemstandard",
+    "settings.muteFullscreen":  "Bei Vollbild automatisch stummschalten",
+    "settings.muteExcluded":  "Für ausgeschlossene Apps stummschalten:",
+    "settings.manageExcluded":  "Ausgeschlossene Apps...",
+    "excluded.title":  "Ausgeschlossene Anwendungen",
+    "excluded.desc":  "MonkeySounds pausiert Sounds automatisch, wenn eine dieser Apps im Fokus ist:",
+    "excluded.addLabel":  "Prozessname (z. B. discord.exe) oder laufende App wählen:",
+    "excluded.pickRunning":  "-- Laufende Anwendung wählen --"
 }

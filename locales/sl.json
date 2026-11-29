@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Ni profilov)",
     "settings.group.audio":  "Zvočni izhod",
     "settings.audioDevice":  "Izhodna naprava:",
-    "settings.audioDevice.default":  "Sistemsko privzeto"
+    "settings.audioDevice.default":  "Sistemsko privzeto",
+    "settings.muteFullscreen":  "Samodejno utišaj v celozaslonskem načinu",
+    "settings.muteExcluded":  "Samodejno utišaj za izključene aplikacije:",
+    "settings.manageExcluded":  "Izključene aplikacije...",
+    "excluded.title":  "Izključene aplikacije",
+    "excluded.desc":  "MonkeySounds bo samodejno začasno ustavil zvoke, ko bo katera od teh aplikacij v fokusu:",
+    "excluded.addLabel":  "Ime procesa (npr. discord.exe) ali izberite zagnano aplikacijo:",
+    "excluded.pickRunning":  "-- Izberite zagnano aplikacijo --"
 }

@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Inga profiler)",
     "settings.group.audio":  "Ljudutgång",
     "settings.audioDevice":  "Utgångsenhet:",
-    "settings.audioDevice.default":  "Systemstandard"
+    "settings.audioDevice.default":  "Systemstandard",
+    "settings.muteFullscreen":  "Tysta automatiskt i helskärmsläge",
+    "settings.muteExcluded":  "Tysta automatiskt för undantagna appar:",
+    "settings.manageExcluded":  "Undantagna appar...",
+    "excluded.title":  "Undantagna program",
+    "excluded.desc":  "MonkeySounds pausar ljud automatiskt när någon av dessa appar är i fokus:",
+    "excluded.addLabel":  "Processnamn (t.ex. discord.exe) eller välj en pågående app:",
+    "excluded.pickRunning":  "-- Välj ett program som körs --"
 }

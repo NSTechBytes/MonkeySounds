@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(لا توجد ملفات تعريف)",
     "settings.group.audio":  "إخراج الصوت",
     "settings.audioDevice":  "جهاز الإخراج:",
-    "settings.audioDevice.default":  "افتراضي النظام"
+    "settings.audioDevice.default":  "افتراضي النظام",
+    "settings.muteFullscreen":  "كتم تلقائي عند ملء الشاشة",
+    "settings.muteExcluded":  "كتم تلقائي للتطبيقات المستبعدة:",
+    "settings.manageExcluded":  "التطبيقات المستبعدة...",
+    "excluded.title":  "التطبيقات المستبعدة",
+    "excluded.desc":  "سيقوم MonkeySounds بإيقاف الأصوات مؤقتاً عند التركيز على أي من هذه التطبيقات:",
+    "excluded.addLabel":  "اسم العملية (مثل discord.exe) أو اختر تطبيقاً قيد التشغيل:",
+    "excluded.pickRunning":  "-- اختر تطبيقاً قيد التشغيل --"
 }

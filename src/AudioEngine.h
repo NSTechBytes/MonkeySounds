@@ -6,6 +6,7 @@
 #include <memory>
 #include <mutex>
 #include <random>
+#include <atomic>
 
 struct SoundSource {
     std::string id;
@@ -76,6 +77,9 @@ public:
     void SetMouseEnabled(bool enabled) { m_mouseEnabled = enabled; }
     bool IsMouseEnabled() const { return m_mouseEnabled; }
 
+    void SetAutoMuted(bool muted) { m_autoMuted.store(muted, std::memory_order_relaxed); }
+    bool IsAutoMuted() const { return m_autoMuted.load(std::memory_order_relaxed); }
+
     void SetKeyboardVolume(float vol); // 0.0f to 1.0f
     float GetKeyboardVolume() const { return m_keyboardVolume; }
 
@@ -101,6 +105,7 @@ private:
     bool m_initialized = false;
     bool m_keyboardEnabled = true;
     bool m_mouseEnabled = true;
+    std::atomic<bool> m_autoMuted{false};
     float m_keyboardVolume = 0.8f;
     float m_mouseVolume = 0.8f;
     std::wstring m_outputDeviceId;

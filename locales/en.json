@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(No profiles)",
     "settings.group.audio":  "Audio Output",
     "settings.audioDevice":  "Output Device:",
-    "settings.audioDevice.default":  "System Default"
+    "settings.audioDevice.default":  "System Default",
+    "settings.muteFullscreen":  "Auto-mute when an app is in fullscreen",
+    "settings.muteExcluded":  "Auto-mute for excluded apps:",
+    "settings.manageExcluded":  "Excluded Apps...",
+    "excluded.title":  "Excluded Applications",
+    "excluded.desc":  "MonkeySounds will automatically pause sounds when any of these apps is in focus:",
+    "excluded.addLabel":  "Process name (e.g. discord.exe) or pick a running app:",
+    "excluded.pickRunning":  "-- Pick a running application --"
 }

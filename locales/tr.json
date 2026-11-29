@@ -176,5 +176,12 @@
     "tray.noProfiles":  "(Profil yok)",
     "settings.group.audio":  "Ses Çıkışı",
     "settings.audioDevice":  "Çıkış Aygıtı:",
-    "settings.audioDevice.default":  "Sistem Varsayılanı"
+    "settings.audioDevice.default":  "Sistem Varsayılanı",
+    "settings.muteFullscreen":  "Tam ekranda otomatik sessize al",
+    "settings.muteExcluded":  "Hariç tutulan uygulamalar için sessize al:",
+    "settings.manageExcluded":  "Hariç Tutulanlar...",
+    "excluded.title":  "Hariç Tutulan Uygulamalar",
+    "excluded.desc":  "Bu uygulamalardan biri odaktayken MonkeySounds sesleri otomatik olarak duraklatır:",
+    "excluded.addLabel":  "İşlem adı (örn. discord.exe) veya çalışan bir uygulama seçin:",
+    "excluded.pickRunning":  "-- Çalışan uygulama seçin --"
 }
