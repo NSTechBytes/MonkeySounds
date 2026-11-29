@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Seuraava hiirisuosikki:",
     "hotkeys.pressKeys":  "Paina näppäimiä...",
     "hotkeys.none":  "(Ei mitään)",
-    "settings.muteMic":  "Mykistä automaattisesti, kun mikrofoni on käytössä"
+    "settings.muteMic":  "Mykistä automaattisesti, kun mikrofoni on käytössä",
+    "appProfile.mouseLbl":  "Hiiriprofiili:",
+    "appProfile.desc":  "Vaihda profiileja automaattisesti aktiivisen ikkunan perusteella:",
+    "appProfile.addBtn":  "Lisää",
+    "appProfile.colKb":  "Näppäimistöprofiili",
+    "appProfile.title":  "Sovelluskohtaiset profiilisäännöt",
+    "appProfile.kbLbl":  "Näppäimistöprofiili:",
+    "appProfile.colApp":  "Sovellus",
+    "appProfile.removeBtn":  "Poista",
+    "settings.manageAppProfiles":  "Hallitse sääntöjä...",
+    "appProfile.colMouse":  "Hiiriprofiili",
+    "appProfile.addLbl":  "Prosessin nimi (esim. code.exe) tai valitse käynnissä oleva sovellus:",
+    "appProfile.noChange":  "— Ei muutosta —",
+    "appProfile.pickApp":  "— Valitse käynnissä oleva sovellus —",
+    "settings.autoProfile":  "Vaihda profiilia automaattisesti sovelluksen mukaan:"
 }

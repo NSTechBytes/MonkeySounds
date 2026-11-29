@@ -202,6 +202,7 @@
     <ClInclude Include="src\AppSettings.h" />
     <ClInclude Include="src\ProfileWizard.h" />
     <ClInclude Include="src\ExcludedAppsDialog.h" />
+    <ClInclude Include="src\AppProfileDialog.h" />
     <ClInclude Include="src\Hotkeys.h" />
     <ClInclude Include="src\Utils.h" />
     <ClInclude Include="src\ZipUtils.h" />
@@ -220,6 +221,7 @@
     <ClCompile Include="src\MonkeySounds.cpp" />
     <ClCompile Include="src\ProfileWizard.cpp" />
     <ClCompile Include="src\ExcludedAppsDialog.cpp" />
+    <ClCompile Include="src\AppProfileDialog.cpp" />
     <ClCompile Include="src\Hotkeys.cpp" />
     <ClCompile Include="src\AudioEngine.cpp" />
     <ClCompile Include="src\InputHook.cpp" />

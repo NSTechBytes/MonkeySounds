@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Favori souris suivant :",
     "hotkeys.pressKeys":  "Appuyez sur les touches...",
     "hotkeys.none":  "(Aucun)",
-    "settings.muteMic":  "Couper le son automatiquement quand le micro est actif"
+    "settings.muteMic":  "Couper le son automatiquement quand le micro est actif",
+    "appProfile.mouseLbl":  "Profil souris :",
+    "appProfile.desc":  "Changer automatiquement de profil selon la fenêtre active :",
+    "appProfile.addBtn":  "Ajouter",
+    "appProfile.colKb":  "Profil clavier",
+    "appProfile.title":  "Règles de profil par application",
+    "appProfile.kbLbl":  "Profil clavier :",
+    "appProfile.colApp":  "Application",
+    "appProfile.removeBtn":  "Supprimer",
+    "settings.manageAppProfiles":  "Gérer les règles...",
+    "appProfile.colMouse":  "Profil souris",
+    "appProfile.addLbl":  "Nom du processus (ex. code.exe) ou choisir une app active :",
+    "appProfile.noChange":  "— Aucun changement —",
+    "appProfile.pickApp":  "— Choisir une app active —",
+    "settings.autoProfile":  "Changer de profil automatiquement par app :"
 }

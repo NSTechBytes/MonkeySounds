@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Järgmine hiire lemmik:",
     "hotkeys.pressKeys":  "Vajuta klahve...",
     "hotkeys.none":  "(Puudub)",
-    "settings.muteMic":  "Vaigista automaatselt, kui mikrofon on kasutuses"
+    "settings.muteMic":  "Vaigista automaatselt, kui mikrofon on kasutuses",
+    "appProfile.mouseLbl":  "Hiireprofiil:",
+    "appProfile.desc":  "Vaheta profiile automaatselt aktiivse akna järgi:",
+    "appProfile.addBtn":  "Lisa",
+    "appProfile.colKb":  "Klaviatuuriprofiil",
+    "appProfile.title":  "Rakenduse profiilireeglid",
+    "appProfile.kbLbl":  "Klaviatuuriprofiil:",
+    "appProfile.colApp":  "Rakendus",
+    "appProfile.removeBtn":  "Eemalda",
+    "settings.manageAppProfiles":  "Halda reegleid...",
+    "appProfile.colMouse":  "Hiireprofiil",
+    "appProfile.addLbl":  "Protsessi nimi (nt code.exe) või vali töötav rakendus:",
+    "appProfile.noChange":  "— Muutuseta —",
+    "appProfile.pickApp":  "— Vali töötav rakendus —",
+    "settings.autoProfile":  "Vaheta profiili automaatselt rakenduse järgi:"
 }

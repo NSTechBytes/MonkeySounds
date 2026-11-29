@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Kitas pelės mėgstamas:",
     "hotkeys.pressKeys":  "Paspauskite klavišus...",
     "hotkeys.none":  "(Nėra)",
-    "settings.muteMic":  "Automatiškai nutildyti, kai naudojamas mikrofonas"
+    "settings.muteMic":  "Automatiškai nutildyti, kai naudojamas mikrofonas",
+    "appProfile.mouseLbl":  "Pelės profilis:",
+    "appProfile.desc":  "Automatiškai perjungti profilius pagal aktyvų langą:",
+    "appProfile.addBtn":  "Pridėti",
+    "appProfile.colKb":  "Klaviatūros profilis",
+    "appProfile.title":  "Programų profilių taisyklės",
+    "appProfile.kbLbl":  "Klaviatūros profilis:",
+    "appProfile.colApp":  "Programa",
+    "appProfile.removeBtn":  "Pašalinti",
+    "settings.manageAppProfiles":  "Tvarkyti taisykles...",
+    "appProfile.colMouse":  "Pelės profilis",
+    "appProfile.addLbl":  "Proceso pavadinimas (pvz., code.exe) arba pasirinkite programą:",
+    "appProfile.noChange":  "— Nekeisti —",
+    "appProfile.pickApp":  "— Pasirinkite veikiančią programą —",
+    "settings.autoProfile":  "Automatiškai perjungti profilį pagal programą:"
 }

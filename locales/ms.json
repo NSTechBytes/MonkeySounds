@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Kegemaran Tetikus Seterusnya:",
     "hotkeys.pressKeys":  "Tekan kekunci...",
     "hotkeys.none":  "(Tiada)",
-    "settings.muteMic":  "Redam automatik apabila mikrofon digunakan"
+    "settings.muteMic":  "Redam automatik apabila mikrofon digunakan",
+    "appProfile.mouseLbl":  "Profil tetikus:",
+    "appProfile.desc":  "Tukar profil secara automatik berdasarkan tetingkap aktif:",
+    "appProfile.addBtn":  "Tambah",
+    "appProfile.colKb":  "Profil Papan Kekunci",
+    "appProfile.title":  "Peraturan Profil Aplikasi",
+    "appProfile.kbLbl":  "Profil papan kekunci:",
+    "appProfile.colApp":  "Aplikasi",
+    "appProfile.removeBtn":  "Buang",
+    "settings.manageAppProfiles":  "Urus Peraturan...",
+    "appProfile.colMouse":  "Profil Tetikus",
+    "appProfile.addLbl":  "Nama proses (cth. code.exe) atau pilih aplikasi berjalan:",
+    "appProfile.noChange":  "— Tiada perubahan —",
+    "appProfile.pickApp":  "— Pilih aplikasi berjalan —",
+    "settings.autoProfile":  "Tukar profil automatik mengikut aplikasi:"
 }

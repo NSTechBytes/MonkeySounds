@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Επόμενο αγαπημένο ποντικιού:",
     "hotkeys.pressKeys":  "Πατήστε πλήκτρα...",
     "hotkeys.none":  "(Κανένα)",
-    "settings.muteMic":  "Αυτόματη σίγαση όταν το μικρόφωνο είναι ενεργό"
+    "settings.muteMic":  "Αυτόματη σίγαση όταν το μικρόφωνο είναι ενεργό",
+    "appProfile.mouseLbl":  "Προφίλ ποντικιού:",
+    "appProfile.desc":  "Αυτόματη εναλλαγή προφίλ βάσει του ενεργού παραθύρου:",
+    "appProfile.addBtn":  "Προσθήκη",
+    "appProfile.colKb":  "Προφίλ πληκτρολογίου",
+    "appProfile.title":  "Κανόνες προφίλ εφαρμογών",
+    "appProfile.kbLbl":  "Προφίλ πληκτρολογίου:",
+    "appProfile.colApp":  "Εφαρμογή",
+    "appProfile.removeBtn":  "Αφαίρεση",
+    "settings.manageAppProfiles":  "Διαχείριση κανόνων...",
+    "appProfile.colMouse":  "Προφίλ ποντικιού",
+    "appProfile.addLbl":  "Όνομα διεργασίας (π.χ. code.exe) ή επιλέξτε εφαρμογή:",
+    "appProfile.noChange":  "— Χωρίς αλλαγή —",
+    "appProfile.pickApp":  "— Επιλέξτε ενεργή εφαρμογή —",
+    "settings.autoProfile":  "Αυτόματη εναλλαγή προφίλ ανά εφαρμογή:"
 }

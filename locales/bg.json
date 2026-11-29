@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Следващ любим за мишка:",
     "hotkeys.pressKeys":  "Натиснете клавиши...",
     "hotkeys.none":  "(Няма)",
-    "settings.muteMic":  "Автоматично заглушаване при активен микрофон"
+    "settings.muteMic":  "Автоматично заглушаване при активен микрофон",
+    "appProfile.mouseLbl":  "Профил мишка:",
+    "appProfile.desc":  "Автоматично превключване на профили според активния прозорец:",
+    "appProfile.addBtn":  "Добави",
+    "appProfile.colKb":  "Профил клавиатура",
+    "appProfile.title":  "Правила за профили по приложения",
+    "appProfile.kbLbl":  "Профил клавиатура:",
+    "appProfile.colApp":  "Приложение",
+    "appProfile.removeBtn":  "Премахни",
+    "settings.manageAppProfiles":  "Правила...",
+    "appProfile.colMouse":  "Профил мишка",
+    "appProfile.addLbl":  "Име на процес (напр. code.exe) или изберете работещо приложение:",
+    "appProfile.noChange":  "— Без промяна —",
+    "appProfile.pickApp":  "— Изберете работещо приложение —",
+    "settings.autoProfile":  "Автоматично превключване по приложение:"
 }

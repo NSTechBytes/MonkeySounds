@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "下一個最愛滑鼠:",
     "hotkeys.pressKeys":  "請按鍵...",
     "hotkeys.none":  "(無)",
-    "settings.muteMic":  "使用麥克風時自動靜音"
+    "settings.muteMic":  "使用麥克風時自動靜音",
+    "appProfile.mouseLbl":  "滑鼠設定檔:",
+    "appProfile.desc":  "根據作用中視窗自動切換設定檔:",
+    "appProfile.addBtn":  "新增",
+    "appProfile.colKb":  "鍵盤設定檔",
+    "appProfile.title":  "應用程式設定檔規則",
+    "appProfile.kbLbl":  "鍵盤設定檔:",
+    "appProfile.colApp":  "應用程式",
+    "appProfile.removeBtn":  "移除",
+    "settings.manageAppProfiles":  "管理規則...",
+    "appProfile.colMouse":  "滑鼠設定檔",
+    "appProfile.addLbl":  "處理程序名稱（如 code.exe）或選擇執行中的應用程式:",
+    "appProfile.noChange":  "— 不變更 —",
+    "appProfile.pickApp":  "— 選擇執行中的應用程式 —",
+    "settings.autoProfile":  "依應用程式自動切換設定檔:"
 }

@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Volgende muisfavoriet:",
     "hotkeys.pressKeys":  "Druk op toetsen...",
     "hotkeys.none":  "(Geen)",
-    "settings.muteMic":  "Automatisch dempen als microfoon in gebruik is"
+    "settings.muteMic":  "Automatisch dempen als microfoon in gebruik is",
+    "appProfile.mouseLbl":  "Muisprofiel:",
+    "appProfile.desc":  "Wissel profielen automatisch op basis van het actieve venster:",
+    "appProfile.addBtn":  "Toevoegen",
+    "appProfile.colKb":  "Toetsenbordprofiel",
+    "appProfile.title":  "App-profielregels",
+    "appProfile.kbLbl":  "Toetsenbordprofiel:",
+    "appProfile.colApp":  "Toepassing",
+    "appProfile.removeBtn":  "Verwijderen",
+    "settings.manageAppProfiles":  "Regels beheren...",
+    "appProfile.colMouse":  "Muisprofiel",
+    "appProfile.addLbl":  "Procesnaam (bijv. code.exe) of kies een actieve app:",
+    "appProfile.noChange":  "— Geen wijziging —",
+    "appProfile.pickApp":  "— Kies een actieve app —",
+    "settings.autoProfile":  "Profiel automatisch wisselen per app:"
 }

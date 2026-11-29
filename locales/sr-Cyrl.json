@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Следећи омиљени миша:",
     "hotkeys.pressKeys":  "Притисните тастере...",
     "hotkeys.none":  "(Ништа)",
-    "settings.muteMic":  "Аутоматски искључи звук кад је микрофон активан"
+    "settings.muteMic":  "Аутоматски искључи звук кад је микрофон активан",
+    "appProfile.mouseLbl":  "Профил миша:",
+    "appProfile.desc":  "Аутоматски мењај профиле на основу активног прозора:",
+    "appProfile.addBtn":  "Додај",
+    "appProfile.colKb":  "Профил тастатуре",
+    "appProfile.title":  "Правила профила апликација",
+    "appProfile.kbLbl":  "Профил тастатуре:",
+    "appProfile.colApp":  "Апликација",
+    "appProfile.removeBtn":  "Уклони",
+    "settings.manageAppProfiles":  "Управљај правилима...",
+    "appProfile.colMouse":  "Профил миша",
+    "appProfile.addLbl":  "Назив процеса (нпр. code.exe) или изаберите активну апликацију:",
+    "appProfile.noChange":  "— Без промене —",
+    "appProfile.pickApp":  "— Изаберите активну апликацију —",
+    "settings.autoProfile":  "Аутоматски мењај профил по апликацији:"
 }

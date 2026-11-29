@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "รายการโปรดเมาส์ถัดไป:",
     "hotkeys.pressKeys":  "กดปุ่ม...",
     "hotkeys.none":  "(ไม่มี)",
-    "settings.muteMic":  "ปิดเสียงอัตโนมัติเมื่อใช้งานไมโครโฟน"
+    "settings.muteMic":  "ปิดเสียงอัตโนมัติเมื่อใช้งานไมโครโฟน",
+    "appProfile.mouseLbl":  "โปรไฟล์เมาส์:",
+    "appProfile.desc":  "สลับโปรไฟล์อัตโนมัติตามหน้าต่างที่ใช้งานอยู่:",
+    "appProfile.addBtn":  "เพิ่ม",
+    "appProfile.colKb":  "โปรไฟล์คีย์บอร์ด",
+    "appProfile.title":  "กฎโปรไฟล์ตามแอป",
+    "appProfile.kbLbl":  "โปรไฟล์คีย์บอร์ด:",
+    "appProfile.colApp":  "แอปพลิเคชัน",
+    "appProfile.removeBtn":  "ลบ",
+    "settings.manageAppProfiles":  "จัดการกฎ...",
+    "appProfile.colMouse":  "โปรไฟล์เมาส์",
+    "appProfile.addLbl":  "ชื่อโปรเซส (เช่น code.exe) หรือเลือกแอปที่กำลังทำงาน:",
+    "appProfile.noChange":  "— ไม่เปลี่ยน —",
+    "appProfile.pickApp":  "— เลือกแอปที่กำลังทำงาน —",
+    "settings.autoProfile":  "สลับโปรไฟล์อัตโนมัติตามแอป:"
 }

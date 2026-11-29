@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "След. избранное мыши:",
     "hotkeys.pressKeys":  "Нажмите клавиши...",
     "hotkeys.none":  "(Нет)",
-    "settings.muteMic":  "Автоматически заглушить при активном микрофоне"
+    "settings.muteMic":  "Автоматически заглушить при активном микрофоне",
+    "appProfile.mouseLbl":  "Профиль мыши:",
+    "appProfile.desc":  "Автоматически переключать профили по активному окну:",
+    "appProfile.addBtn":  "Добавить",
+    "appProfile.colKb":  "Профиль клавиатуры",
+    "appProfile.title":  "Правила профилей для приложений",
+    "appProfile.kbLbl":  "Профиль клавиатуры:",
+    "appProfile.colApp":  "Приложение",
+    "appProfile.removeBtn":  "Удалить",
+    "settings.manageAppProfiles":  "Правила...",
+    "appProfile.colMouse":  "Профиль мыши",
+    "appProfile.addLbl":  "Имя процесса (напр. code.exe) или выберите запущенное приложение:",
+    "appProfile.noChange":  "— Без изменений —",
+    "appProfile.pickApp":  "— Выберите приложение —",
+    "settings.autoProfile":  "Автопереключение профиля по приложению:"
 }

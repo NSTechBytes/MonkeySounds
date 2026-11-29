@@ -8,6 +8,7 @@
 #include "ZipUtils.h"
 #include "ProfileWizard.h"
 #include "ExcludedAppsDialog.h"
+#include "AppProfileDialog.h"
 #include "Hotkeys.h"
 #include "WindowsTheme.h"
 #include "DpiUtil.h"
@@ -46,7 +47,7 @@ static std::wstring Utf8ToWide(const std::string& str) {
 }
 
 #define WINDOW_WIDTH  510
-#define WINDOW_HEIGHT 566
+#define WINDOW_HEIGHT 590
 #define TIMER_CPU_ID    1001
 #define TIMER_VU_ID     1002
 #define TIMER_UPDATE_ID 1003
@@ -124,6 +125,8 @@ HWND g_hMuteFullscreenChk = NULL;
 HWND g_hMuteExcludedChk = NULL;
 HWND g_hManageExcludedBtn = NULL;
 HWND g_hMuteMicChk = NULL;
+HWND g_hAutoProfileChk = NULL;
+HWND g_hManageAppProfilesBtn = NULL;
 HWND g_hHotkeysBtn = NULL;
 HWND g_hUpdateStartupChk = NULL;
 HWND g_hUpdateBgChk = NULL;
@@ -138,12 +141,19 @@ static std::atomic<bool> g_updateDialogOpen{false};
 static std::atomic<bool> g_updateDialogShownThisSession{false};
 static HWINEVENTHOOK g_hFgWinEventHook = NULL;
 
+static std::wstring g_baseKbProfilePath;
+static std::wstring g_baseMouseProfilePath;
+static bool g_isAppProfileActive = false;
+
+static void RefreshAppProfileState();
+
 static void RefreshAutoMuteState() {
     AudioEngine::GetInstance().SetAutoMuted(ShouldAutoMuteForeground());
 }
 
 static void CALLBACK FgWinEventProc(HWINEVENTHOOK, DWORD, HWND, LONG, LONG, DWORD, DWORD) {
     RefreshAutoMuteState();
+    RefreshAppProfileState();
 }
 
 // Control HWNDs - About Tab
@@ -255,6 +265,8 @@ static void ApplyFontsToControls() {
     sf(g_hMuteExcludedChk,      g_hFontNormal);
     sf(g_hManageExcludedBtn,    g_hFontNormal);
     sf(g_hMuteMicChk,           g_hFontNormal);
+    sf(g_hAutoProfileChk,       g_hFontNormal);
+    sf(g_hManageAppProfilesBtn, g_hFontNormal);
     sf(g_hHotkeysBtn,           g_hFontNormal);
     sf(g_hUpdateStartupChk,     g_hFontNormal);
     sf(g_hUpdateBgChk,          g_hFontNormal);
@@ -352,7 +364,7 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
     SendMessageW(g_hStatusBar, WM_SIZE, 0, 0);
 
     // Tab Control (must stay at HWND_BOTTOM so child-area controls above it are not clipped out)
-    SetWindowPos(g_hTabCtrl, HWND_BOTTOM, S(8), S(6), W - S(30), S(466), SWP_NOACTIVATE);
+    SetWindowPos(g_hTabCtrl, HWND_BOTTOM, S(8), S(6), W - S(30), S(490), SWP_NOACTIVATE);
 
     // --- Sounds Tab: Keyboard Group ---
     SetWindowPos(g_hKbGroup,       NULL, S(16), S(36), W-S(50),   S(130), SWP_NOZORDER | SWP_NOACTIVATE);
@@ -393,7 +405,7 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
     SetWindowPos(g_hAudioDeviceLbl,      NULL, S(28), S(148), S(96),    S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hAudioDeviceCombo,    NULL, S(128), S(145), W-S(178), S(200), SWP_NOZORDER | SWP_NOACTIVATE);
 
-    SetWindowPos(g_hGroupBehavior,       NULL, S(16), S(190), W-S(50),  S(164), SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hGroupBehavior,       NULL, S(16), S(190), W-S(50),  S(188), SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hAutoStartChk,        NULL, S(28), S(210), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hHotkeysBtn,          NULL, W-S(190), S(208), S(142), S(24), SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hStartupNotifChk,     NULL, S(28), S(232), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
@@ -402,12 +414,14 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
     SetWindowPos(g_hMuteExcludedChk,     NULL, S(28), S(300), S(230),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hManageExcludedBtn,   NULL, W-S(190), S(297), S(142), S(24), SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hMuteMicChk,          NULL, S(28), S(322), S(340),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hAutoProfileChk,      NULL, S(28), S(346), S(230),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hManageAppProfilesBtn,NULL, W-S(190), S(343), S(142), S(24), SWP_NOZORDER | SWP_NOACTIVATE);
 
-    SetWindowPos(g_hGroupUpdates,        NULL, S(16), S(362), W-S(50),  S(98),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hVersionLbl,          NULL, S(28), S(384), S(200),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hCheckUpdatesBtn,     NULL, W-S(190), S(380), S(142), S(25), SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hUpdateStartupChk,    NULL, S(28), S(410), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hUpdateBgChk,         NULL, S(28), S(432), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hGroupUpdates,        NULL, S(16), S(386), W-S(50),  S(98),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hVersionLbl,          NULL, S(28), S(408), S(200),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hCheckUpdatesBtn,     NULL, W-S(190), S(404), S(142), S(25), SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hUpdateStartupChk,    NULL, S(28), S(434), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hUpdateBgChk,         NULL, S(28), S(456), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
 
     // --- About Tab ---
     SetWindowPos(g_hAboutLogo,  NULL, (W-S(88))/2, S(45),  S(88), S(88), SWP_NOZORDER | SWP_NOACTIVATE);
@@ -539,6 +553,9 @@ int APIENTRY wWinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE, _In_ LPWSTR,
     if (!mouseLoaded && !g_mouseProfiles.empty()) {
         AudioEngine::GetInstance().LoadMouseProfile(g_mouseProfiles[0].profileJsonPath);
     }
+
+    g_baseKbProfilePath    = AudioEngine::GetInstance().GetCurrentKeyboardProfilePath();
+    g_baseMouseProfilePath = AudioEngine::GetInstance().GetCurrentMouseProfilePath();
 
     // Install Input Hooks
     InputHook::GetInstance().InstallHooks(hInstance);
@@ -1012,6 +1029,22 @@ void CreateControls(HWND hWnd) {
     );
     SetControlFont(g_hMuteMicChk, g_hFontNormal);
 
+    g_hAutoProfileChk = CreateWindowExW(
+        0, L"BUTTON", TR("settings.autoProfile"),
+        WS_CHILD | BS_AUTOCHECKBOX,
+        28, 346, 230, 20,
+        hWnd, (HMENU)(INT_PTR)IDC_CHK_AUTO_PROFILE, g_hInstance, NULL
+    );
+    SetControlFont(g_hAutoProfileChk, g_hFontNormal);
+
+    g_hManageAppProfilesBtn = CreateWindowExW(
+        0, L"BUTTON", TR("settings.manageAppProfiles"),
+        WS_CHILD | BS_PUSHBUTTON,
+        WINDOW_WIDTH - 190, 343, 142, 24,
+        hWnd, (HMENU)(INT_PTR)IDC_BTN_APP_PROFILES, g_hInstance, NULL
+    );
+    SetControlFont(g_hManageAppProfilesBtn, g_hFontNormal);
+
     g_hHotkeysBtn = CreateWindowExW(
         0, L"BUTTON", TR("settings.hotkeys"),
         WS_CHILD | BS_PUSHBUTTON,
@@ -1205,6 +1238,8 @@ void UpdateTabVisibility(int tabIndex) {
     ShowWindow(g_hMuteExcludedChk, showSettings);
     ShowWindow(g_hManageExcludedBtn, showSettings);
     ShowWindow(g_hMuteMicChk, showSettings);
+    ShowWindow(g_hAutoProfileChk, showSettings);
+    ShowWindow(g_hManageAppProfilesBtn, showSettings);
     ShowWindow(g_hHotkeysBtn, showSettings);
     ShowWindow(g_hGroupAppearance, showSettings);
     ShowWindow(g_hThemeLbl, showSettings);
@@ -1328,6 +1363,68 @@ void PopulatePresets() {
     UpdateFavoriteButton(false);
 }
 
+static void RefreshAppProfileState() {
+    const auto& cfg = AppSettings::GetInstance().GetConfig();
+
+    std::wstring targetKb    = g_baseKbProfilePath;
+    std::wstring targetMouse = g_baseMouseProfilePath;
+    bool ruleMatched = false;
+
+    if (cfg.autoProfileSwitching && !cfg.appProfileRules.empty()) {
+        HWND fg = GetForegroundWindow();
+        if (fg) {
+            DWORD pid = 0;
+            GetWindowThreadProcessId(fg, &pid);
+            if (pid != 0 && pid != GetCurrentProcessId()) {
+                HANDLE hProc = OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, FALSE, pid);
+                if (hProc) {
+                    WCHAR pathBuf[MAX_PATH] = {};
+                    DWORD len = MAX_PATH;
+                    if (QueryFullProcessImageNameW(hProc, 0, pathBuf, &len) && len > 0) {
+                        std::wstring exe = fs::path(pathBuf).filename().wstring();
+                        for (const auto& rule : cfg.appProfileRules) {
+                            if (_wcsicmp(exe.c_str(), rule.processExe.c_str()) == 0) {
+                                if (!rule.keyboardProfilePath.empty() && fs::exists(rule.keyboardProfilePath)) {
+                                    targetKb = rule.keyboardProfilePath;
+                                    ruleMatched = true;
+                                }
+                                if (!rule.mouseProfilePath.empty() && fs::exists(rule.mouseProfilePath)) {
+                                    targetMouse = rule.mouseProfilePath;
+                                    ruleMatched = true;
+                                }
+                                break;
+                            }
+                        }
+                    }
+                    CloseHandle(hProc);
+                }
+            }
+        }
+    }
+
+    g_isAppProfileActive = ruleMatched;
+
+    bool changed = false;
+    if (!targetKb.empty() &&
+        _wcsicmp(AudioEngine::GetInstance().GetCurrentKeyboardProfilePath().c_str(), targetKb.c_str()) != 0 &&
+        fs::exists(targetKb)) {
+        if (AudioEngine::GetInstance().LoadKeyboardProfile(targetKb)) {
+            changed = true;
+        }
+    }
+    if (!targetMouse.empty() &&
+        _wcsicmp(AudioEngine::GetInstance().GetCurrentMouseProfilePath().c_str(), targetMouse.c_str()) != 0 &&
+        fs::exists(targetMouse)) {
+        if (AudioEngine::GetInstance().LoadMouseProfile(targetMouse)) {
+            changed = true;
+        }
+    }
+
+    if (changed && g_hMainWnd) {
+        PopulatePresets();
+    }
+}
+
 void PopulateAudioDevices() {
     if (!g_hAudioDeviceCombo) return;
     SendMessageW(g_hAudioDeviceCombo, CB_RESETCONTENT, 0, 0);
@@ -1364,6 +1461,7 @@ void LoadSettingsToUI() {
     Button_SetCheck(g_hMuteFullscreenChk, config.muteOnFullscreen ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hMuteExcludedChk, config.muteOnExcludedApps ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hMuteMicChk,      config.muteOnMicActive    ? BST_CHECKED : BST_UNCHECKED);
+    Button_SetCheck(g_hAutoProfileChk,  config.autoProfileSwitching ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hUpdateStartupChk, config.checkUpdatesOnStartup ? BST_CHECKED : BST_UNCHECKED);
     Button_SetCheck(g_hUpdateBgChk, config.checkUpdatesInBackground ? BST_CHECKED : BST_UNCHECKED);
 
@@ -1391,14 +1489,19 @@ void SaveCurrentSettings() {
     cfg.mouseEnabled = (Button_GetCheck(g_hMouseEnable) == BST_CHECKED);
     cfg.keyboardVolume = (float)SendMessageW(g_hKbVolSlider, TBM_GETPOS, 0, 0) / 100.0f;
     cfg.mouseVolume = (float)SendMessageW(g_hMouseVolSlider, TBM_GETPOS, 0, 0) / 100.0f;
-    cfg.keyboardProfilePath = AudioEngine::GetInstance().GetCurrentKeyboardProfilePath();
-    cfg.mouseProfilePath = AudioEngine::GetInstance().GetCurrentMouseProfilePath();
+    if (!g_isAppProfileActive) {
+        g_baseKbProfilePath    = AudioEngine::GetInstance().GetCurrentKeyboardProfilePath();
+        g_baseMouseProfilePath = AudioEngine::GetInstance().GetCurrentMouseProfilePath();
+    }
+    cfg.keyboardProfilePath = g_baseKbProfilePath;
+    cfg.mouseProfilePath    = g_baseMouseProfilePath;
     cfg.autoStart = (Button_GetCheck(g_hAutoStartChk) == BST_CHECKED);
     cfg.showStartupNotification = (Button_GetCheck(g_hStartupNotifChk) == BST_CHECKED);
     cfg.ignoreKeyAutorepeat = (Button_GetCheck(g_hIgnoreAutorepeatChk) == BST_CHECKED);
     cfg.muteOnFullscreen = (Button_GetCheck(g_hMuteFullscreenChk) == BST_CHECKED);
     cfg.muteOnExcludedApps = (Button_GetCheck(g_hMuteExcludedChk) == BST_CHECKED);
     cfg.muteOnMicActive    = (Button_GetCheck(g_hMuteMicChk)      == BST_CHECKED);
+    cfg.autoProfileSwitching = (Button_GetCheck(g_hAutoProfileChk) == BST_CHECKED);
     cfg.checkUpdatesOnStartup = (Button_GetCheck(g_hUpdateStartupChk) == BST_CHECKED);
     cfg.checkUpdatesInBackground = (Button_GetCheck(g_hUpdateBgChk) == BST_CHECKED);
 
@@ -2199,6 +2302,8 @@ void ApplyLanguageToMainWindow(HWND hWnd) {
     SetWindowTextW(g_hMuteExcludedChk,     TR("settings.muteExcluded"));
     SetWindowTextW(g_hManageExcludedBtn,   TR("settings.manageExcluded"));
     SetWindowTextW(g_hMuteMicChk,          TR("settings.muteMic"));
+    SetWindowTextW(g_hAutoProfileChk,      TR("settings.autoProfile"));
+    SetWindowTextW(g_hManageAppProfilesBtn,TR("settings.manageAppProfiles"));
     SetWindowTextW(g_hHotkeysBtn,          TR("settings.hotkeys"));
     SetWindowTextW(g_hGroupAppearance,     TR("settings.group.appearance"));
     SetWindowTextW(g_hThemeLbl,            TR("settings.theme"));
@@ -2254,6 +2359,7 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             NULL, FgWinEventProc, 0, 0, WINEVENT_OUTOFCONTEXT | WINEVENT_SKIPOWNPROCESS
         );
         RefreshAutoMuteState();
+        RefreshAppProfileState();
         RegisterConfiguredHotkeys(hWnd, AppSettings::GetInstance().GetConfig());
         UpdateCpuUsage();
         ConfigureBackgroundUpdateTimer(hWnd);
@@ -2339,6 +2445,7 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             VuDecay();
         } else if (wParam == TIMER_AUTOMUTE_ID) {
             RefreshAutoMuteState();
+            RefreshAppProfileState();
         } else if (wParam == TIMER_UPDATE_ID) {
             if (AppSettings::GetInstance().GetConfig().checkUpdatesInBackground) {
                 StartAsyncUpdateCheck(hWnd, true);
@@ -2602,6 +2709,20 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             if (ShowExcludedAppsDialog(hWnd, excluded)) {
                 SaveCurrentSettings();
                 RefreshAutoMuteState();
+            }
+            break;
+        }
+
+        case IDC_CHK_AUTO_PROFILE:
+            SaveCurrentSettings();
+            RefreshAppProfileState();
+            break;
+
+        case IDC_BTN_APP_PROFILES: {
+            auto& rules = AppSettings::GetInstance().GetConfig().appProfileRules;
+            if (ShowAppProfileDialog(hWnd, rules, g_kbProfiles, g_mouseProfiles)) {
+                SaveCurrentSettings();
+                RefreshAppProfileState();
             }
             break;
         }

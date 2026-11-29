@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "次のマウスお気に入り:",
     "hotkeys.pressKeys":  "キーを押してください...",
     "hotkeys.none":  "(なし)",
-    "settings.muteMic":  "マイク使用中は自動でミュート"
+    "settings.muteMic":  "マイク使用中は自動でミュート",
+    "appProfile.mouseLbl":  "マウスプロファイル:",
+    "appProfile.desc":  "アクティブウィンドウに応じてプロファイルを自動的に切り替えます:",
+    "appProfile.addBtn":  "追加",
+    "appProfile.colKb":  "キーボードプロファイル",
+    "appProfile.title":  "アプリ別プロファイルルール",
+    "appProfile.kbLbl":  "キーボードプロファイル:",
+    "appProfile.colApp":  "アプリケーション",
+    "appProfile.removeBtn":  "削除",
+    "settings.manageAppProfiles":  "ルールを管理...",
+    "appProfile.colMouse":  "マウスプロファイル",
+    "appProfile.addLbl":  "プロセス名 (例: code.exe) または実行中のアプリを選択:",
+    "appProfile.noChange":  "— 変更なし —",
+    "appProfile.pickApp":  "— 実行中のアプリを選択 —",
+    "settings.autoProfile":  "アプリごとにプロファイルを自動切替:"
 }

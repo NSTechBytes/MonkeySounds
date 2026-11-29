@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Următorul favorit mouse:",
     "hotkeys.pressKeys":  "Apăsați tastele...",
     "hotkeys.none":  "(Niciuna)",
-    "settings.muteMic":  "Silentios automat când microfonul este în uz"
+    "settings.muteMic":  "Silentios automat când microfonul este în uz",
+    "appProfile.mouseLbl":  "Profil mouse:",
+    "appProfile.desc":  "Schimbă automat profilurile în funcție de fereastra activă:",
+    "appProfile.addBtn":  "Adaugă",
+    "appProfile.colKb":  "Profil tastatură",
+    "appProfile.title":  "Reguli de profil pentru aplicații",
+    "appProfile.kbLbl":  "Profil tastatură:",
+    "appProfile.colApp":  "Aplicație",
+    "appProfile.removeBtn":  "Elimină",
+    "settings.manageAppProfiles":  "Gestionează reguli...",
+    "appProfile.colMouse":  "Profil mouse",
+    "appProfile.addLbl":  "Nume proces (ex. code.exe) sau alege o aplicație activă:",
+    "appProfile.noChange":  "— Fără modificare —",
+    "appProfile.pickApp":  "— Alege o aplicație activă —",
+    "settings.autoProfile":  "Schimbare automată a profilului după aplicație:"
 }

@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Następny ulubiony myszy:",
     "hotkeys.pressKeys":  "Naciśnij klawisze...",
     "hotkeys.none":  "(Brak)",
-    "settings.muteMic":  "Automatyczne wyciszenie przy aktywnym mikrofonie"
+    "settings.muteMic":  "Automatyczne wyciszenie przy aktywnym mikrofonie",
+    "appProfile.mouseLbl":  "Profil myszy:",
+    "appProfile.desc":  "Automatycznie przełączaj profile na podstawie aktywnego okna:",
+    "appProfile.addBtn":  "Dodaj",
+    "appProfile.colKb":  "Profil klawiatury",
+    "appProfile.title":  "Reguły profili aplikacji",
+    "appProfile.kbLbl":  "Profil klawiatury:",
+    "appProfile.colApp":  "Aplikacja",
+    "appProfile.removeBtn":  "Usuń",
+    "settings.manageAppProfiles":  "Zarządzaj regułami...",
+    "appProfile.colMouse":  "Profil myszy",
+    "appProfile.addLbl":  "Nazwa procesu (np. code.exe) lub wybierz działającą aplikację:",
+    "appProfile.noChange":  "— Bez zmian —",
+    "appProfile.pickApp":  "— Wybierz działającą aplikację —",
+    "settings.autoProfile":  "Automatycznie przełączaj profil wg aplikacji:"
 }

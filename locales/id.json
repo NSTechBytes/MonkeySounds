@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Favorit Mouse Berikutnya:",
     "hotkeys.pressKeys":  "Tekan tombol...",
     "hotkeys.none":  "(Tidak ada)",
-    "settings.muteMic":  "Bisukan otomatis saat mikrofon digunakan"
+    "settings.muteMic":  "Bisukan otomatis saat mikrofon digunakan",
+    "appProfile.mouseLbl":  "Profil mouse:",
+    "appProfile.desc":  "Ganti profil secara otomatis berdasarkan jendela aktif:",
+    "appProfile.addBtn":  "Tambah",
+    "appProfile.colKb":  "Profil Keyboard",
+    "appProfile.title":  "Aturan Profil Aplikasi",
+    "appProfile.kbLbl":  "Profil keyboard:",
+    "appProfile.colApp":  "Aplikasi",
+    "appProfile.removeBtn":  "Hapus",
+    "settings.manageAppProfiles":  "Kelola Aturan...",
+    "appProfile.colMouse":  "Profil Mouse",
+    "appProfile.addLbl":  "Nama proses (mis. code.exe) atau pilih aplikasi berjalan:",
+    "appProfile.noChange":  "— Tidak berubah —",
+    "appProfile.pickApp":  "— Pilih aplikasi berjalan —",
+    "settings.autoProfile":  "Ganti profil otomatis berdasarkan aplikasi:"
 }

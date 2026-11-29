@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Nächster Maus-Favorit:",
     "hotkeys.pressKeys":  "Tasten drücken...",
     "hotkeys.none":  "(Keine)",
-    "settings.muteMic":  "Automatisch stumm schalten, wenn Mikrofon aktiv"
+    "settings.muteMic":  "Automatisch stumm schalten, wenn Mikrofon aktiv",
+    "appProfile.mouseLbl":  "Mausprofil:",
+    "appProfile.desc":  "Profile automatisch anhand des aktiven Fensters wechseln:",
+    "appProfile.addBtn":  "Hinzufügen",
+    "appProfile.colKb":  "Tastaturprofil",
+    "appProfile.title":  "App-Profilregeln",
+    "appProfile.kbLbl":  "Tastaturprofil:",
+    "appProfile.colApp":  "Anwendung",
+    "appProfile.removeBtn":  "Entfernen",
+    "settings.manageAppProfiles":  "Regeln verwalten...",
+    "appProfile.colMouse":  "Mausprofil",
+    "appProfile.addLbl":  "Prozessname (z. B. code.exe) oder laufende App wählen:",
+    "appProfile.noChange":  "— Keine Änderung —",
+    "appProfile.pickApp":  "— Laufende App wählen —",
+    "settings.autoProfile":  "Profil automatisch je App wechseln:"
 }

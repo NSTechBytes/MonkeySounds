@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Наст. обране миші:",
     "hotkeys.pressKeys":  "Натисніть клавіші...",
     "hotkeys.none":  "(Немає)",
-    "settings.muteMic":  "Автоматично вимкнути звук при активному мікрофоні"
+    "settings.muteMic":  "Автоматично вимкнути звук при активному мікрофоні",
+    "appProfile.mouseLbl":  "Профіль миші:",
+    "appProfile.desc":  "Автоматично перемикати профілі за активним вікном:",
+    "appProfile.addBtn":  "Додати",
+    "appProfile.colKb":  "Профіль клавіатури",
+    "appProfile.title":  "Правила профілів для додатків",
+    "appProfile.kbLbl":  "Профіль клавіатури:",
+    "appProfile.colApp":  "Додаток",
+    "appProfile.removeBtn":  "Видалити",
+    "settings.manageAppProfiles":  "Правила...",
+    "appProfile.colMouse":  "Профіль миші",
+    "appProfile.addLbl":  "Ім\u0027я процесу (напр. code.exe) або виберіть запущений додаток:",
+    "appProfile.noChange":  "— Без змін —",
+    "appProfile.pickApp":  "— Виберіть додаток —",
+    "settings.autoProfile":  "Автоперемикання профілю за додатком:"
 }

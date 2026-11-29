@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Próximo favorito de mouse:",
     "hotkeys.pressKeys":  "Pressione as teclas...",
     "hotkeys.none":  "(Nenhum)",
-    "settings.muteMic":  "Silenciar automaticamente quando o microfone estiver em uso"
+    "settings.muteMic":  "Silenciar automaticamente quando o microfone estiver em uso",
+    "appProfile.mouseLbl":  "Perfil de mouse:",
+    "appProfile.desc":  "Alternar perfis automaticamente com base na janela ativa:",
+    "appProfile.addBtn":  "Adicionar",
+    "appProfile.colKb":  "Perfil de teclado",
+    "appProfile.title":  "Regras de perfil por aplicativo",
+    "appProfile.kbLbl":  "Perfil de teclado:",
+    "appProfile.colApp":  "Aplicativo",
+    "appProfile.removeBtn":  "Remover",
+    "settings.manageAppProfiles":  "Gerenciar regras...",
+    "appProfile.colMouse":  "Perfil de mouse",
+    "appProfile.addLbl":  "Nome do processo (ex: code.exe) ou escolha um app em execução:",
+    "appProfile.noChange":  "— Sem alteração —",
+    "appProfile.pickApp":  "— Escolha um app em execução —",
+    "settings.autoProfile":  "Alternar perfil automaticamente por app:"
 }

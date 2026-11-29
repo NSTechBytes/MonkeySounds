@@ -94,6 +94,22 @@ void AppSettings::Load() {
         if (j.contains("hkCycleMouseFavorite") && j["hkCycleMouseFavorite"].is_string())
             m_config.hkCycleMouseFavorite = j["hkCycleMouseFavorite"].get<std::string>();
         if (j.contains("muteOnMicActive")) m_config.muteOnMicActive = j["muteOnMicActive"].get<bool>();
+        if (j.contains("autoProfileSwitching")) m_config.autoProfileSwitching = j["autoProfileSwitching"].get<bool>();
+        if (j.contains("appProfileRules") && j["appProfileRules"].is_array()) {
+            m_config.appProfileRules.clear();
+            for (const auto& item : j["appProfileRules"]) {
+                if (!item.is_object()) continue;
+                AppProfileRule rule;
+                if (item.contains("processExe") && item["processExe"].is_string())
+                    rule.processExe = Utils::Utf8ToWide(item["processExe"].get<std::string>());
+                if (item.contains("keyboardProfilePath") && item["keyboardProfilePath"].is_string())
+                    rule.keyboardProfilePath = Utils::Utf8ToWide(item["keyboardProfilePath"].get<std::string>());
+                if (item.contains("mouseProfilePath") && item["mouseProfilePath"].is_string())
+                    rule.mouseProfilePath = Utils::Utf8ToWide(item["mouseProfilePath"].get<std::string>());
+                if (!rule.processExe.empty())
+                    m_config.appProfileRules.push_back(std::move(rule));
+            }
+        }
     } catch (...) {}
 
     m_config.autoStart = IsAutoStartEnabled();
@@ -139,6 +155,16 @@ void AppSettings::Save() {
         j["hkCycleKbFavorite"] = m_config.hkCycleKbFavorite;
         j["hkCycleMouseFavorite"] = m_config.hkCycleMouseFavorite;
         j["muteOnMicActive"] = m_config.muteOnMicActive;
+        j["autoProfileSwitching"] = m_config.autoProfileSwitching;
+        auto rulesArr = nlohmann::json::array();
+        for (const auto& rule : m_config.appProfileRules) {
+            nlohmann::json rj;
+            rj["processExe"]          = Utils::WideToUtf8(rule.processExe);
+            rj["keyboardProfilePath"] = Utils::WideToUtf8(rule.keyboardProfilePath);
+            rj["mouseProfilePath"]    = Utils::WideToUtf8(rule.mouseProfilePath);
+            rulesArr.push_back(std::move(rj));
+        }
+        j["appProfileRules"] = rulesArr;
 
         std::ofstream file(path);
         if (file.is_open()) {

@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "מועדף עכבר הבא:",
     "hotkeys.pressKeys":  "לחץ על מקשים...",
     "hotkeys.none":  "(ללא)",
-    "settings.muteMic":  "השתק אוטומטי כשהמיקרופון בשימוש"
+    "settings.muteMic":  "השתק אוטומטי כשהמיקרופון בשימוש",
+    "appProfile.mouseLbl":  "פרופיל עכבר:",
+    "appProfile.desc":  "החלף פרופילים אוטומטית לפי החלון הפעיל:",
+    "appProfile.addBtn":  "הוסף",
+    "appProfile.colKb":  "פרופיל מקלדת",
+    "appProfile.title":  "כללי פרופיל לאפליקציות",
+    "appProfile.kbLbl":  "פרופיל מקלדת:",
+    "appProfile.colApp":  "אפליקציה",
+    "appProfile.removeBtn":  "הסר",
+    "settings.manageAppProfiles":  "נהל כללים...",
+    "appProfile.colMouse":  "פרופיל עכבר",
+    "appProfile.addLbl":  "שם תהליך (למשל code.exe) או בחר אפליקציה פעילה:",
+    "appProfile.noChange":  "— ללא שינוי —",
+    "appProfile.pickApp":  "— בחר אפליקציה פעילה —",
+    "settings.autoProfile":  "החלף פרופיל אוטומטית לפי אפליקציה:"
 }

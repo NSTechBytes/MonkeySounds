@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Neste musefavoritt:",
     "hotkeys.pressKeys":  "Trykk taster...",
     "hotkeys.none":  "(Ingen)",
-    "settings.muteMic":  "Demp automatisk når mikrofon er i bruk"
+    "settings.muteMic":  "Demp automatisk når mikrofon er i bruk",
+    "appProfile.mouseLbl":  "Museprofil:",
+    "appProfile.desc":  "Bytt profiler automatisk basert på aktivt vindu:",
+    "appProfile.addBtn":  "Legg til",
+    "appProfile.colKb":  "Tastaturprofil",
+    "appProfile.title":  "App-profilregler",
+    "appProfile.kbLbl":  "Tastaturprofil:",
+    "appProfile.colApp":  "Program",
+    "appProfile.removeBtn":  "Fjern",
+    "settings.manageAppProfiles":  "Administrer regler...",
+    "appProfile.colMouse":  "Museprofil",
+    "appProfile.addLbl":  "Prosessnavn (f.eks. code.exe) eller velg en kjørende app:",
+    "appProfile.noChange":  "— Ingen endring —",
+    "appProfile.pickApp":  "— Velg en kjørende app —",
+    "settings.autoProfile":  "Bytt profil automatisk etter app:"
 }

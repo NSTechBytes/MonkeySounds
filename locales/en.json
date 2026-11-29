@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Next Favorite Mouse:",
     "hotkeys.pressKeys":  "Press keys...",
     "hotkeys.none":  "(None)",
-    "settings.muteMic":  "Auto-mute when microphone is in use"
+    "settings.muteMic":  "Auto-mute when microphone is in use",
+    "appProfile.mouseLbl":  "Mouse profile:",
+    "appProfile.desc":  "Switch profiles automatically based on the active window:",
+    "appProfile.addBtn":  "Add",
+    "appProfile.colKb":  "Keyboard Profile",
+    "appProfile.title":  "App Profile Rules",
+    "appProfile.kbLbl":  "Keyboard profile:",
+    "appProfile.colApp":  "Application",
+    "appProfile.removeBtn":  "Remove",
+    "settings.manageAppProfiles":  "Manage Rules...",
+    "appProfile.colMouse":  "Mouse Profile",
+    "appProfile.addLbl":  "Process name (e.g. code.exe) or pick a running app:",
+    "appProfile.noChange":  "— No change —",
+    "appProfile.pickApp":  "— Pick a running app —",
+    "settings.autoProfile":  "Auto-switch profile by app:"
 }

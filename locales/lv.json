@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Nākamais peles izlases:",
     "hotkeys.pressKeys":  "Nospiediet taustiņus...",
     "hotkeys.none":  "(Nav)",
-    "settings.muteMic":  "Automātiski apklusināt, kad mikrofons tiek lietots"
+    "settings.muteMic":  "Automātiski apklusināt, kad mikrofons tiek lietots",
+    "appProfile.mouseLbl":  "Peles profils:",
+    "appProfile.desc":  "Automātiski pārslēgt profilus atkarībā no aktīvā loga:",
+    "appProfile.addBtn":  "Pievienot",
+    "appProfile.colKb":  "Tastatūras profils",
+    "appProfile.title":  "Lietotņu profilu kārtulas",
+    "appProfile.kbLbl":  "Tastatūras profils:",
+    "appProfile.colApp":  "Lietotne",
+    "appProfile.removeBtn":  "Noņemt",
+    "settings.manageAppProfiles":  "Pārvaldīt kārtulas...",
+    "appProfile.colMouse":  "Peles profils",
+    "appProfile.addLbl":  "Procesa nosaukums (piem., code.exe) vai izvēlieties lietotni:",
+    "appProfile.noChange":  "— Nemainīt —",
+    "appProfile.pickApp":  "— Izvēlieties strādājošu lietotni —",
+    "settings.autoProfile":  "Automātiski pārslēgt profilu pēc lietotnes:"
 }

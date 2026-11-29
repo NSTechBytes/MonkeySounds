@@ -71,6 +71,8 @@
 #define IDC_BTN_EXCLUDED_APPS       1329
 #define IDC_BTN_GLOBAL_HOTKEYS      1330
 #define IDC_CHK_MUTE_MIC            1331
+#define IDC_CHK_AUTO_PROFILE        1332
+#define IDC_BTN_APP_PROFILES        1333
 
 // About tab controls
 #define IDC_STATIC_ABOUT_LOGO       1310

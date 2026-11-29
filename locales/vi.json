@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Yêu thích chuột tiếp:",
     "hotkeys.pressKeys":  "Nhấn phím...",
     "hotkeys.none":  "(Không có)",
-    "settings.muteMic":  "Tự động tắt tiếng khi micrô đang hoạt động"
+    "settings.muteMic":  "Tự động tắt tiếng khi micrô đang hoạt động",
+    "appProfile.mouseLbl":  "Hồ sơ chuột:",
+    "appProfile.desc":  "Tự động chuyển hồ sơ dựa trên cửa sổ đang hoạt động:",
+    "appProfile.addBtn":  "Thêm",
+    "appProfile.colKb":  "Hồ sơ bàn phím",
+    "appProfile.title":  "Quy tắc hồ sơ ứng dụng",
+    "appProfile.kbLbl":  "Hồ sơ bàn phím:",
+    "appProfile.colApp":  "Ứng dụng",
+    "appProfile.removeBtn":  "Xóa",
+    "settings.manageAppProfiles":  "Quản lý quy tắc...",
+    "appProfile.colMouse":  "Hồ sơ chuột",
+    "appProfile.addLbl":  "Tên tiến trình (vd: code.exe) hoặc chọn ứng dụng đang chạy:",
+    "appProfile.noChange":  "— Không thay đổi —",
+    "appProfile.pickApp":  "— Chọn ứng dụng đang chạy —",
+    "settings.autoProfile":  "Tự động chuyển hồ sơ theo ứng dụng:"
 }

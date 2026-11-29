@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Næste musefavorit:",
     "hotkeys.pressKeys":  "Tryk på taster...",
     "hotkeys.none":  "(Ingen)",
-    "settings.muteMic":  "Slå lyd fra automatisk, når mikrofon er aktiv"
+    "settings.muteMic":  "Slå lyd fra automatisk, når mikrofon er aktiv",
+    "appProfile.mouseLbl":  "Museprofil:",
+    "appProfile.desc":  "Skift profiler automatisk baseret på det aktive vindue:",
+    "appProfile.addBtn":  "Tilføj",
+    "appProfile.colKb":  "Tastaturprofil",
+    "appProfile.title":  "App-profilregler",
+    "appProfile.kbLbl":  "Tastaturprofil:",
+    "appProfile.colApp":  "Program",
+    "appProfile.removeBtn":  "Fjern",
+    "settings.manageAppProfiles":  "Administrer regler...",
+    "appProfile.colMouse":  "Museprofil",
+    "appProfile.addLbl":  "Procesnavn (f.eks. code.exe) eller vælg en kørende app:",
+    "appProfile.noChange":  "— Ingen ændring —",
+    "appProfile.pickApp":  "— Vælg en kørende app —",
+    "settings.autoProfile":  "Skift profil automatisk efter app:"
 }

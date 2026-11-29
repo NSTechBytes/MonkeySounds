@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Další oblíbená myš:",
     "hotkeys.pressKeys":  "Stiskněte klávesy...",
     "hotkeys.none":  "(Žádná)",
-    "settings.muteMic":  "Automatické ztlumení při aktivním mikrofonu"
+    "settings.muteMic":  "Automatické ztlumení při aktivním mikrofonu",
+    "appProfile.mouseLbl":  "Profil myši:",
+    "appProfile.desc":  "Automaticky přepínat profily podle aktivního okna:",
+    "appProfile.addBtn":  "Přidat",
+    "appProfile.colKb":  "Profil klávesnice",
+    "appProfile.title":  "Pravidla profilů aplikací",
+    "appProfile.kbLbl":  "Profil klávesnice:",
+    "appProfile.colApp":  "Aplikace",
+    "appProfile.removeBtn":  "Odebrat",
+    "settings.manageAppProfiles":  "Spravovat pravidla...",
+    "appProfile.colMouse":  "Profil myši",
+    "appProfile.addLbl":  "Název procesu (např. code.exe) nebo vyberte běžící aplikaci:",
+    "appProfile.noChange":  "— Beze změny —",
+    "appProfile.pickApp":  "— Vyberte běžící aplikaci —",
+    "settings.autoProfile":  "Automaticky přepínat profil podle aplikace:"
 }

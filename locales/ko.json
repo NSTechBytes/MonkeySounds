@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "다음 마우스 즐겨찾기:",
     "hotkeys.pressKeys":  "키를 누르세요...",
     "hotkeys.none":  "(없음)",
-    "settings.muteMic":  "마이크 사용 중 자동 음소거"
+    "settings.muteMic":  "마이크 사용 중 자동 음소거",
+    "appProfile.mouseLbl":  "마우스 프로필:",
+    "appProfile.desc":  "활성 창에 따라 프로필을 자동으로 전환합니다:",
+    "appProfile.addBtn":  "추가",
+    "appProfile.colKb":  "키보드 프로필",
+    "appProfile.title":  "앱 프로필 규칙",
+    "appProfile.kbLbl":  "키보드 프로필:",
+    "appProfile.colApp":  "애플리케이션",
+    "appProfile.removeBtn":  "제거",
+    "settings.manageAppProfiles":  "규칙 관리...",
+    "appProfile.colMouse":  "마우스 프로필",
+    "appProfile.addLbl":  "프로세스 이름(예: code.exe) 또는 실행 중인 앱 선택:",
+    "appProfile.noChange":  "— 변경 안 함 —",
+    "appProfile.pickApp":  "— 실행 중인 앱 선택 —",
+    "settings.autoProfile":  "앱별 프로필 자동 전환:"
 }

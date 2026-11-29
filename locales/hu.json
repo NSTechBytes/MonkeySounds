@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Következő egér kedvenc:",
     "hotkeys.pressKeys":  "Nyomjon billentyűket...",
     "hotkeys.none":  "(Nincs)",
-    "settings.muteMic":  "Automatikus elnémítás, ha a mikrofon aktív"
+    "settings.muteMic":  "Automatikus elnémítás, ha a mikrofon aktív",
+    "appProfile.mouseLbl":  "Egérprofil:",
+    "appProfile.desc":  "Profilok automatikus váltása az aktív ablak alapján:",
+    "appProfile.addBtn":  "Hozzáadás",
+    "appProfile.colKb":  "Billentyűzetprofil",
+    "appProfile.title":  "Alkalmazásprofil-szabályok",
+    "appProfile.kbLbl":  "Billentyűzetprofil:",
+    "appProfile.colApp":  "Alkalmazás",
+    "appProfile.removeBtn":  "Eltávolítás",
+    "settings.manageAppProfiles":  "Szabályok kezelése...",
+    "appProfile.colMouse":  "Egérprofil",
+    "appProfile.addLbl":  "Folyamat neve (pl. code.exe) vagy válasszon futó alkalmazást:",
+    "appProfile.noChange":  "— Nincs változás —",
+    "appProfile.pickApp":  "— Válasszon futó alkalmazást —",
+    "settings.autoProfile":  "Profil automatikus váltása alkalmazásonként:"
 }

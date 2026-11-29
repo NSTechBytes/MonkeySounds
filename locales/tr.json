@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Sonraki Favori Fare:",
     "hotkeys.pressKeys":  "Tuşlara basın...",
     "hotkeys.none":  "(Yok)",
-    "settings.muteMic":  "Mikrofon kullanımdayken otomatik sessize al"
+    "settings.muteMic":  "Mikrofon kullanımdayken otomatik sessize al",
+    "appProfile.mouseLbl":  "Fare profili:",
+    "appProfile.desc":  "Etkin pencereye göre profilleri otomatik değiştir:",
+    "appProfile.addBtn":  "Ekle",
+    "appProfile.colKb":  "Klavye Profili",
+    "appProfile.title":  "Uygulama Profili Kuralları",
+    "appProfile.kbLbl":  "Klavye profili:",
+    "appProfile.colApp":  "Uygulama",
+    "appProfile.removeBtn":  "Kaldır",
+    "settings.manageAppProfiles":  "Kuralları Yönet...",
+    "appProfile.colMouse":  "Fare Profili",
+    "appProfile.addLbl":  "İşlem adı (örn. code.exe) veya çalışan bir uygulama seçin:",
+    "appProfile.noChange":  "— Değişiklik yok —",
+    "appProfile.pickApp":  "— Çalışan uygulama seçin —",
+    "settings.autoProfile":  "Uygulamaya göre profili otomatik değiştir:"
 }

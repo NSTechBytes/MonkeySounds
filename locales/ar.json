@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "المفضلة التالية للفأرة:",
     "hotkeys.pressKeys":  "اضغط المفاتيح...",
     "hotkeys.none":  "(لا شيء)",
-    "settings.muteMic":  "إيقاف الصوت تلقائيًا عند استخدام الميكروفون"
+    "settings.muteMic":  "إيقاف الصوت تلقائيًا عند استخدام الميكروفون",
+    "appProfile.mouseLbl":  "ملف الفأرة:",
+    "appProfile.desc":  "تبديل الملفات تلقائيًا حسب النافذة النشطة:",
+    "appProfile.addBtn":  "إضافة",
+    "appProfile.colKb":  "ملف لوحة المفاتيح",
+    "appProfile.title":  "قواعد ملفات التطبيقات",
+    "appProfile.kbLbl":  "ملف لوحة المفاتيح:",
+    "appProfile.colApp":  "التطبيق",
+    "appProfile.removeBtn":  "إزالة",
+    "settings.manageAppProfiles":  "إدارة القواعد...",
+    "appProfile.colMouse":  "ملف الفأرة",
+    "appProfile.addLbl":  "اسم العملية (مثل code.exe) أو اختر تطبيقًا يعمل:",
+    "appProfile.noChange":  "— بدون تغيير —",
+    "appProfile.pickApp":  "— اختر تطبيقًا يعمل —",
+    "settings.autoProfile":  "تبديل الملف تلقائيًا حسب التطبيق:"
 }

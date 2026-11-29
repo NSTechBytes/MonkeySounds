@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "Nästa musfavorit:",
     "hotkeys.pressKeys":  "Tryck på tangenter...",
     "hotkeys.none":  "(Ingen)",
-    "settings.muteMic":  "Tysta automatiskt när mikrofon används"
+    "settings.muteMic":  "Tysta automatiskt när mikrofon används",
+    "appProfile.mouseLbl":  "Musprofil:",
+    "appProfile.desc":  "Byt profiler automatiskt baserat på aktivt fönster:",
+    "appProfile.addBtn":  "Lägg till",
+    "appProfile.colKb":  "Tangentbordsprofil",
+    "appProfile.title":  "App-profilregler",
+    "appProfile.kbLbl":  "Tangentbordsprofil:",
+    "appProfile.colApp":  "Program",
+    "appProfile.removeBtn":  "Ta bort",
+    "settings.manageAppProfiles":  "Hantera regler...",
+    "appProfile.colMouse":  "Musprofil",
+    "appProfile.addLbl":  "Processnamn (t.ex. code.exe) eller välj en app som körs:",
+    "appProfile.noChange":  "— Ingen ändring —",
+    "appProfile.pickApp":  "— Välj en app som körs —",
+    "settings.autoProfile":  "Byt profil automatiskt efter app:"
 }

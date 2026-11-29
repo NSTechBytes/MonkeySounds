@@ -2,6 +2,13 @@
 #include <string>
 #include <vector>
 
+/// One entry in the per-app auto-profile switching table.
+struct AppProfileRule {
+    std::wstring processExe;          ///< e.g. L"code.exe"
+    std::wstring keyboardProfilePath; ///< full path to profile JSON, or empty = no change
+    std::wstring mouseProfilePath;    ///< full path to profile JSON, or empty = no change
+};
+
 struct AppConfig {
     bool keyboardEnabled = true;
     bool mouseEnabled = true;
@@ -28,6 +35,8 @@ struct AppConfig {
     std::string hkCycleKbFavorite;
     std::string hkCycleMouseFavorite;
     bool muteOnMicActive = false; ///< Auto-mute both sounds while any app is using the microphone
+    bool autoProfileSwitching = false; ///< Enable per-app automatic profile switching
+    std::vector<AppProfileRule> appProfileRules; ///< Ordered list of per-app profile rules
 };
 
 class AppSettings {

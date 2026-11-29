@@ -194,5 +194,19 @@
     "hotkeys.cycleMouseFav":  "下一个收藏鼠标:",
     "hotkeys.pressKeys":  "请按键...",
     "hotkeys.none":  "(无)",
-    "settings.muteMic":  "使用麦克风时自动静音"
+    "settings.muteMic":  "使用麦克风时自动静音",
+    "appProfile.mouseLbl":  "鼠标配置文件:",
+    "appProfile.desc":  "根据活动窗口自动切换配置文件:",
+    "appProfile.addBtn":  "添加",
+    "appProfile.colKb":  "键盘配置文件",
+    "appProfile.title":  "应用配置文件规则",
+    "appProfile.kbLbl":  "键盘配置文件:",
+    "appProfile.colApp":  "应用程序",
+    "appProfile.removeBtn":  "移除",
+    "settings.manageAppProfiles":  "管理规则...",
+    "appProfile.colMouse":  "鼠标配置文件",
+    "appProfile.addLbl":  "进程名称（如 code.exe）或选择正在运行的应用:",
+    "appProfile.noChange":  "— 不更改 —",
+    "appProfile.pickApp":  "— 选择正在运行的应用 —",
+    "settings.autoProfile":  "按应用自动切换配置文件:"
 }
