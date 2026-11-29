@@ -201,40 +201,40 @@ static LRESULT CALLBACK ApdWndProc(HWND hWnd, UINT msg, WPARAM wParam, LPARAM lP
 
         state->hDesc = CreateWindowExW(0, L"STATIC", TR("appProfile.desc"),
             WS_CHILD | WS_VISIBLE | SS_LEFT | SS_NOPREFIX,
-            S(10), S(py), S(460), S(32), hWnd, (HMENU)IDC_APD_DESC, hI, NULL);
+            S(10), S(py), S(460), S(32), hWnd, (HMENU)(INT_PTR)IDC_APD_DESC, hI, NULL);
         sf(state->hDesc); py += 36;
 
         // List box
         state->hList = CreateWindowExW(WS_EX_CLIENTEDGE, L"LISTBOX", NULL,
             WS_CHILD | WS_VISIBLE | WS_VSCROLL | LBS_NOTIFY | LBS_NOINTEGRALHEIGHT,
-            S(10), S(py), S(W - 115), S(130), hWnd, (HMENU)IDC_APD_LIST, hI, NULL);
+            S(10), S(py), S(W - 115), S(130), hWnd, (HMENU)(INT_PTR)IDC_APD_LIST, hI, NULL);
         sf(state->hList);
 
         state->hBtnRemove = CreateWindowExW(0, L"BUTTON", TR("appProfile.removeBtn"),
             WS_CHILD | WS_VISIBLE | BS_PUSHBUTTON,
-            S(W - 100), S(py), S(90), S(pH), hWnd, (HMENU)IDC_APD_BTN_REMOVE, hI, NULL);
+            S(W - 100), S(py), S(90), S(pH), hWnd, (HMENU)(INT_PTR)IDC_APD_BTN_REMOVE, hI, NULL);
         sf(state->hBtnRemove); py += 134;
 
         // Separator label: pick app
         state->hLblApp = CreateWindowExW(0, L"STATIC", TR("appProfile.addLbl"),
             WS_CHILD | WS_VISIBLE | SS_LEFT | SS_NOPREFIX,
-            S(10), S(py), S(460), S(18), hWnd, (HMENU)IDC_APD_LBL_APP, hI, NULL);
+            S(10), S(py), S(460), S(18), hWnd, (HMENU)(INT_PTR)IDC_APD_LBL_APP, hI, NULL);
         sf(state->hLblApp); py += 20;
 
         state->hEditApp = CreateWindowExW(WS_EX_CLIENTEDGE, L"EDIT", NULL,
             WS_CHILD | WS_VISIBLE | ES_AUTOHSCROLL,
-            S(10), S(py), S(W - 115), S(pH), hWnd, (HMENU)IDC_APD_EDIT_APP, hI, NULL);
+            S(10), S(py), S(W - 115), S(pH), hWnd, (HMENU)(INT_PTR)IDC_APD_EDIT_APP, hI, NULL);
         sf(state->hEditApp);
 
         state->hBtnAdd = CreateWindowExW(0, L"BUTTON", TR("appProfile.addBtn"),
             WS_CHILD | WS_VISIBLE | BS_PUSHBUTTON,
-            S(W - 100), S(py), S(90), S(pH), hWnd, (HMENU)IDC_APD_BTN_ADD, hI, NULL);
+            S(W - 100), S(py), S(90), S(pH), hWnd, (HMENU)(INT_PTR)IDC_APD_BTN_ADD, hI, NULL);
         sf(state->hBtnAdd); py += 28;
 
         // Running apps combo
         state->hComboRun = CreateWindowExW(0, L"COMBOBOX", NULL,
             WS_CHILD | WS_VISIBLE | CBS_DROPDOWNLIST | CBS_HASSTRINGS | WS_VSCROLL,
-            S(10), S(py), S(W - 115), S(200), hWnd, (HMENU)IDC_APD_COMBO_RUN, hI, NULL);
+            S(10), S(py), S(W - 115), S(200), hWnd, (HMENU)(INT_PTR)IDC_APD_COMBO_RUN, hI, NULL);
         sf(state->hComboRun);
         PopulateRunningApps(state->hComboRun); py += 30;
 
@@ -403,8 +403,8 @@ bool ShowAppProfileDialog(HWND hParent,
     UINT dpi  = DpiUtil::GetWindowDpi(hParent);
     DWORD style   = WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_VISIBLE;
     DWORD exStyle = WS_EX_DLGMODALFRAME;
-    // Client area: 490 x 400 logical pixels
-    RECT rc{ 0, 0, DpiUtil::Scale(490, dpi), DpiUtil::Scale(400, dpi) };
+    // Client area: 490 x 350 logical pixels
+    RECT rc{ 0, 0, DpiUtil::Scale(490, dpi), DpiUtil::Scale(350, dpi) };
     AdjustWindowRectEx(&rc, style, FALSE, exStyle);
     int w = rc.right - rc.left, h = rc.bottom - rc.top;
 

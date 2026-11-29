@@ -1652,6 +1652,22 @@ void ExportCurrentProfile(bool isKeyboard) {
     }
 }
 
+static void SetButtonTextSafe(HWND hBtn, const wchar_t* text) {
+    if (!hBtn) return;
+    bool visible = ((GetWindowLongPtrW(hBtn, GWL_STYLE) & WS_VISIBLE) != 0) && IsWindowVisible(hBtn);
+    if (!visible) SendMessageW(hBtn, WM_SETREDRAW, FALSE, 0);
+    SetWindowTextW(hBtn, text);
+    if (!visible) SendMessageW(hBtn, WM_SETREDRAW, TRUE, 0);
+}
+
+static void EnableControlSafe(HWND hCtrl, BOOL enable) {
+    if (!hCtrl) return;
+    bool visible = ((GetWindowLongPtrW(hCtrl, GWL_STYLE) & WS_VISIBLE) != 0) && IsWindowVisible(hCtrl);
+    if (!visible) SendMessageW(hCtrl, WM_SETREDRAW, FALSE, 0);
+    EnableWindow(hCtrl, enable);
+    if (!visible) SendMessageW(hCtrl, WM_SETREDRAW, TRUE, 0);
+}
+
 void UpdateFavoriteButton(bool isKeyboard) {
     const auto& cfg = AppSettings::GetInstance().GetConfig();
     const auto& favList = isKeyboard ? cfg.kbFavorites : cfg.mouseFavorites;
@@ -1667,7 +1683,7 @@ void UpdateFavoriteButton(bool isKeyboard) {
         if (_wcsicmp(f.c_str(), currentPath.c_str()) == 0) { isFav = true; break; }
 
     // ★ filled = favorited, ☆ hollow = not favorited
-    SetWindowTextW(hBtn, isFav ? L"\u2605" : L"\u2606");
+    SetButtonTextSafe(hBtn, isFav ? L"\u2605" : L"\u2606");
 }
 
 void ToggleFavorite(bool isKeyboard) {
@@ -2178,8 +2194,8 @@ static void StartAsyncUpdateCheck(HWND hWnd, bool silent) {
     if (g_isCheckingForUpdates.exchange(true)) return;
 
     if (!silent && g_hCheckUpdatesBtn) {
-        SetWindowTextW(g_hCheckUpdatesBtn, TR("update.checking"));
-        EnableWindow(g_hCheckUpdatesBtn, FALSE);
+        SetButtonTextSafe(g_hCheckUpdatesBtn, TR("update.checking"));
+        EnableControlSafe(g_hCheckUpdatesBtn, FALSE);
     }
 
     UpdateCheckResult* params = new UpdateCheckResult();
@@ -2193,8 +2209,8 @@ static void StartAsyncUpdateCheck(HWND hWnd, bool silent) {
         delete params;
         g_isCheckingForUpdates = false;
         if (!silent && g_hCheckUpdatesBtn) {
-            SetWindowTextW(g_hCheckUpdatesBtn, TR("update.checkUpdates"));
-            EnableWindow(g_hCheckUpdatesBtn, TRUE);
+            SetButtonTextSafe(g_hCheckUpdatesBtn, TR("update.checkUpdates"));
+            EnableControlSafe(g_hCheckUpdatesBtn, TRUE);
         }
     }
 }
@@ -2214,11 +2230,13 @@ static void ShowMainWindow(HWND hWnd) {
         BOOL cloak = TRUE;
         DwmSetWindowAttribute(hWnd, DWMWA_CLOAK, &cloak, sizeof(cloak));
         ShowWindow(hWnd, SW_SHOW);
+        UpdateTabVisibility(g_activeTab);
         RedrawWindow(hWnd, nullptr, nullptr, RDW_INVALIDATE | RDW_UPDATENOW | RDW_ALLCHILDREN);
         cloak = FALSE;
         DwmSetWindowAttribute(hWnd, DWMWA_CLOAK, &cloak, sizeof(cloak));
     } else if (IsIconic(hWnd)) {
         ShowWindow(hWnd, SW_RESTORE);
+        UpdateTabVisibility(g_activeTab);
     }
     SetForegroundWindow(hWnd);
 }
@@ -2313,7 +2331,7 @@ void ApplyLanguageToMainWindow(HWND hWnd) {
     PopulateAudioDevices();
     SetWindowTextW(g_hGroupUpdates,        TR("settings.group.updates"));
     SetWindowTextW(g_hVersionLbl,          (TRS("settings.version") + Utils::GetAppVersion()).c_str());
-    SetWindowTextW(g_hCheckUpdatesBtn,     g_isCheckingForUpdates.load() ? TR("update.checking") : TR("settings.checkUpdates"));
+    SetButtonTextSafe(g_hCheckUpdatesBtn,  g_isCheckingForUpdates.load() ? TR("update.checking") : TR("settings.checkUpdates"));
     SetWindowTextW(g_hUpdateStartupChk,    TR("settings.updateOnStartup"));
     SetWindowTextW(g_hUpdateBgChk,         TR("settings.updateInBackground"));
 
@@ -2458,8 +2476,8 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
         if (!res) break;
 
         if (g_hCheckUpdatesBtn) {
-            SetWindowTextW(g_hCheckUpdatesBtn, TR("update.checkUpdates"));
-            EnableWindow(g_hCheckUpdatesBtn, TRUE);
+            SetButtonTextSafe(g_hCheckUpdatesBtn, TR("update.checkUpdates"));
+            EnableControlSafe(g_hCheckUpdatesBtn, TRUE);
         }
 
         auto replaceToken = [](std::wstring str, const wchar_t* tok, const std::wstring& val) {
