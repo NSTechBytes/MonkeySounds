@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "פרופילי מקלדת",
     "tray.mouseProfiles":  "פרופילי עכבר",
     "tray.noFavorites":  "(אין מועדפים)",
-    "tray.noProfiles":  "(אין פרופילים)"
+    "tray.noProfiles":  "(אין פרופילים)",
+    "settings.group.audio":  "פלט שמע",
+    "settings.audioDevice":  "התקן פלט:",
+    "settings.audioDevice.default":  "ברירת מחדל של המערכת"
 }

@@ -44,7 +44,7 @@ static std::wstring Utf8ToWide(const std::string& str) {
 }
 
 #define WINDOW_WIDTH  510
-#define WINDOW_HEIGHT 430
+#define WINDOW_HEIGHT 494
 #define TIMER_CPU_ID    1001
 #define TIMER_VU_ID     1002
 #define TIMER_UPDATE_ID 1003
@@ -108,6 +108,9 @@ HWND g_hMouseVolSlider = NULL;
 // Control HWNDs - Settings Tab
 HWND g_hGroupBehavior = NULL;
 HWND g_hGroupAppearance = NULL;
+HWND g_hGroupAudio = NULL;
+HWND g_hAudioDeviceLbl = NULL;
+HWND g_hAudioDeviceCombo = NULL;
 HWND g_hGroupUpdates = NULL;
 HWND g_hVersionLbl = NULL;
 HWND g_hCheckUpdatesBtn = NULL;
@@ -139,6 +142,7 @@ HWND g_hAboutPatreonBtn = NULL;
 // Profiles lists
 std::vector<SoundProfileInfo> g_kbProfiles;
 std::vector<SoundProfileInfo> g_mouseProfiles;
+std::vector<AudioDeviceInfo> g_audioDevices;
 
 // GDI+ Image for About page
 Gdiplus::Image* g_pMonkeySoundsImage = NULL;
@@ -221,6 +225,9 @@ static void ApplyFontsToControls() {
     sf(g_hMouseVolLbl,          g_hFontNormal);
     sf(g_hGroupBehavior,        g_hFontBold);
     sf(g_hGroupAppearance,      g_hFontBold);
+    sf(g_hGroupAudio,           g_hFontBold);
+    sf(g_hAudioDeviceLbl,       g_hFontNormal);
+    sf(g_hAudioDeviceCombo,     g_hFontNormal);
     sf(g_hGroupUpdates,         g_hFontBold);
     sf(g_hVersionLbl,           g_hFontNormal);
     sf(g_hCheckUpdatesBtn,      g_hFontNormal);
@@ -248,7 +255,7 @@ static void FixControlZOrder() {
         // Dark mode: keep background containers at the bottom of the child Z-order:
         //   top -> interactive/label controls -> groupboxes -> tab control (bottom)
         // Also keep WS_CLIPSIBLINGS off g_hTabCtrl so it paints the page background under groupboxes.
-        HWND groups[] = { g_hKbGroup, g_hMouseGroup, g_hGroupBehavior, g_hGroupAppearance, g_hGroupUpdates };
+        HWND groups[] = { g_hKbGroup, g_hMouseGroup, g_hGroupBehavior, g_hGroupAppearance, g_hGroupAudio, g_hGroupUpdates };
         for (HWND grp : groups) {
             if (grp) {
                 SetWindowPos(grp, HWND_BOTTOM, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE);
@@ -323,7 +330,7 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
     SendMessageW(g_hStatusBar, WM_SIZE, 0, 0);
 
     // Tab Control (must stay at HWND_BOTTOM so child-area controls above it are not clipped out)
-    SetWindowPos(g_hTabCtrl, HWND_BOTTOM, S(8), S(6), W - S(30), S(330), SWP_NOACTIVATE);
+    SetWindowPos(g_hTabCtrl, HWND_BOTTOM, S(8), S(6), W - S(30), S(394), SWP_NOACTIVATE);
 
     // --- Sounds Tab: Keyboard Group ---
     SetWindowPos(g_hKbGroup,       NULL, S(16), S(36), W-S(50),   S(130), SWP_NOZORDER | SWP_NOACTIVATE);
@@ -360,16 +367,20 @@ static void LayoutControls(HWND hWnd, UINT dpi) {
     SetWindowPos(g_hLangLbl,             NULL, S(28), S(88),  S(60),    S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
     SetWindowPos(g_hLangCombo,           NULL, S(94), S(85),  S(240),   S(200), SWP_NOZORDER | SWP_NOACTIVATE);
 
-    SetWindowPos(g_hGroupBehavior,       NULL, S(16), S(126), W-S(50),  S(92),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hAutoStartChk,        NULL, S(28), S(146), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hStartupNotifChk,     NULL, S(28), S(168), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hIgnoreAutorepeatChk, NULL, S(28), S(190), S(320),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hGroupAudio,          NULL, S(16), S(126), W-S(50),  S(56),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hAudioDeviceLbl,      NULL, S(28), S(148), S(96),    S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hAudioDeviceCombo,    NULL, S(128), S(145), W-S(178), S(200), SWP_NOZORDER | SWP_NOACTIVATE);
 
-    SetWindowPos(g_hGroupUpdates,        NULL, S(16), S(226), W-S(50),  S(98),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hVersionLbl,          NULL, S(28), S(248), S(200),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hCheckUpdatesBtn,     NULL, W-S(190), S(244), S(142), S(25), SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hUpdateStartupChk,    NULL, S(28), S(274), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
-    SetWindowPos(g_hUpdateBgChk,         NULL, S(28), S(296), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hGroupBehavior,       NULL, S(16), S(190), W-S(50),  S(92),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hAutoStartChk,        NULL, S(28), S(210), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hStartupNotifChk,     NULL, S(28), S(232), S(280),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hIgnoreAutorepeatChk, NULL, S(28), S(254), S(320),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+
+    SetWindowPos(g_hGroupUpdates,        NULL, S(16), S(290), W-S(50),  S(98),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hVersionLbl,          NULL, S(28), S(312), S(200),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hCheckUpdatesBtn,     NULL, W-S(190), S(308), S(142), S(25), SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hUpdateStartupChk,    NULL, S(28), S(338), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
+    SetWindowPos(g_hUpdateBgChk,         NULL, S(28), S(360), S(300),   S(20),  SWP_NOZORDER | SWP_NOACTIVATE);
 
     // --- About Tab ---
     SetWindowPos(g_hAboutLogo,  NULL, (W-S(88))/2, S(45),  S(88), S(88), SWP_NOZORDER | SWP_NOACTIVATE);
@@ -472,6 +483,9 @@ int APIENTRY wWinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE, _In_ LPWSTR,
     AudioEngine::GetInstance().SetMouseEnabled(config.mouseEnabled);
     AudioEngine::GetInstance().SetKeyboardVolume(config.keyboardVolume);
     AudioEngine::GetInstance().SetMouseVolume(config.mouseVolume);
+    if (!config.audioDeviceId.empty()) {
+        AudioEngine::GetInstance().SetOutputDevice(config.audioDeviceId);
+    }
     InputHook::GetInstance().SetIgnoreAutorepeat(config.ignoreKeyAutorepeat);
 
     // Scan profiles
@@ -880,6 +894,30 @@ void CreateControls(HWND hWnd) {
         SendMessageW(g_hLangCombo, CB_ADDSTRING, 0, (LPARAM)Lang::kSupportedLocaleNames[i]);
     }
 
+    g_hGroupAudio = CreateWindowExW(
+        WS_EX_TRANSPARENT, L"BUTTON", TR("settings.group.audio"),
+        WS_CHILD | BS_GROUPBOX,
+        16, 126, WINDOW_WIDTH - 50, 56,
+        hWnd, (HMENU)IDC_GB_AUDIO, g_hInstance, NULL
+    );
+    SetControlFont(g_hGroupAudio, g_hFontBold);
+
+    g_hAudioDeviceLbl = CreateWindowExW(
+        0, L"STATIC", TR("settings.audioDevice"),
+        WS_CHILD | SS_LEFT,
+        28, 148, 96, 20,
+        hWnd, (HMENU)IDC_LBL_AUDIO_DEVICE, g_hInstance, NULL
+    );
+    SetControlFont(g_hAudioDeviceLbl, g_hFontNormal);
+
+    g_hAudioDeviceCombo = CreateWindowExW(
+        0, L"COMBOBOX", L"",
+        WS_CHILD | CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP,
+        128, 145, WINDOW_WIDTH - 178, 200,
+        hWnd, (HMENU)IDC_COMBO_AUDIO_DEVICE, g_hInstance, NULL
+    );
+    SetControlFont(g_hAudioDeviceCombo, g_hFontNormal);
+
     g_hGroupBehavior = CreateWindowExW(
         WS_EX_TRANSPARENT, L"BUTTON", TR("settings.group.behavior"),
         WS_CHILD | BS_GROUPBOX,
@@ -1098,6 +1136,9 @@ void UpdateTabVisibility(int tabIndex) {
     ShowWindow(g_hThemeCombo, showSettings);
     ShowWindow(g_hLangLbl, showSettings);
     ShowWindow(g_hLangCombo, showSettings);
+    ShowWindow(g_hGroupAudio, showSettings);
+    ShowWindow(g_hAudioDeviceLbl, showSettings);
+    ShowWindow(g_hAudioDeviceCombo, showSettings);
     ShowWindow(g_hGroupUpdates, showSettings);
     ShowWindow(g_hVersionLbl, showSettings);
     ShowWindow(g_hCheckUpdatesBtn, showSettings);
@@ -1212,6 +1253,25 @@ void PopulatePresets() {
     UpdateFavoriteButton(false);
 }
 
+void PopulateAudioDevices() {
+    if (!g_hAudioDeviceCombo) return;
+    SendMessageW(g_hAudioDeviceCombo, CB_RESETCONTENT, 0, 0);
+    SendMessageW(g_hAudioDeviceCombo, CB_ADDSTRING, 0, (LPARAM)TR("settings.audioDevice.default"));
+
+    g_audioDevices = AudioEngine::GetInstance().EnumerateOutputDevices();
+    const std::wstring& selectedId = AppSettings::GetInstance().GetConfig().audioDeviceId;
+    int selIdx = 0;
+
+    for (size_t i = 0; i < g_audioDevices.size(); ++i) {
+        std::wstring wName = Utils::Utf8ToWide(g_audioDevices[i].name);
+        SendMessageW(g_hAudioDeviceCombo, CB_ADDSTRING, 0, (LPARAM)wName.c_str());
+        if (!selectedId.empty() && _wcsicmp(selectedId.c_str(), g_audioDevices[i].id.c_str()) == 0) {
+            selIdx = static_cast<int>(i) + 1;
+        }
+    }
+    SendMessageW(g_hAudioDeviceCombo, CB_SETCURSEL, selIdx, 0);
+}
+
 void LoadSettingsToUI() {
     const auto& config = AppSettings::GetInstance().GetConfig();
 
@@ -1243,6 +1303,7 @@ void LoadSettingsToUI() {
     }
     SendMessageW(g_hLangCombo, CB_SETCURSEL, langIdx, 0);
 
+    PopulateAudioDevices();
     PopulatePresets(); // also calls UpdateFavoriteButton for both
 }
 
@@ -1268,6 +1329,13 @@ void SaveCurrentSettings() {
     int langIdx = (int)SendMessageW(g_hLangCombo, CB_GETCURSEL, 0, 0);
     if (langIdx < 0 || langIdx >= Lang::kLocaleCount) cfg.language = "en";
     else cfg.language = Lang::kSupportedLocales[langIdx];
+
+    int devIdx = (int)SendMessageW(g_hAudioDeviceCombo, CB_GETCURSEL, 0, 0);
+    if (devIdx > 0 && static_cast<size_t>(devIdx - 1) < g_audioDevices.size()) {
+        cfg.audioDeviceId = g_audioDevices[devIdx - 1].id;
+    } else {
+        cfg.audioDeviceId.clear();
+    }
 
     InputHook::GetInstance().SetIgnoreAutorepeat(cfg.ignoreKeyAutorepeat);
     AppSettings::GetInstance().Save();
@@ -2049,6 +2117,9 @@ void ApplyLanguageToMainWindow(HWND hWnd) {
     SetWindowTextW(g_hGroupAppearance,     TR("settings.group.appearance"));
     SetWindowTextW(g_hThemeLbl,            TR("settings.theme"));
     SetWindowTextW(g_hLangLbl,             TR("settings.language"));
+    SetWindowTextW(g_hGroupAudio,          TR("settings.group.audio"));
+    SetWindowTextW(g_hAudioDeviceLbl,      TR("settings.audioDevice"));
+    PopulateAudioDevices();
     SetWindowTextW(g_hGroupUpdates,        TR("settings.group.updates"));
     SetWindowTextW(g_hVersionLbl,          (TRS("settings.version") + Utils::GetAppVersion()).c_str());
     SetWindowTextW(g_hCheckUpdatesBtn,     g_isCheckingForUpdates.load() ? TR("update.checking") : TR("settings.checkUpdates"));
@@ -2448,6 +2519,13 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
                 SaveCurrentSettings();
                 Lang::Load(AppSettings::GetInstance().GetConfig().language);
                 ApplyLanguageToMainWindow(hWnd);
+            }
+            break;
+
+        case IDC_COMBO_AUDIO_DEVICE:
+            if (wmEvent == CBN_SELCHANGE) {
+                SaveCurrentSettings();
+                AudioEngine::GetInstance().SetOutputDevice(AppSettings::GetInstance().GetConfig().audioDeviceId);
             }
             break;
 

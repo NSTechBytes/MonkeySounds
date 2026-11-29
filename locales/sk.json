@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Profily klávesnice",
     "tray.mouseProfiles":  "Profily myši",
     "tray.noFavorites":  "(Žiadne obľúbené)",
-    "tray.noProfiles":  "(Žiadne profily)"
+    "tray.noProfiles":  "(Žiadne profily)",
+    "settings.group.audio":  "Zvukový výstup",
+    "settings.audioDevice":  "Výstupné zariadenie:",
+    "settings.audioDevice.default":  "Predvolené systémom"
 }

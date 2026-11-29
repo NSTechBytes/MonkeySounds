@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Профили за клавиатура",
     "tray.mouseProfiles":  "Профили за мишка",
     "tray.noFavorites":  "(Няма любими)",
-    "tray.noProfiles":  "(Няма профили)"
+    "tray.noProfiles":  "(Няма профили)",
+    "settings.group.audio":  "Аудио изход",
+    "settings.audioDevice":  "Изходно устройство:",
+    "settings.audioDevice.default":  "По подразбиране на системата"
 }

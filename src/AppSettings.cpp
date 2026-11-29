@@ -57,6 +57,9 @@ void AppSettings::Load() {
             if (!lang.empty() && lang != "system")
                 m_config.language = lang;
         }
+        if (j.contains("audioDeviceId") && j["audioDeviceId"].is_string()) {
+            m_config.audioDeviceId = Utils::Utf8ToWide(j["audioDeviceId"].get<std::string>());
+        }
 
         // Load favorites lists
         if (j.contains("kbFavorites") && j["kbFavorites"].is_array()) {
@@ -90,6 +93,7 @@ void AppSettings::Save() {
         j["checkUpdatesInBackground"] = m_config.checkUpdatesInBackground;
         j["theme"] = m_config.theme;
         j["language"] = m_config.language;
+        j["audioDeviceId"] = Utils::WideToUtf8(m_config.audioDeviceId);
 
         // Save favorites lists
         auto kbFavArr = nlohmann::json::array();

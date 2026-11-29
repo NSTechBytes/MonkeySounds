@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Perfis de teclado",
     "tray.mouseProfiles":  "Perfis de rato",
     "tray.noFavorites":  "(Sem favoritos)",
-    "tray.noProfiles":  "(Sem perfis)"
+    "tray.noProfiles":  "(Sem perfis)",
+    "settings.group.audio":  "Saída de áudio",
+    "settings.audioDevice":  "Dispositivo de saída:",
+    "settings.audioDevice.default":  "Predefinição do sistema"
 }

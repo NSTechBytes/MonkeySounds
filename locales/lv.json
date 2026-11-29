@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Tastatūras profili",
     "tray.mouseProfiles":  "Peles profili",
     "tray.noFavorites":  "(Nav izlases)",
-    "tray.noProfiles":  "(Nav profilu)"
+    "tray.noProfiles":  "(Nav profilu)",
+    "settings.group.audio":  "Audio izvade",
+    "settings.audioDevice":  "Izvades ierīce:",
+    "settings.audioDevice.default":  "Sistēmas noklusējums"
 }

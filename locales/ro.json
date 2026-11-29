@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Profiluri tastatură",
     "tray.mouseProfiles":  "Profiluri mouse",
     "tray.noFavorites":  "(Fără favorite)",
-    "tray.noProfiles":  "(Fără profiluri)"
+    "tray.noProfiles":  "(Fără profiluri)",
+    "settings.group.audio":  "Ieșire audio",
+    "settings.audioDevice":  "Dispozitiv de ieșire:",
+    "settings.audioDevice.default":  "Implicit de sistem"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Profili tastature",
     "tray.mouseProfiles":  "Profili miša",
     "tray.noFavorites":  "(Nema omiljenih)",
-    "tray.noProfiles":  "(Nema profila)"
+    "tray.noProfiles":  "(Nema profila)",
+    "settings.group.audio":  "Audio izlaz",
+    "settings.audioDevice":  "Izlazni uređaj:",
+    "settings.audioDevice.default":  "Sistemski podrazumevano"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Profil Papan Kekunci",
     "tray.mouseProfiles":  "Profil Tetikus",
     "tray.noFavorites":  "(Tiada kegemaran)",
-    "tray.noProfiles":  "(Tiada profil)"
+    "tray.noProfiles":  "(Tiada profil)",
+    "settings.group.audio":  "Output Audio",
+    "settings.audioDevice":  "Peranti Output:",
+    "settings.audioDevice.default":  "Lalai Sistem"
 }

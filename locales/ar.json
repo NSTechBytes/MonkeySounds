@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "ملفات تعريف لوحة المفاتيح",
     "tray.mouseProfiles":  "ملفات تعريف الفأرة",
     "tray.noFavorites":  "(لا توجد مفضلات)",
-    "tray.noProfiles":  "(لا توجد ملفات تعريف)"
+    "tray.noProfiles":  "(لا توجد ملفات تعريف)",
+    "settings.group.audio":  "إخراج الصوت",
+    "settings.audioDevice":  "جهاز الإخراج:",
+    "settings.audioDevice.default":  "افتراضي النظام"
 }

@@ -112,6 +112,9 @@ static const std::unordered_map<std::string, std::wstring> kFallback = {
     {"settings.language",           L"Language:"},
     {"settings.language.system",    L"System (Auto)"},
     {"settings.languageRestart",    L"Language changes take effect after restarting MonkeySounds."},
+    {"settings.group.audio",        L"Audio Output"},
+    {"settings.audioDevice",        L"Output Device:"},
+    {"settings.audioDevice.default",L"System Default"},
     // About tab
     {"about.title",    L"MonkeySounds"},
     {"about.desc1",    L"Professional system sound"},

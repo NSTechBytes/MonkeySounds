@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "키보드 프로필",
     "tray.mouseProfiles":  "마우스 프로필",
     "tray.noFavorites":  "(즐겨찾기 없음)",
-    "tray.noProfiles":  "(프로필 없음)"
+    "tray.noProfiles":  "(프로필 없음)",
+    "settings.group.audio":  "오디오 출력",
+    "settings.audioDevice":  "출력 장치:",
+    "settings.audioDevice.default":  "시스템 기본값"
 }

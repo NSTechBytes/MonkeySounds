@@ -42,12 +42,22 @@ struct MouseProfile {
     std::unordered_map<std::string, SoundSource> sources;                        // normalized soundId -> SoundSource
 };
 
+struct AudioDeviceInfo {
+    std::wstring id;
+    std::string name;
+    bool isDefault = false;
+};
+
 class AudioEngine {
 public:
     static AudioEngine& GetInstance();
 
     bool Initialize();
     void Shutdown();
+
+    std::vector<AudioDeviceInfo> EnumerateOutputDevices() const;
+    void SetOutputDevice(const std::wstring& deviceId);
+    const std::wstring& GetOutputDeviceId() const { return m_outputDeviceId; }
 
     // Profile scanning & loading
     std::vector<SoundProfileInfo> ScanKeyboardProfiles();
@@ -83,6 +93,8 @@ private:
     ~AudioEngine();
 
     void PlaySoundInternal(const std::wstring& filePath, bool isKeyboard);
+    bool InitializeLocked();
+    void ShutdownLocked();
     std::string MapVkCodeToKeyName(int vkCode);
     void ScanProfilesInDirectory(const std::wstring& dir, const std::string& expectedDevice, std::vector<SoundProfileInfo>& outList);
 
@@ -91,6 +103,7 @@ private:
     bool m_mouseEnabled = true;
     float m_keyboardVolume = 0.8f;
     float m_mouseVolume = 0.8f;
+    std::wstring m_outputDeviceId;
 
     std::wstring m_currentKbPath;
     std::wstring m_currentMousePath;

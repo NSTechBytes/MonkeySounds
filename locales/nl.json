@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Toetsenbordprofielen",
     "tray.mouseProfiles":  "Muisprofielen",
     "tray.noFavorites":  "(Geen favorieten)",
-    "tray.noProfiles":  "(Geen profielen)"
+    "tray.noProfiles":  "(Geen profielen)",
+    "settings.group.audio":  "Audio-uitvoer",
+    "settings.audioDevice":  "Uitvoerapparaat:",
+    "settings.audioDevice.default":  "Systeemstandaard"
 }

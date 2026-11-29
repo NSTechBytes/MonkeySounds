@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Näppäimistöprofiilit",
     "tray.mouseProfiles":  "Hiiriprofiilit",
     "tray.noFavorites":  "(Ei suosikkeja)",
-    "tray.noProfiles":  "(Ei profiileja)"
+    "tray.noProfiles":  "(Ei profiileja)",
+    "settings.group.audio":  "Äänilähtö",
+    "settings.audioDevice":  "Lähtölaite:",
+    "settings.audioDevice.default":  "Järjestelmän oletus"
 }

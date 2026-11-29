@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Tastaturprofiler",
     "tray.mouseProfiles":  "Museprofiler",
     "tray.noFavorites":  "(Ingen favoritter)",
-    "tray.noProfiles":  "(Ingen profiler)"
+    "tray.noProfiles":  "(Ingen profiler)",
+    "settings.group.audio":  "Lydutgang",
+    "settings.audioDevice":  "Utgangsenhet:",
+    "settings.audioDevice.default":  "Systemstandard"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Klaviatuuriprofiilid",
     "tray.mouseProfiles":  "Hiireprofiilid",
     "tray.noFavorites":  "(Lemmikuid pole)",
-    "tray.noProfiles":  "(Profiile pole)"
+    "tray.noProfiles":  "(Profiile pole)",
+    "settings.group.audio":  "Heliväljund",
+    "settings.audioDevice":  "Väljundseade:",
+    "settings.audioDevice.default":  "Süsteemi vaikeväärtus"
 }

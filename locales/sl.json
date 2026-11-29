@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Profili tipkovnice",
     "tray.mouseProfiles":  "Profili miške",
     "tray.noFavorites":  "(Ni priljubljenih)",
-    "tray.noProfiles":  "(Ni profilov)"
+    "tray.noProfiles":  "(Ni profilov)",
+    "settings.group.audio":  "Zvočni izhod",
+    "settings.audioDevice":  "Izhodna naprava:",
+    "settings.audioDevice.default":  "Sistemsko privzeto"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Klavye Profilleri",
     "tray.mouseProfiles":  "Fare Profilleri",
     "tray.noFavorites":  "(Favori yok)",
-    "tray.noProfiles":  "(Profil yok)"
+    "tray.noProfiles":  "(Profil yok)",
+    "settings.group.audio":  "Ses Çıkışı",
+    "settings.audioDevice":  "Çıkış Aygıtı:",
+    "settings.audioDevice.default":  "Sistem Varsayılanı"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "โปรไฟล์คีย์บอร์ด",
     "tray.mouseProfiles":  "โปรไฟล์เมาส์",
     "tray.noFavorites":  "(ไม่มีรายการโปรด)",
-    "tray.noProfiles":  "(ไม่มีโปรไฟล์)"
+    "tray.noProfiles":  "(ไม่มีโปรไฟล์)",
+    "settings.group.audio":  "เอาต์พุตเสียง",
+    "settings.audioDevice":  "อุปกรณ์เอาต์พุต:",
+    "settings.audioDevice.default":  "ค่าเริ่มต้นของระบบ"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Профілі клавіатури",
     "tray.mouseProfiles":  "Профілі миші",
     "tray.noFavorites":  "(Немає обраного)",
-    "tray.noProfiles":  "(Немає профілів)"
+    "tray.noProfiles":  "(Немає профілів)",
+    "settings.group.audio":  "Вивід звуку",
+    "settings.audioDevice":  "Пристрій виводу:",
+    "settings.audioDevice.default":  "Типовий для системи"
 }

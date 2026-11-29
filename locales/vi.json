@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Hồ sơ bàn phím",
     "tray.mouseProfiles":  "Hồ sơ chuột",
     "tray.noFavorites":  "(Chưa có mục yêu thích)",
-    "tray.noProfiles":  "(Không có hồ sơ)"
+    "tray.noProfiles":  "(Không có hồ sơ)",
+    "settings.group.audio":  "Đầu ra âm thanh",
+    "settings.audioDevice":  "Thiết bị đầu ra:",
+    "settings.audioDevice.default":  "Mặc định hệ thống"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Tangentbordsprofiler",
     "tray.mouseProfiles":  "Musprofiler",
     "tray.noFavorites":  "(Inga favoriter)",
-    "tray.noProfiles":  "(Inga profiler)"
+    "tray.noProfiles":  "(Inga profiler)",
+    "settings.group.audio":  "Ljudutgång",
+    "settings.audioDevice":  "Utgångsenhet:",
+    "settings.audioDevice.default":  "Systemstandard"
 }

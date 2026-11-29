@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Профили клавиатуры",
     "tray.mouseProfiles":  "Профили мыши",
     "tray.noFavorites":  "(Нет избранного)",
-    "tray.noProfiles":  "(Нет профилей)"
+    "tray.noProfiles":  "(Нет профилей)",
+    "settings.group.audio":  "Вывод звука",
+    "settings.audioDevice":  "Устройство вывода:",
+    "settings.audioDevice.default":  "По умолчанию в системе"
 }

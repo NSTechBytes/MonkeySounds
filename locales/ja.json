@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "キーボードプロファイル",
     "tray.mouseProfiles":  "マウスプロファイル",
     "tray.noFavorites":  "(お気に入りなし)",
-    "tray.noProfiles":  "(プロファイルなし)"
+    "tray.noProfiles":  "(プロファイルなし)",
+    "settings.group.audio":  "オーディオ出力",
+    "settings.audioDevice":  "出力デバイス:",
+    "settings.audioDevice.default":  "システム既定"
 }

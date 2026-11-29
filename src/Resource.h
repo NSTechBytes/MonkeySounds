@@ -63,6 +63,9 @@
 #define IDC_LBL_LANG_NOTE           1321
 #define IDC_GB_APPEARANCE           1322
 #define IDC_GB_UPDATES              1323
+#define IDC_GB_AUDIO                1324
+#define IDC_LBL_AUDIO_DEVICE        1325
+#define IDC_COMBO_AUDIO_DEVICE      1326
 
 // About tab controls
 #define IDC_STATIC_ABOUT_LOGO       1310

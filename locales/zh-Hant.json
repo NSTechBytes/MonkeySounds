@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "鍵盤設定檔",
     "tray.mouseProfiles":  "滑鼠設定檔",
     "tray.noFavorites":  "(無最愛)",
-    "tray.noProfiles":  "(無設定檔)"
+    "tray.noProfiles":  "(無設定檔)",
+    "settings.group.audio":  "音訊輸出",
+    "settings.audioDevice":  "輸出裝置:",
+    "settings.audioDevice.default":  "系統預設"
 }

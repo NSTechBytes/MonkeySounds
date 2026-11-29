@@ -16,6 +16,7 @@ struct AppConfig {
     bool checkUpdatesInBackground = false;
     std::string theme = "system"; // "system", "dark", "light"
     std::string language = "en";  // BCP-47 code, default "en"
+    std::wstring audioDeviceId;   // empty = Windows default output device
     std::vector<std::wstring> kbFavorites;    // profile json paths marked as favorite
     std::vector<std::wstring> mouseFavorites; // profile json paths marked as favorite
 };

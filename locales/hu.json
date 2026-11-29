@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Billentyűzet profilok",
     "tray.mouseProfiles":  "Egér profilok",
     "tray.noFavorites":  "(Nincsenek kedvencek)",
-    "tray.noProfiles":  "(Nincsenek profilok)"
+    "tray.noProfiles":  "(Nincsenek profilok)",
+    "settings.group.audio":  "Hangkimenet",
+    "settings.audioDevice":  "Kimeneti eszköz:",
+    "settings.audioDevice.default":  "Rendszer alapértelmezett"
 }

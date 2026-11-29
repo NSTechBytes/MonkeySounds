@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Profil Keyboard",
     "tray.mouseProfiles":  "Profil Mouse",
     "tray.noFavorites":  "(Belum ada favorit)",
-    "tray.noProfiles":  "(Tidak ada profil)"
+    "tray.noProfiles":  "(Tidak ada profil)",
+    "settings.group.audio":  "Output Audio",
+    "settings.audioDevice":  "Perangkat Output:",
+    "settings.audioDevice.default":  "Default Sistem"
 }

@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "键盘配置文件",
     "tray.mouseProfiles":  "鼠标配置文件",
     "tray.noFavorites":  "(无收藏)",
-    "tray.noProfiles":  "(无配置文件)"
+    "tray.noProfiles":  "(无配置文件)",
+    "settings.group.audio":  "音频输出",
+    "settings.audioDevice":  "输出设备:",
+    "settings.audioDevice.default":  "系统默认"
 }

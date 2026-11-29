@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Klaviatūros profiliai",
     "tray.mouseProfiles":  "Pelės profiliai",
     "tray.noFavorites":  "(Nėra mėgstamiausių)",
-    "tray.noProfiles":  "(Nėra profilių)"
+    "tray.noProfiles":  "(Nėra profilių)",
+    "settings.group.audio":  "Garso išvestis",
+    "settings.audioDevice":  "Išvesties įrenginys:",
+    "settings.audioDevice.default":  "Sistemos numatytasis"
 }

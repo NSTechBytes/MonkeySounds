@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Keyboard Profiles",
     "tray.mouseProfiles":  "Mouse Profiles",
     "tray.noFavorites":  "(No favorites)",
-    "tray.noProfiles":  "(No profiles)"
+    "tray.noProfiles":  "(No profiles)",
+    "settings.group.audio":  "Audio Output",
+    "settings.audioDevice":  "Output Device:",
+    "settings.audioDevice.default":  "System Default"
 }

@@ -72,13 +72,47 @@ AudioEngine::~AudioEngine() {
 }
 
 bool AudioEngine::Initialize() {
+    std::lock_guard<std::mutex> lock(m_audioMutex);
+    return InitializeLocked();
+}
+
+bool AudioEngine::InitializeLocked() {
     if (m_initialized) return true;
 
     ma_engine_config engineConfig = ma_engine_config_init();
     engineConfig.channels = 2;
     engineConfig.sampleRate = 44100;
 
+    ma_device_id selectedId{};
+    bool hasSelectedId = false;
+    if (!m_outputDeviceId.empty()) {
+        ma_context ctx;
+        if (ma_context_init(NULL, 0, NULL, &ctx) == MA_SUCCESS) {
+            ma_device_info* pPlaybackInfos = nullptr;
+            ma_uint32 playbackCount = 0;
+            if (ma_context_get_devices(&ctx, &pPlaybackInfos, &playbackCount, nullptr, nullptr) == MA_SUCCESS) {
+                for (ma_uint32 i = 0; i < playbackCount; ++i) {
+                    const wchar_t* wasapiId = reinterpret_cast<const wchar_t*>(pPlaybackInfos[i].id.wasapi);
+                    if (_wcsicmp(wasapiId, m_outputDeviceId.c_str()) == 0) {
+                        selectedId = pPlaybackInfos[i].id;
+                        hasSelectedId = true;
+                        break;
+                    }
+                }
+            }
+            ma_context_uninit(&ctx);
+        }
+    }
+
+    if (hasSelectedId) {
+        engineConfig.pPlaybackDeviceID = &selectedId;
+    }
+
     ma_result result = ma_engine_init(&engineConfig, &g_maEngine);
+    if (result != MA_SUCCESS && hasSelectedId) {
+        engineConfig.pPlaybackDeviceID = nullptr;
+        result = ma_engine_init(&engineConfig, &g_maEngine);
+    }
     if (result != MA_SUCCESS) {
         result = ma_engine_init(NULL, &g_maEngine);
         if (result != MA_SUCCESS) {
@@ -97,12 +131,51 @@ bool AudioEngine::Initialize() {
 }
 
 void AudioEngine::Shutdown() {
+    std::lock_guard<std::mutex> lock(m_audioMutex);
+    ShutdownLocked();
+}
+
+void AudioEngine::ShutdownLocked() {
     if (!m_initialized) return;
     g_engineReady = false;
     m_initialized = false;
     ma_sound_group_uninit(&g_kbSoundGroup);
     ma_sound_group_uninit(&g_mouseSoundGroup);
     ma_engine_uninit(&g_maEngine);
+}
+
+std::vector<AudioDeviceInfo> AudioEngine::EnumerateOutputDevices() const {
+    std::vector<AudioDeviceInfo> devices;
+    ma_context ctx;
+    if (ma_context_init(NULL, 0, NULL, &ctx) != MA_SUCCESS) {
+        return devices;
+    }
+
+    ma_device_info* pPlaybackInfos = nullptr;
+    ma_uint32 playbackCount = 0;
+    if (ma_context_get_devices(&ctx, &pPlaybackInfos, &playbackCount, nullptr, nullptr) == MA_SUCCESS) {
+        devices.reserve(playbackCount);
+        for (ma_uint32 i = 0; i < playbackCount; ++i) {
+            AudioDeviceInfo info;
+            info.id = reinterpret_cast<const wchar_t*>(pPlaybackInfos[i].id.wasapi);
+            info.name = pPlaybackInfos[i].name;
+            info.isDefault = (pPlaybackInfos[i].isDefault != 0);
+            devices.push_back(std::move(info));
+        }
+    }
+
+    ma_context_uninit(&ctx);
+    return devices;
+}
+
+void AudioEngine::SetOutputDevice(const std::wstring& deviceId) {
+    std::lock_guard<std::mutex> lock(m_audioMutex);
+    if (m_outputDeviceId == deviceId && m_initialized) return;
+    m_outputDeviceId = deviceId;
+    if (m_initialized) {
+        ShutdownLocked();
+        InitializeLocked();
+    }
 }
 
 void AudioEngine::SetKeyboardVolume(float vol) {
@@ -124,6 +197,7 @@ void AudioEngine::SetMouseVolume(float vol) {
 }
 
 void AudioEngine::PlaySoundInternal(const std::wstring& filePath, bool isKeyboard) {
+    std::lock_guard<std::mutex> lock(m_audioMutex);
     if (!m_initialized || !g_engineReady || filePath.empty()) return;
     if (!fs::exists(filePath)) return;
 

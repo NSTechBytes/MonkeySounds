@@ -173,5 +173,8 @@
     "tray.keyboardProfiles":  "Προφίλ πληκτρολογίου",
     "tray.mouseProfiles":  "Προφίλ ποντικιού",
     "tray.noFavorites":  "(Χωρίς αγαπημένα)",
-    "tray.noProfiles":  "(Χωρίς προφίλ)"
+    "tray.noProfiles":  "(Χωρίς προφίλ)",
+    "settings.group.audio":  "Έξοδος ήχου",
+    "settings.audioDevice":  "Συσκευή εξόδου:",
+    "settings.audioDevice.default":  "Προεπιλογή συστήματος"
 }
