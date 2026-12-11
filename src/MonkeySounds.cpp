@@ -66,6 +66,7 @@ static std::wstring Utf8ToWide(const std::string& str) {
 #define TIMER_VU_ID     1002
 #define TIMER_UPDATE_ID 1003
 #define TIMER_AUTOMUTE_ID 1004
+#define TIMER_RESUME_ID 1005
 #define UPDATE_CHECK_INTERVAL_MS (60 * 60 * 1000) // 1 hour
 
 // VU visualizer state
@@ -2232,6 +2233,7 @@ static void StartAsyncUpdateCheck(HWND hWnd, bool silent) {
 static void ConfigureBackgroundUpdateTimer(HWND hWnd) {
     if (!hWnd || !IsWindow(hWnd)) return;
     KillTimer(hWnd, TIMER_UPDATE_ID);
+        KillTimer(hWnd, TIMER_RESUME_ID);
     if (AppSettings::GetInstance().GetConfig().checkUpdatesInBackground) {
         SetTimer(hWnd, TIMER_UPDATE_ID, UPDATE_CHECK_INTERVAL_MS, NULL);
     }
@@ -2482,8 +2484,22 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
             if (AppSettings::GetInstance().GetConfig().checkUpdatesInBackground) {
                 StartAsyncUpdateCheck(hWnd, true);
             }
+        } else if (wParam == TIMER_RESUME_ID) {
+            KillTimer(hWnd, TIMER_RESUME_ID);
+            AudioEngine::GetInstance().Reinitialize();
+            InputHook::GetInstance().UninstallHooks();
+            InputHook::GetInstance().InstallHooks(g_hInstance);
+            InputHook::GetInstance().ResetKeyState();
         }
         break;
+
+    case WM_POWERBROADCAST:
+        if (wParam == PBT_APMSUSPEND) {
+            InputHook::GetInstance().ResetKeyState();
+        } else if (wParam == PBT_APMRESUMEAUTOMATIC || wParam == PBT_APMRESUMESUSPEND) {
+            SetTimer(hWnd, TIMER_RESUME_ID, 1500, NULL);
+        }
+        return TRUE;
 
     case WM_UPDATE_CHECK_RESULT: {
         UpdateCheckResult* res = reinterpret_cast<UpdateCheckResult*>(lParam);
@@ -2941,6 +2957,7 @@ LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam) 
         KillTimer(hWnd, TIMER_VU_ID);
         KillTimer(hWnd, TIMER_AUTOMUTE_ID);
         KillTimer(hWnd, TIMER_UPDATE_ID);
+        KillTimer(hWnd, TIMER_RESUME_ID);
         if (g_hVuBgBrush) { DeleteObject(g_hVuBgBrush); g_hVuBgBrush = NULL; }
         CoUninitialize();
         PostQuitMessage(0);

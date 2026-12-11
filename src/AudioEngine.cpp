@@ -90,6 +90,12 @@ bool AudioEngine::Initialize() {
     return InitializeLocked();
 }
 
+bool AudioEngine::Reinitialize() {
+    std::lock_guard<std::mutex> lock(m_audioMutex);
+    ShutdownLocked();
+    return InitializeLocked();
+}
+
 bool AudioEngine::InitializeLocked() {
     if (m_initialized) return true;
 
@@ -212,12 +218,34 @@ void AudioEngine::SetMouseVolume(float vol) {
 
 void AudioEngine::PlaySoundInternal(const std::wstring& filePath, bool isKeyboard) {
     std::lock_guard<std::mutex> lock(m_audioMutex);
-    if (!m_initialized || !g_engineReady || filePath.empty()) return;
-    if (!fs::exists(filePath)) return;
+    if (filePath.empty() || !fs::exists(filePath)) return;
+
+    static ULONGLONG lastReinitTick = 0;
+    auto tryReinit = [&]() -> bool {
+        ULONGLONG now = GetTickCount64();
+        if (now - lastReinitTick < 3000) return false;
+        lastReinitTick = now;
+        ShutdownLocked();
+        return InitializeLocked();
+    };
+
+    if (!m_initialized || !g_engineReady) {
+        if (!tryReinit()) return;
+    } else {
+        ma_device* pDev = ma_engine_get_device(&g_maEngine);
+        if (!pDev || !ma_device_is_started(pDev)) {
+            if (!tryReinit()) return;
+        }
+    }
 
     std::string utf8Path = Utils::WideToUtf8(filePath);
     ma_sound_group* parentGroup = isKeyboard ? &g_kbSoundGroup : &g_mouseSoundGroup;
-    ma_engine_play_sound(&g_maEngine, utf8Path.c_str(), parentGroup);
+    if (ma_engine_play_sound(&g_maEngine, utf8Path.c_str(), parentGroup) != MA_SUCCESS) {
+        if (tryReinit()) {
+            parentGroup = isKeyboard ? &g_kbSoundGroup : &g_mouseSoundGroup;
+            ma_engine_play_sound(&g_maEngine, utf8Path.c_str(), parentGroup);
+        }
+    }
 }
 
 void AudioEngine::ScanProfilesInDirectory(const std::wstring& dir, const std::string& expectedDevice, std::vector<SoundProfileInfo>& outList) {

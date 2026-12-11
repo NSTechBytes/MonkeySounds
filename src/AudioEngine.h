@@ -68,6 +68,7 @@ public:
     static AudioEngine& GetInstance();
 
     bool Initialize();
+    bool Reinitialize();
     void Shutdown();
 
     std::vector<AudioDeviceInfo> EnumerateOutputDevices() const;
